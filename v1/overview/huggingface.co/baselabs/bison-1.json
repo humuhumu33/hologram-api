@@ -1,0 +1,159 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "baselabs/bison-1",
+  "revision": "bf8350b2c59eb6c36e95d02a2af870aec18724a7",
+  "manifest": "blake3:ed7b36a476360e7b2c61cf8f532187f98896394cec8d9392ec2adaaef510a417",
+  "addressed": true,
+  "generated": "2026-11-22",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/baselabs/bison-1",
+    "readme": "file:README.md@sha256:de69af7129596a2125250c9b077da6173d7938851d442ed440242bd1f1745964",
+    "config": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2"
+  },
+  "summary": {
+    "value": "bison-1 is a 31B parameter decision model post-trained from Gemma-4-31B by Base Labs at Baseten. Provide the model a state (text, optionally with images) and a set of questions and it will return a calibrated probability for every option, answering all questions from one shared-prefix prefill, without generating text.",
+    "source": "file:README.md@sha256:de69af7129596a2125250c9b077da6173d7938851d442ed440242bd1f1745964"
+  },
+  "glance": {
+    "task": {
+      "value": "Text classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 31273086512,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "google/gemma-4-31B-it"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 201,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 60,
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 5376,
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 262144,
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "gemma4_vision",
+      "source": "file:config.json@sha256:bfabc4abdd51bc421188332d28eb1de468ae21f1c1ccf35f07de9506d62b67e2#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}
