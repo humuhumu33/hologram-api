@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "thinkingmachines/TML-d24-varloop-research",
-  "revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
-  "manifest": "blake3:54c0a98ba40e6126f4aa564103781c40b18475bd117fd9732e2a44c5e54fb056",
+  "revision": "c90921bd5f78df6c8168173b9f8a3a850320c594",
+  "manifest": "blake3:1fa7b752c7f37fa081304620938b36742e8158f98ed1795127036009e15366a9",
   "addressed": true,
-  "generated": "2026-11-21",
+  "generated": "2026-11-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/thinkingmachines/TML-d24-varloop-research",
-    "readme": "file:README.md@sha256:6c4e358881c12279c17c0d485d90075bfcd6689c98949d4cbaded9ad1e664501",
+    "readme": "file:README.md@sha256:1511503f7bd917c7ce42dbaab6e6ecd6c8a93edfcf09ea73354d9d2b4b42ebc9",
     "config": "file:config.json@sha256:89650f69a824ff354a3d70476c6eb6e09162ed0f5515d9f6e5f5953a44e87ed7"
   },
   "summary": {
     "value": "TML-d24-varloop-research is a multimodal research model that accepts text and image inputs and generates text outputs. It is a variable-looped counterpart to Inkling 2 Mini: whereas Inkling 2 Mini always runs its looped layers a fixed number of times, the number of loops in this model can be chosen at inference time.",
-    "source": "file:README.md@sha256:6c4e358881c12279c17c0d485d90075bfcd6689c98949d4cbaded9ad1e664501"
+    "source": "file:README.md@sha256:1511503f7bd917c7ce42dbaab6e6ecd6c8a93edfcf09ea73354d9d2b4b42ebc9"
   },
   "glance": {
     "task": {
@@ -78,15 +78,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-20",
+      "value": "2026-11-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 20,
+      "value": 58,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 382,
+      "value": 1755,
       "source": "api:downloadsAllTime"
     }
   },
@@ -131,21 +131,37 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Quantized": 4,
+        "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "quantized": 4,
+        "finetune": 1
       },
       "source": "api:childrenModelCount"
     }
   },
   "run": {
     "auto_model": {
-      "value": "AutoModelForSeq2SeqLM",
+      "value": "AutoModelForMultimodalLM",
       "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "varanraghu/inkling-2-mini-demo"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

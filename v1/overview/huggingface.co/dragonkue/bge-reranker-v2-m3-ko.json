@@ -1,0 +1,153 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dragonkue/bge-reranker-v2-m3-ko",
+  "revision": "2aca5884ecac490192af9ebd86836d9073d826cd",
+  "manifest": "blake3:96ecb770c0d6823f603f8dbb0397c2bc80689357cca61d24c3db703503932144",
+  "addressed": true,
+  "generated": "2026-11-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dragonkue/bge-reranker-v2-m3-ko",
+    "readme": "file:README.md@sha256:367583a8f96b5d7b557c0d61f692a18e6ad2a086d33bdb01100a4cc8abdebed0",
+    "config": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a"
+  },
+  "summary": {
+    "value": "Different from embedding model, reranker uses question and document as input and directly output similarity instead of embedding. You can get a relevance score by inputting query and passage to the reranker.",
+    "source": "file:README.md@sha256:367583a8f96b5d7b557c0d61f692a18e6ad2a086d33bdb01100a4cc8abdebed0"
+  },
+  "glance": {
+    "task": {
+      "value": "text-ranking",
+      "source": "api:pipeline_tag"
+    },
+    "parameters": {
+      "value": 567755777,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "XLM RoBERTa",
+      "source": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a#model_type"
+    },
+    "architecture_id": {
+      "value": "xlm-roberta",
+      "source": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a#model_type"
+    },
+    "context": {
+      "value": 8194,
+      "source": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "sentence-transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ko",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "BAAI/bge-reranker-v2-m3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2024-10-16",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-04-03",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 26,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1116930,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a#num_attention_heads"
+    },
+    "vocab": {
+      "value": 250002,
+      "source": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a#vocab_size"
+    },
+    "context": {
+      "value": 8194,
+      "source": "file:config.json@sha256:a1d675becc0aa53d579723d7842dc25bea0797fecdc5004f55b9bdb43394d69a#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 4,
+        "Fine tuned": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 4,
+        "finetune": 3
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "text-ranking"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 6,
+      "top": [
+        "gooookim/bai_test_03",
+        "gooookim/bai_test_06",
+        "gooookim/bai_test_11"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

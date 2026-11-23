@@ -1,0 +1,100 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "kyutai/AURA-1.3B",
+  "revision": "53558287fd7c62d33fc4217f5f4e7b8d2d729526",
+  "manifest": "blake3:59fbe3dcf6c1f22dd0a12fe4cc829981c9941eb5bf48a5c678c237f2833a3f71",
+  "addressed": true,
+  "generated": "2026-11-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/kyutai/AURA-1.3B",
+    "readme": "file:README.md@sha256:14d6df9494b29e5a46370c497ffe6186eb43a8ba8daebca845aa933b8231e2dd"
+  },
+  "summary": {
+    "value": "The 1.3B model of the AURA family, and the only one that streams in real time (576p; in the paper, 20.7 fps end-to-end on a single H100 for 16 Hz playback, 23× faster than its teacher). It turns a portrait image and a speech audio stream into a talking-head video, chunk by chunk, with a rolling KV cache.",
+    "source": "file:README.md@sha256:14d6df9494b29e5a46370c497ffe6186eb43a8ba8daebca845aa933b8231e2dd"
+  },
+  "glance": {
+    "task": {
+      "value": "Image to video",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "video"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "kyutai/AURA-1.3B-Teacher-TalkVerse"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-18",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-20",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.26540",
+        "title": "AURA: AUdio-dRiven streaming Avatar",
+        "first_author": "Nathaniel Cohen",
+        "authors": 5,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "kyutai/AURA-Dataset"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

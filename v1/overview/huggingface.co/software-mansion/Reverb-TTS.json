@@ -1,13 +1,14 @@
 {
   "format": "hologram.overview/v1",
   "name": "software-mansion/Reverb-TTS",
-  "revision": "f5759ca1b6c4efc4a5b7113068560323730628a5",
-  "manifest": "blake3:241baef018aa4c2dc8086b6cef8216e3ecbea69c100584767a0794c6a309521e",
+  "revision": "d0dd065f2a7147ba6509007409200c802fe720b3",
+  "manifest": "blake3:1e19f37f12da4a544d66c9f906195f4432f6f9fe99e710ade3b7c41a19696cc0",
   "addressed": true,
-  "generated": "2026-11-22",
+  "generated": "2026-11-23",
   "provenance": {
     "api": "https://huggingface.co/api/models/software-mansion/Reverb-TTS",
-    "readme": "file:README.md@sha256:0c07904b3ab4e56c1c634ee15598bf1e6d0ecf1fa57df5508580c0d0497d037b"
+    "readme": "file:README.md@sha256:0c07904b3ab4e56c1c634ee15598bf1e6d0ecf1fa57df5508580c0d0497d037b",
+    "config": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6"
   },
   "summary": {
     "value": "Reverb is a text-to-speech model designed for high-quality voice-cloning. Give it a few seconds of someone speaking and their transcript, and it speaks any text in that voice, with the speaker's timbre, prosody, and emotion.",
@@ -29,6 +30,18 @@
         "audio"
       ],
       "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Omnivoice",
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#model_type"
+    },
+    "architecture_id": {
+      "value": "omnivoice",
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#max_position_embeddings"
     },
     "library": {
       "value": "reverb-tts",
@@ -69,16 +82,46 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-21",
+      "value": "2026-11-23",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 121,
+      "value": 154,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1591,
+      "value": 1663,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 6,
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 62035,
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#vocab_size"
+    },
+    "context": {
+      "value": 40960,
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:8218d107ed7c44e82b4571973ea9143e1ecc224c7cd6aac9472619d561abe6b6#tie_word_embeddings"
     }
   },
   "family": {

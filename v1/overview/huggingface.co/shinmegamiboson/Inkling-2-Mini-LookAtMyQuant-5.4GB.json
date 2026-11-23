@@ -1,0 +1,133 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB",
+  "revision": "4e72a927c190cba86d23bc5bbc18725229c9ffa9",
+  "manifest": "blake3:93119aa7ce273e451e95216e92a08426121e6d93f588a9e793fd5ed0dad90b81",
+  "addressed": true,
+  "generated": "2026-11-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB",
+    "readme": "file:README.md@sha256:0c5c6fb7b9877fe0ea422312b888803a57c1d1eb0a5469bfbd220ed6605d9307",
+    "config": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e"
+  },
+  "summary": {
+    "value": "thinkingmachines/Inkling-2-Mini (26.4B physical / 5.4B active 3x-looped MoE, 18.89 GB native text weights) compressed 3.5x to 5.38 GB (5.01 GiB, 1.65 bits per text parameter) by the LookAtMyQuant compiler and SQYFR v4 long-context DAgger + pre-RHT column-scale polish, packed for the Apple Silicon MLX runtime.",
+    "source": "file:README.md@sha256:0c5c6fb7b9877fe0ea422312b888803a57c1d1eb0a5469bfbd220ed6605d9307"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Inkling2 Loop",
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#model_type"
+    },
+    "architecture_id": {
+      "value": "inkling2_loop",
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#model_type"
+    },
+    "library": {
+      "value": "trellis",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "thinkingmachines/Inkling-2-Mini"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-21",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-23",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 478,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2304,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 201024,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#vocab_size"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#num_experts_per_tok"
+    },
+    "quantization": {
+      "value": "modelopt",
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "inkling2_vision",
+      "source": "file:config.json@sha256:8216dd43157f5474cfff88f486a1e433fef703c674f694e485a86a761c412b1e#vision_config"
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AuroraAI-Research/Aurora2-400M-A20M-QAT",
+  "revision": "5d93093f2a7bb849ea566d38eaf2e491144bfdf4",
+  "manifest": "blake3:48dcf66ea2410469fa222bcae11d0ac306bc902a532ac5598fbd2d11d000be6d",
+  "addressed": true,
+  "generated": "2026-11-23",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AuroraAI-Research/Aurora2-400M-A20M-QAT",
+    "readme": "file:README.md@sha256:e6058515378125f97379568ef7ecdd3281b499a928373c1b3ddc6126791d2114",
+    "config": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5"
+  },
+  "summary": {
+    "value": "Aurora2-400M-A20M-QAT is a quantization-aware-trained version of Aurora2-400M-A20M, our sparse Mixture-of-Experts language model. For this release it was compressed with LittleBit-2, a binary low-rank quantization method, and recovered quality with knowledge distillation from the original model.",
+    "source": "file:README.md@sha256:e6058515378125f97379568ef7ecdd3281b499a928373c1b3ddc6126791d2114"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "experts": {
+      "value": 32,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#num_experts"
+    },
+    "architecture": {
+      "value": "Aurora2",
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#model_type"
+    },
+    "architecture_id": {
+      "value": "aurora2",
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#model_type"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#max_position_embeddings"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "AuroraAI-Research/Aurora2-400M-A20M"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-22",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 30,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 12,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#n_layers"
+    },
+    "hidden": {
+      "value": 192,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#d_model"
+    },
+    "heads": {
+      "value": 6,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#n_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#n_kv_heads"
+    },
+    "vocab": {
+      "value": 16384,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#vocab_size"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#max_position_embeddings"
+    },
+    "experts": {
+      "value": 32,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#num_experts"
+    },
+    "rope_theta": {
+      "value": 10000.0,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:17535d591973a8081df8dfb9ba36f213c60dcf25a58064e42560ca48fea449e5#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "datasets": {
+    "value": [
+      "HuggingFaceFW/fineweb-edu"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}
