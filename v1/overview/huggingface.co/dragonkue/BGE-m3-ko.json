@@ -1,0 +1,406 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dragonkue/BGE-m3-ko",
+  "revision": "7074d66aa46562342193ca4feb3d89bf9dad71b4",
+  "manifest": "blake3:96a7da9d6b86dbd9973f4c7cfe2c0beae678e22d31a9cc832bec417961e16c5c",
+  "addressed": true,
+  "generated": "2026-11-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dragonkue/BGE-m3-ko",
+    "readme": "file:README.md@sha256:da9c6bdfd0632cdab10fa10f7f2306b3f2ba965030aaafc8b089a5a9369ff314",
+    "config": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc"
+  },
+  "summary": {
+    "value": "This is a sentence-transformers model trained on the trainset dataset. It maps sentences & paragraphs to a 1024-dimensional dense vector space and can be used for semantic textual similarity, semantic search, paraphrase mining, text classification, clustering, and more.",
+    "source": "file:README.md@sha256:da9c6bdfd0632cdab10fa10f7f2306b3f2ba965030aaafc8b089a5a9369ff314"
+  },
+  "glance": {
+    "task": {
+      "value": "Sentence similarity",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 567754752,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "XLM RoBERTa",
+      "source": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc#model_type"
+    },
+    "architecture_id": {
+      "value": "xlm-roberta",
+      "source": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc#model_type"
+    },
+    "context": {
+      "value": 8194,
+      "source": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "sentence-transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ko",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "BAAI/bge-m3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2024-09-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-10-16",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 81,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3953482,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc#num_attention_heads"
+    },
+    "vocab": {
+      "value": 250002,
+      "source": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc#vocab_size"
+    },
+    "context": {
+      "value": 8194,
+      "source": "file:config.json@sha256:a20b07ed6fb38e0ad84c645ca45a5ad8ef7e06868d89d41e04417532b17d04bc#max_position_embeddings"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "miracl",
+        "task": "Cosine Accuracy@1",
+        "value": 0.6103286384976526,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Accuracy@3",
+        "value": 0.8169014084507042,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Accuracy@5",
+        "value": 0.8732394366197183,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Accuracy@10",
+        "value": 0.92018779342723,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Precision@1",
+        "value": 0.6103286384976526,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Precision@3",
+        "value": 0.378716744913928,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Precision@5",
+        "value": 0.27605633802816903,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Precision@10",
+        "value": 0.17276995305164322,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Recall@1",
+        "value": 0.3846655691726114,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Recall@3",
+        "value": 0.5901991071005155,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Recall@5",
+        "value": 0.6794216477315068,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Recall@10",
+        "value": 0.7694903427297795,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Ndcg@10",
+        "value": 0.6833112035481234,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Mrr@10",
+        "value": 0.7262426410313736,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Cosine Map@100",
+        "value": 0.6073885234240499,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Accuracy@1",
+        "value": 0.6103286384976526,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Accuracy@3",
+        "value": 0.8169014084507042,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Accuracy@5",
+        "value": 0.8732394366197183,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Accuracy@10",
+        "value": 0.92018779342723,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Precision@1",
+        "value": 0.6103286384976526,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Precision@3",
+        "value": 0.378716744913928,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Precision@5",
+        "value": 0.27605633802816903,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Precision@10",
+        "value": 0.17276995305164322,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Recall@1",
+        "value": 0.3846655691726114,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Recall@3",
+        "value": 0.5901991071005155,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Recall@5",
+        "value": 0.6794216477315068,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Recall@10",
+        "value": 0.7694903427297795,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Ndcg@10",
+        "value": 0.6723275985412543,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Mrr@10",
+        "value": 0.7262426410313736,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "miracl",
+        "task": "Dot Map@100",
+        "value": 0.6073885234240499,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3,
+        "Fine tuned": 10
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3,
+        "finetune": 10
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "sentence-similarity"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2212.03533",
+        "title": "Text Embeddings by Weakly-Supervised Contrastive Pre-training",
+        "first_author": "Liang Wang",
+        "authors": 8,
+        "year": "2022"
+      },
+      {
+        "id": "1908.10084",
+        "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+        "first_author": "Nils Reimers",
+        "authors": 2,
+        "year": "2019"
+      },
+      {
+        "id": "2402.03216",
+        "title": "BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+        "first_author": "Jianlv Chen",
+        "authors": 6,
+        "year": "2024"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 7,
+      "top": [
+        "mteb/leaderboard",
+        "dasomaru/docker-api",
+        "jwlee-ai/embedding"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

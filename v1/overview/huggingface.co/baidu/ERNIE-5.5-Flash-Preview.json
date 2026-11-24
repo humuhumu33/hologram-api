@@ -1,0 +1,288 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "baidu/ERNIE-5.5-Flash-Preview",
+  "revision": "ace1100dcde7bf4eb06add6ae11ce4f43a11ddfe",
+  "manifest": "blake3:6ea417ef44cdd3870a67ba73fd863ebe59b4c820fc3757b48ec55bcb83ddca23",
+  "addressed": true,
+  "generated": "2026-11-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/baidu/ERNIE-5.5-Flash-Preview",
+    "readme": "file:README.md@sha256:331044aa8749d3c7df1c1f73ecd469c94357a18730ce8164956af7dbf9ebd0a9",
+    "config": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa"
+  },
+  "summary": {
+    "value": "ERNIE 5.5 Flash Preview is the first post-trained model built on ERNIE 5.5 Flash Base, which we released earlier. It is a Mixture-of-Experts (MoE) language model with 280B total parameters, 14B of them active per token, and a 1M-token context window.",
+    "source": "file:README.md@sha256:331044aa8749d3c7df1c1f73ecd469c94357a18730ce8164956af7dbf9ebd0a9"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 299559241286,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 10,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "ERNIE 5.5 MoE",
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#model_type"
+    },
+    "architecture_id": {
+      "value": "ernie5_5_moe",
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#max_position_embeddings"
+    },
+    "precision": {
+      "value": "INT8 97%, FP8 3%, BF16 1%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "baidu/ERNIE-5.5-Flash-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 198,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 75,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 43,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 1,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 201216,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#max_position_embeddings"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 10,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 8000000,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "fp8",
+      "source": "file:config.json@sha256:e249f88ab157f4babedfb4bf0f1557577d703c1c8d5e0c61885f0c3e4094f7aa#quantization_config"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "harborframework/terminal-bench",
+        "task": "terminalbench_4",
+        "value": 46.5,
+        "date": "2026-11-24",
+        "verified": false,
+        "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+      },
+      {
+        "dataset": "datacurve/deep-swe",
+        "task": "deep_swe",
+        "value": 71.2,
+        "date": "2026-11-24",
+        "verified": false,
+        "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+        "notes": "DeepSWE v1.1."
+      },
+      {
+        "dataset": "harborframework/terminal-bench-science",
+        "task": "terminalbenchscience_0_1",
+        "value": 21,
+        "date": "2026-11-24",
+        "verified": false,
+        "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+      },
+      {
+        "dataset": "mercor/apex-agents",
+        "task": "apex-agents",
+        "value": 64.2,
+        "date": "2026-11-24",
+        "verified": false,
+        "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+        "notes": "APEX-Agents 1.1."
+      },
+      {
+        "dataset": "agents-last-exam/agents-last-exam",
+        "task": "ale-cli-pass-rate",
+        "value": 29,
+        "date": "2026-11-24",
+        "verified": false,
+        "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+      },
+      {
+        "dataset": "benchflow/skillsbench",
+        "task": "skillsbench_v1_1",
+        "value": 73.5,
+        "date": "2026-11-24",
+        "verified": false,
+        "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+        "notes": "Text-only."
+      },
+      {
+        "dataset": "hkust-nlp/Toolathlon",
+        "task": "toolathlon_verified",
+        "value": 75,
+        "date": "2026-11-24",
+        "verified": false,
+        "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+      },
+      {
+        "dataset": "cais/hle",
+        "task": "hle",
+        "value": 46.4,
+        "date": "2026-11-24",
+        "verified": false,
+        "source": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+        "notes": "Text-only subset, no tools."
+      }
+    ],
+    "source": "api:evalResults"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2610.24766",
+        "title": "ECHO: Efficient Causal Self-Recursion Beyond Auxiliary Multi-Token Prediction",
+        "first_author": "Yuxuan Zhou",
+        "authors": 8,
+        "year": "2026"
+      },
+      {
+        "id": "2610.17959",
+        "title": "Virtual Head Attention",
+        "first_author": "Xibo Ding",
+        "authors": 7,
+        "year": "2026"
+      },
+      {
+        "id": "2610.40577",
+        "title": "Multi-View MoE: Letting Every Router Shape Expert Computation",
+        "first_author": "Zelin Zhao",
+        "authors": 5,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 10,
+      "top": [
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "akhaliq/ernie-5.5-flash-preview",
+        "CiscsoPonce/PrimoGreedy-Agent"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -1,17 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "ccore/CCORE-Web-Coder-4B",
-  "revision": "f89e9787a1090dbcc1e9f8454ecf901cac52070c",
-  "manifest": "blake3:ed7ebb5ecf0ebd9431d7cb5ffc11c33b110211226817d5b2092977ff627af387",
+  "revision": "b3b7eff06af48b7d850402fc8e85ea7f9aa2a9b9",
+  "manifest": "blake3:d93ac93196b3be1382f2a21c3ae5322aef379088c2e066ab6cd4f51f37c40773",
   "addressed": true,
-  "generated": "2026-11-23",
+  "generated": "2026-11-24",
   "provenance": {
     "api": "https://huggingface.co/api/models/ccore/CCORE-Web-Coder-4B",
-    "readme": "file:README.md@sha256:8507a2859892d8853c5ba922440b7311df41f2855d8d86cbb6702a2cb0d2f602"
+    "readme": "file:README.md@sha256:7056bfd1f0251323371c3b4936ab62688e1d8d39ea3a7a9d1c230559a243af13",
+    "config": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146"
   },
   "summary": {
-    "value": "CCORE Web Coder 4B turns a brief into a single React HTML document for a website, slide deck, or informational page. CCORE fine-tuned the model from Qwen3.5-4B-Base.",
-    "source": "file:README.md@sha256:8507a2859892d8853c5ba922440b7311df41f2855d8d86cbb6702a2cb0d2f602"
+    "value": "CCORE Web Coder 4B turns a single brief into a website, slide deck, or web infographic. It returns one HTML file with the React components, styles, and interactions, ready to open in a browser and edit.",
+    "source": "file:README.md@sha256:7056bfd1f0251323371c3b4936ab62688e1d8d39ea3a7a9d1c230559a243af13"
   },
   "glance": {
     "task": {
@@ -31,20 +32,24 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 4205751296,
-      "source": "api:gguf.total"
+      "value": 4539265536,
+      "source": "api:safetensors.total"
     },
     "architecture": {
-      "value": "Qwen 35",
-      "source": "api:config.model_type"
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#model_type"
     },
     "architecture_id": {
-      "value": "qwen35",
-      "source": "api:config.model_type"
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#model_type"
     },
     "context": {
       "value": 262144,
-      "source": "api:gguf.context_length"
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32 93%, BF16 7%",
+      "source": "api:safetensors.parameters"
     },
     "format": {
       "value": "GGUF",
@@ -83,12 +88,60 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 57,
+      "value": 79,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1881,
+      "value": 3634,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5_vision",
+      "source": "file:config.json@sha256:6846a1215653169339b73abc772969f0a60b8a0fe3afcd4c256dca12d2380146#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 5
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 5
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "spaces": {

@@ -1,0 +1,209 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "baidu/ERNIE-5.5-Flash-Preview-BF16",
+  "revision": "33a9925b17506c5ff57accac2b31a6520c951c4e",
+  "manifest": "blake3:16ea1860aee0618f838e09cec5a6d18f91f2cf1475e62c37753d52d29a00b4ce",
+  "addressed": true,
+  "generated": "2026-11-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/baidu/ERNIE-5.5-Flash-Preview-BF16",
+    "readme": "file:README.md@sha256:a214c8ece2edc1b460b424fb6803686023fa2465f9ae328bb7a6dafb1948ae28",
+    "config": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f"
+  },
+  "summary": {
+    "value": "ERNIE 5.5 Flash Preview is the first post-trained model built on ERNIE 5.5 Flash Base, which we released earlier. It is a Mixture-of-Experts (MoE) language model with 280B total parameters, 14B of them active per token, and a 1M-token context window.",
+    "source": "file:README.md@sha256:a214c8ece2edc1b460b424fb6803686023fa2465f9ae328bb7a6dafb1948ae28"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 299559159366,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 10,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "ERNIE 5.5 MoE",
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#model_type"
+    },
+    "architecture_id": {
+      "value": "ernie5_5_moe",
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "baidu/ERNIE-5.5-Flash-Base"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 23,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 27,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 43,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 1,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 201216,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#max_position_embeddings"
+    },
+    "experts": {
+      "value": 512,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 10,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 8000000,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:8c32ad48cecf14cb558ce8db3c00720031671af405bc6d91da9499935331a51f#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2610.24766",
+        "title": "ECHO: Efficient Causal Self-Recursion Beyond Auxiliary Multi-Token Prediction",
+        "first_author": "Yuxuan Zhou",
+        "authors": 8,
+        "year": "2026"
+      },
+      {
+        "id": "2610.17959",
+        "title": "Virtual Head Attention",
+        "first_author": "Xibo Ding",
+        "authors": 7,
+        "year": "2026"
+      },
+      {
+        "id": "2610.40577",
+        "title": "Multi-View MoE: Letting Every Router Shape Expert Computation",
+        "first_author": "Zelin Zhao",
+        "authors": 5,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "fastgpu/vram-and-gpu-cost-calculator"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

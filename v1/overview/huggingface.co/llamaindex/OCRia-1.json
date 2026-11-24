@@ -1,0 +1,267 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "llamaindex/OCRia-1",
+  "revision": "dae83aa51ecd0a8574d415d929a4d9e79348fd2a",
+  "addressed": false,
+  "generated": "2026-11-24",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/llamaindex/OCRia-1",
+    "readme": "file:README.md@sha256:d7afbec4a699bef8a3573c4c85d42077de2a2a45af0567ebf671809a99718ab4",
+    "config": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc"
+  },
+  "summary": {
+    "value": "OCRia-1 is a 4B vision-language model for document parsing from LlamaIndex.",
+    "source": "file:README.md@sha256:d7afbec4a699bef8a3573c4c85d42077de2a2a45af0567ebf671809a99718ab4"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 5174964736,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-13",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 40,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:427dd48b3d4f7df398829341f5f8dc844f674b0768e6246ee3815e58412362bc#vision_config"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "llamaindex/ParseBench-2",
+        "task": "overall",
+        "value": 85.24,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false,
+        "source": "https://github.com/run-llama/ParseBench",
+        "notes": "Pipeline name: ocria_1 (dataset revision 2d9a2344, parse-bench 2.2.1)"
+      },
+      {
+        "dataset": "llamaindex/ParseBench-2",
+        "task": "text",
+        "value": 87.87,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench-2",
+        "task": "formatting",
+        "value": 91.59,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench-2",
+        "task": "tables",
+        "value": 86.28,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench-2",
+        "task": "charts",
+        "value": 77.63,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench-2",
+        "task": "layout",
+        "value": 85.96,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench-2",
+        "task": "forms",
+        "value": 82.09,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench",
+        "task": "mean",
+        "value": 84.65,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false,
+        "source": "https://github.com/run-llama/ParseBench",
+        "notes": "Pipeline name: ocria_1 (dataset revision 2805a1d9, parse-bench 2.2.1)"
+      },
+      {
+        "dataset": "llamaindex/ParseBench",
+        "task": "table",
+        "value": 91.8,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench",
+        "task": "chart",
+        "value": 82.47,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench",
+        "task": "text_content",
+        "value": 90.27,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench",
+        "task": "text_formatting",
+        "value": 85.5,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      },
+      {
+        "dataset": "llamaindex/ParseBench",
+        "task": "layout",
+        "value": 73.23,
+        "date": "2026-11-23T21:54:26.000Z",
+        "verified": false
+      }
+    ],
+    "source": "api:evalResults"
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.00092",
+        "title": "OCRia-1 Technical Report",
+        "first_author": "Aman Rangapur",
+        "authors": 7,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "hugging-apps/ocria-1"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
