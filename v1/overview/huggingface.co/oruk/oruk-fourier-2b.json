@@ -1,17 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "oruk/oruk-fourier-2b",
-  "revision": "5291af68b00f0ed291d87f9d2730cf115b56b9cc",
-  "addressed": false,
-  "generated": "2026-11-24",
+  "revision": "d058401c8cd932daac47c0b1de549875547504c2",
+  "manifest": "blake3:df983e09be6611e03ecdb2f21dfeacbcdb7fe3895b94ec08a17c10364b407eeb",
+  "addressed": true,
+  "generated": "2026-11-25",
   "provenance": {
     "api": "https://huggingface.co/api/models/oruk/oruk-fourier-2b",
-    "readme": "file:README.md@sha256:c7980823d5a19c874acd1e88afe5e8dc4df4fd1fc5858f2b3eb4438fa31f0613",
+    "readme": "file:README.md@sha256:75b29b594ab748858725bcc36aeef91b3a179674f4a3434229aad83f4215b94b",
     "config": "file:config.json@sha256:5bc1d99c141fc866b61efca97dcbc6412a38db25ff0934c38bf7b46fa09485a2"
   },
   "summary": {
     "value": "oruk-fourier-2b is a 2.04B-parameter English automatic speech recognition model from Oruk, released under the CC BY-NC 4.0 license in native transformers Qwen3ASRForConditionalGeneration format. Oruk also permits local workplace dictation in Hex and VocaPhone.",
-    "source": "file:README.md@sha256:c7980823d5a19c874acd1e88afe5e8dc4df4fd1fc5858f2b3eb4438fa31f0613"
+    "source": "file:README.md@sha256:75b29b594ab748858725bcc36aeef91b3a179674f4a3434229aad83f4215b94b"
   },
   "glance": {
     "task": {
@@ -87,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-24",
+      "value": "2026-11-25",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 12,
+      "value": 16,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1843,
+      "value": 2274,
       "source": "api:downloadsAllTime"
     }
   },
@@ -133,6 +134,43 @@
       "source": "file:config.json@sha256:5bc1d99c141fc866b61efca97dcbc6412a38db25ff0934c38bf7b46fa09485a2#audio_config"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "spgispeech_wer",
+        "value": 1.87,
+        "date": "2026-11-21",
+        "verified": false,
+        "source": "https://github.com/huggingface/open_asr_leaderboard/pull/298",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, default generation_config (3-beam); independently reproduced verbatim by @ebezzam"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "voxpopuli_cleaned_aa_wer",
+        "value": 1.46,
+        "date": "2026-11-21",
+        "verified": false,
+        "source": "https://github.com/huggingface/open_asr_leaderboard/pull/298",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, default generation_config (3-beam); independently reproduced verbatim by @ebezzam"
+      }
+    ],
+    "source": "api:evalResults"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
   "run": {
     "auto_model": {
       "value": "AutoModelForMultimodalLM",
@@ -145,8 +183,9 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
+        "hf-audio/open_asr_leaderboard",
         "oruk/fourier-2b-local"
       ]
     },

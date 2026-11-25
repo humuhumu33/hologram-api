@@ -1,0 +1,152 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
+  "revision": "7509daa471d116370e36fba9e0c210eee6979a28",
+  "manifest": "blake3:858979c87bd19e724261e704c82197ecafe572918d279943838b6ef721a79772",
+  "addressed": true,
+  "generated": "2026-11-25",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/lmms-lab-encoder/LLaVA-OneVision-2.5-4B-Instruct",
+    "readme": "file:README.md@sha256:a08cd774bef8375cba61b4c2cdfda017133952bc5a5ab45b6f2916f5cfdfc355",
+    "config": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec"
+  },
+  "summary": {
+    "value": "LLaVA-OneVision-2.5-4B-Instruct is a 4B vision-language model for single-image, multi-image and video input. Beyond the usual offline tasks, it is trained for streaming video: frames arrive one at a time, and at every step the model decides whether to stay silent or speak.",
+    "source": "file:README.md@sha256:a08cd774bef8375cba61b4c2cdfda017133952bc5a5ab45b6f2916f5cfdfc355"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 5253089792,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "LLaVA Onevision2 5",
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#model_type"
+    },
+    "architecture_id": {
+      "value": "llava_onevision2_5",
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-11-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 469,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "onevision_encoder",
+      "source": "file:config.json@sha256:140e34536231a1faa62bb75138e2fbbf14ca95d7aacf95e84e1216b3bb8fe2ec#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "lmms-lab-encoder/llava-onevision-2-5-4b"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
