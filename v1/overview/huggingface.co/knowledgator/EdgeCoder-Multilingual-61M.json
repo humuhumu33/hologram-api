@@ -1,0 +1,184 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "knowledgator/EdgeCoder-Multilingual-61M",
+  "revision": "d2b4066c768e16b763c0693f6ad474c520ce64e3",
+  "manifest": "blake3:d147a59d51b51be1c2aaa8a56954c217ed9cf072ec6b093a22f003afd35dd1f8",
+  "addressed": true,
+  "generated": "2026-11-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/knowledgator/EdgeCoder-Multilingual-61M",
+    "readme": "file:README.md@sha256:e86e28a704290b88b4a7101fa44e59f8f910f209e3629556aadd95b05aa6a6a3",
+    "config": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb"
+  },
+  "summary": {
+    "value": "EdgeCoder-Multilingual-61M is a compact multilingual text encoder (61M parameters, 16 layers) for 46 languages, with a context of up to 8192 tokens. It is pre-trained with ModernELECTRA: replaced-token detection (RTD), as in ELECTRA and DeBERTaV3, plus a boundary-window reconstruction task.",
+    "source": "file:README.md@sha256:e86e28a704290b88b4a7101fa44e59f8f910f209e3629556aadd95b05aa6a6a3"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 141992809,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Deberta V2",
+      "source": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb#model_type"
+    },
+    "architecture_id": {
+      "value": "deberta-v2",
+      "source": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb#model_type"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "multilingual",
+        "en",
+        "ru",
+        "zh",
+        "es",
+        "de",
+        "fr",
+        "ja",
+        "it",
+        "pt",
+        "pl",
+        "nl",
+        "vi",
+        "id",
+        "ar",
+        "cs",
+        "tr",
+        "hu",
+        "sv",
+        "ro",
+        "uk",
+        "ko",
+        "el",
+        "no",
+        "da",
+        "fi",
+        "sk",
+        "bg",
+        "hi",
+        "hr",
+        "bs",
+        "lt",
+        "sl",
+        "he",
+        "bn",
+        "sr",
+        "lv",
+        "et",
+        "ms",
+        "ur",
+        "mk",
+        "la",
+        "be",
+        "mt",
+        "sw",
+        "ga",
+        "yi"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-10-26",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 3345,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 16,
+      "source": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 384,
+      "source": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb#hidden_size"
+    },
+    "heads": {
+      "value": 6,
+      "source": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb#num_attention_heads"
+    },
+    "vocab": {
+      "value": 251000,
+      "source": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb#vocab_size"
+    },
+    "context": {
+      "value": 2048,
+      "source": "file:config.json@sha256:4e0cfc9fd02cd4aa01e84c1e6768139086c223567af68dbe116fc1b0210be4fb#max_position_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "FlashDebertaV2ForWindowElectraTraining",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.31495",
+        "title": "ModernELECTRA: Replaced-Token Detection with Boundary-Window Reconstruction for Compact Encoders that Classify and Embed",
+        "first_author": "Mykhailo Shtopko",
+        "authors": 4,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

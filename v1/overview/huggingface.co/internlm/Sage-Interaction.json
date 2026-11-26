@@ -1,0 +1,140 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "internlm/Sage-Interaction",
+  "revision": "d1a9ca4b0a478203ebce882db61279fa9aecd878",
+  "manifest": "blake3:bd8ee1089f5fff67f8149eb3f1770698441b0225d65f61c585630bdb207a5659",
+  "addressed": true,
+  "generated": "2026-11-26",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/internlm/Sage-Interaction",
+    "readme": "file:README.md@sha256:71e332fc94615878a13b5240c50897dca29c653574a4b5e1997c9ce20f9bec3d",
+    "config": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503"
+  },
+  "summary": {
+    "value": "Sage-Interaction is a 9B-parameter omni interaction model built on MiniCPM-o 4.5. It processes streaming audio and video and generates speech in real time.",
+    "source": "file:README.md@sha256:71e332fc94615878a13b5240c50897dca29c653574a4b5e1997c9ce20f9bec3d"
+  },
+  "glance": {
+    "task": {
+      "value": "Any to any",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9371795858,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Minicpmo",
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#model_type"
+    },
+    "architecture_id": {
+      "value": "minicpmo",
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "released": {
+      "value": "2026-11-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 19,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 36,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 151749,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#vocab_size"
+    },
+    "context": {
+      "value": 40960,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 1000000,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "siglip_vision_model",
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#vision_config"
+    },
+    "audio_encoder": {
+      "value": "whisper",
+      "source": "file:config.json@sha256:35364b89d5f173f3358ab1df3d0c9a34789707c9151060690f0d0e37a7b10503#audio_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/sage-interaction"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

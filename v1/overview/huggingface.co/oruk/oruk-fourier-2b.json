@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "oruk/oruk-fourier-2b",
-  "revision": "d058401c8cd932daac47c0b1de549875547504c2",
-  "manifest": "blake3:df983e09be6611e03ecdb2f21dfeacbcdb7fe3895b94ec08a17c10364b407eeb",
+  "revision": "78609f6900abefab0864699f9b8324f936ee6fac",
+  "manifest": "blake3:6358a2b6612517f37ea882ba191670f71608ec327fdd0058077a28b550424794",
   "addressed": true,
-  "generated": "2026-11-25",
+  "generated": "2026-11-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/oruk/oruk-fourier-2b",
-    "readme": "file:README.md@sha256:75b29b594ab748858725bcc36aeef91b3a179674f4a3434229aad83f4215b94b",
+    "readme": "file:README.md@sha256:a4e9d8a6a07e82abdaf12972dcab0f9554a9557f21afb7402f582606a22073ff",
     "config": "file:config.json@sha256:5bc1d99c141fc866b61efca97dcbc6412a38db25ff0934c38bf7b46fa09485a2"
   },
   "summary": {
     "value": "oruk-fourier-2b is a 2.04B-parameter English automatic speech recognition model from Oruk, released under the CC BY-NC 4.0 license in native transformers Qwen3ASRForConditionalGeneration format. Oruk also permits local workplace dictation in Hex and VocaPhone.",
-    "source": "file:README.md@sha256:75b29b594ab748858725bcc36aeef91b3a179674f4a3434229aad83f4215b94b"
+    "source": "file:README.md@sha256:a4e9d8a6a07e82abdaf12972dcab0f9554a9557f21afb7402f582606a22073ff"
   },
   "glance": {
     "task": {
@@ -92,7 +92,7 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 16,
+      "value": 20,
       "source": "api:likes"
     },
     "downloads_all_time": {
@@ -138,12 +138,30 @@
     "value": [
       {
         "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "mean_wer",
+        "value": 4.59,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/evaleval/EEE_datastore/discussions/249",
+        "notes": "Unweighted 8-split Open ASR v1 mean across ami (7.55), earnings22 (8.54), gigaspeech (6.53), librispeech_clean (1.04), librispeech_other (2.16), spgispeech (1.87), tedlium (2.05), voxpopuli (6.96) = 4.5875%; official normalizer/eval_utils.score_results (merge_compounds=True); model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, default 3-beam generation_config; live Space v1.16.3 7-public-split mean is 4.95% and 9-split (incl. private) mean is 5.52%"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "rtfx",
+        "value": 205.56,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/evaleval/EEE_datastore/discussions/249",
+        "notes": "Unweighted 8-split mean RTFx on 1x NVIDIA H200 across ami (119.14), earnings22 (170.86), gigaspeech (159.41), librispeech_clean (295.88), librispeech_other (278.92), spgispeech (291.68), tedlium (135.94), voxpopuli (192.62) = 205.56x (batch_size=64 on librispeech/spgispeech/tedlium, batch_size=32 on ami/earnings22/gigaspeech/voxpopuli); live Space v1.16.3 official H200 aggregate RTFx is 254.07x (batch_size=64)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
         "task": "spgispeech_wer",
         "value": 1.87,
         "date": "2026-11-21",
         "verified": false,
         "source": "https://github.com/huggingface/open_asr_leaderboard/pull/298",
-        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, default generation_config (3-beam); independently reproduced verbatim by @ebezzam"
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, default generation_config (3-beam), official merge_compounds=True; independently reproduced verbatim by @ebezzam"
       },
       {
         "dataset": "hf-audio/open-asr-leaderboard",
@@ -152,7 +170,79 @@
         "date": "2026-11-21",
         "verified": false,
         "source": "https://github.com/huggingface/open_asr_leaderboard/pull/298",
-        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, default generation_config (3-beam); independently reproduced verbatim by @ebezzam"
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, default generation_config (3-beam), official merge_compounds=True; independently reproduced verbatim by @ebezzam"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "librispeech_clean_wer",
+        "value": 1.04,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/jobs/oruk/6b06cea5d91f621b93078b86",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, default generation_config (3-beam), official merge_compounds=True (standard jiwer merge_compounds=False: 1.40%)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "librispeech_other_wer",
+        "value": 2.16,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/jobs/oruk/6b06cea5d91f621b93078b86",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, default generation_config (3-beam), official merge_compounds=True (standard jiwer merge_compounds=False: 2.60%)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "tedlium_wer",
+        "value": 2.05,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/jobs/oruk/6b06d0efb6a90bbe997d22ea",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=64, source_dataset=sanchit-gandhi/tedlium-data, default generation_config (3-beam), official merge_compounds=True (standard jiwer merge_compounds=False: 2.33%)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "common_voice_wer",
+        "value": 6.61,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/jobs/oruk/6b06d49cd91f621b9307975d",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=32, default generation_config (3-beam), official merge_compounds=True (standard jiwer merge_compounds=False: 7.10%)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "voxpopuli_wer",
+        "value": 6.96,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/jobs/oruk/6b06d49cd91f621b9307975d",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=32, default generation_config (3-beam), official merge_compounds=True (standard jiwer merge_compounds=False: 7.29%)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "ami_wer",
+        "value": 7.55,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/jobs/oruk/6b06d49cd91f621b9307975d",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=32, default generation_config (3-beam), official merge_compounds=True (standard jiwer merge_compounds=False: 7.99%)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "gigaspeech_wer",
+        "value": 6.53,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/jobs/oruk/6b06d49cd91f621b9307975d",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=32, default generation_config (3-beam), official merge_compounds=True (standard jiwer merge_compounds=False: 7.14%)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "earnings22_wer",
+        "value": 8.54,
+        "date": "2026-11-25",
+        "verified": false,
+        "source": "https://huggingface.co/jobs/oruk/6b06d49cd91f621b9307975d",
+        "notes": "model_rev=8c2a8871f1304aa2f634da4fb95e24438c4945b9, bf16, H200, batch_size=32, default generation_config (3-beam), official merge_compounds=True (standard jiwer merge_compounds=False: 8.91%)"
       }
     ],
     "source": "api:evalResults"
@@ -183,10 +273,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "hf-audio/open_asr_leaderboard",
-        "oruk/fourier-2b-local"
+        "oruk/fourier-2b-local",
+        "oruk/oruk-fourier-2b"
       ]
     },
     "source": "api:spaces"

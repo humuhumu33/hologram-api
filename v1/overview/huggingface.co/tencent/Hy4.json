@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "tencent/Hy4",
-  "revision": "c10c0de5b6f850703fb0a90e65d1c32b558b9167",
-  "manifest": "blake3:fee4247eb57610f2c617cab56912d45e12fe968f85f58fca9fd4eaf7521aa47e",
+  "revision": "d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d",
+  "manifest": "blake3:a141e819ae182a30d156f00854b7820e89596be4de9b3872c0a116138fbe8879",
   "addressed": true,
-  "generated": "2026-11-20",
+  "generated": "2026-11-26",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Hy4",
-    "readme": "file:README.md@sha256:d6c27b4943d03ec38e2ff0f0451d00419bb8cf8ea9403cb27db49ddeff854850",
+    "readme": "file:README.md@sha256:e9a9ecee3a12b3b0d52f91a2438f116857e2f9bc646d6cfc436f89eed791383d",
     "config": "file:config.json@sha256:dab00b0f4c9265f650eabccc1033bd6aa29080cf1459856a9f2a06ae074d7714"
   },
   "summary": {
-    "value": "Hy4 is a new-generation Mixture-of-Experts (MoE) flagship model developed by the Tencent Hy Team, supporting text, image, and video understanding. The language backbone comprises 770B total parameters, of which 49B are activated per token.",
-    "source": "file:README.md@sha256:d6c27b4943d03ec38e2ff0f0451d00419bb8cf8ea9403cb27db49ddeff854850"
+    "value": "Hy4 is a new-generation Mixture-of-Experts (MoE) flagship model developed by the Tencent Hy Team, supporting text and image understanding. The language backbone comprises 770B total parameters, of which 49B are activated per token.",
+    "source": "file:README.md@sha256:e9a9ecee3a12b3b0d52f91a2438f116857e2f9bc646d6cfc436f89eed791383d"
   },
   "glance": {
     "task": {
@@ -80,15 +80,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-20",
+      "value": "2026-11-26",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 87,
+      "value": 336,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 89,
+      "value": 2898,
       "source": "api:downloadsAllTime"
     }
   },
@@ -134,16 +134,94 @@
       "source": "file:config.json@sha256:dab00b0f4c9265f650eabccc1033bd6aa29080cf1459856a9f2a06ae074d7714#vision_config"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "collinear-ai/cwe-bench",
+        "task": "resolve_rate",
+        "value": 63.8,
+        "date": "2026-11-25T00:44:33.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/spaces/collinear-ai/cwe-bench-leaderboard",
+        "notes": "Claude Code harness, 4 rollouts per task, 1-hour agent limit"
+      },
+      {
+        "dataset": "datacurve/deep-swe",
+        "task": "deep_swe",
+        "value": 74.9,
+        "date": "2026-11-20",
+        "verified": false,
+        "source": "https://huggingface.co/tencent/Hy4",
+        "notes": "DeepSWE v1.1, mini-swe-agent."
+      },
+      {
+        "dataset": "harborframework/terminal-bench",
+        "task": "terminalbench_4",
+        "value": 44.4,
+        "date": "2026-11-20",
+        "verified": false,
+        "source": "https://huggingface.co/tencent/Hy4",
+        "notes": "Claude Code harness, up to 500 turns, 13 h timeout per trial."
+      },
+      {
+        "dataset": "mercor/apex-agents",
+        "task": "apex-agents",
+        "value": 75.2,
+        "date": "2026-11-20",
+        "verified": false,
+        "source": "https://huggingface.co/tencent/Hy4",
+        "notes": "APEX-Agents v1.1, pass@1, official Loop harness."
+      },
+      {
+        "dataset": "agents-last-exam/agents-last-exam",
+        "task": "overall-pass-rate",
+        "value": 41,
+        "date": "2026-11-20",
+        "verified": false,
+        "source": "https://huggingface.co/tencent/Hy4",
+        "notes": "Agents' Last Exam v1.1, pass rate."
+      },
+      {
+        "dataset": "cais/hle",
+        "task": "hle",
+        "value": 59.1,
+        "date": "2026-11-20",
+        "verified": false,
+        "source": "https://huggingface.co/tencent/Hy4",
+        "notes": "Full set, with tools."
+      },
+      {
+        "dataset": "harborframework/terminal-bench-science",
+        "task": "terminalbenchscience_0_1",
+        "value": 19.8,
+        "date": "2026-11-20",
+        "verified": false,
+        "source": "https://huggingface.co/tencent/Hy4",
+        "notes": "Claude Code harness, up to 500 turns, 13 h timeout per trial."
+      },
+      {
+        "dataset": "MMMU/MMMU_Pro",
+        "task": "mmmu_pro_standard_10_options",
+        "value": 78.6,
+        "date": "2026-11-20",
+        "verified": false,
+        "source": "https://huggingface.co/tencent/Hy4"
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
-        "Quantized": 1
+        "Quantized": 15,
+        "Fine tuned": 6
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 1
+        "quantized": 15,
+        "finetune": 6
       },
       "source": "api:childrenModelCount"
     }
@@ -179,9 +257,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "fastgpu/vram-and-gpu-cost-calculator"
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "quantid/measurement-lab"
       ]
     },
     "source": "api:spaces"
