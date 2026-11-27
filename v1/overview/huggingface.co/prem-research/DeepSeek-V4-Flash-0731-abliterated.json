@@ -1,0 +1,156 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "prem-research/DeepSeek-V4-Flash-0731-abliterated",
+  "revision": "457210de3a9d27d8142407cd0dac7b6ed6ad9325",
+  "manifest": "blake3:27ed682133ae6ac563925f2b5cf60bced9e6f7caa51ce89639ec802c8bf34a23",
+  "addressed": true,
+  "generated": "2026-11-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/prem-research/DeepSeek-V4-Flash-0731-abliterated",
+    "readme": "file:README.md@sha256:a5f515a18b89468c2bb412bd1f2aa96ae1c27e38fa4feb70aaf9c0b633d2729d",
+    "config": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023"
+  },
+  "summary": {
+    "value": "Steered modules: attention obproj + shared-expert downproj + top-8 most-routed MoE experts' downproj slices per layer. Layers 17–36, k=6 neighbors.",
+    "source": "file:README.md@sha256:a5f515a18b89468c2bb412bd1f2aa96ae1c27e38fa4feb70aaf9c0b633d2729d"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 304180418494,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "DeepSeek V4",
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek_v4",
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#max_position_embeddings"
+    },
+    "precision": {
+      "value": "INT8 97%, FP8 2%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "deepseek-ai/DeepSeek-V4-Flash-0731"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-08-12",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-08-12",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 346232,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 43,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 1,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 129280,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "fp8",
+      "source": "file:config.json@sha256:6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023#quantization_config"
+    }
+  },
+  "datasets": {
+    "value": [
+      "Bahushruth/abliteration-harmful-enriched",
+      "mlabonne/harmful_behaviors",
+      "mlabonne/harmless_alpaca",
+      "HuggingFaceH4/no_robots"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

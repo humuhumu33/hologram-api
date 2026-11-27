@@ -1,0 +1,158 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "the-jb/Integral-9B",
+  "revision": "964cba0d633fb74e83d9c1092914df31715332e2",
+  "manifest": "blake3:57fdfdd8c0d7f4d8a8833710e3b3451c3bc2970b6c797b7af9c24e457ab91b7b",
+  "addressed": true,
+  "generated": "2026-11-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/the-jb/Integral-9B",
+    "readme": "file:README.md@sha256:0aa6ce96bd0d7d05fa001108d70c711e0b32eadf2b1d60880f16ec2378dfc153",
+    "config": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb"
+  },
+  "summary": {
+    "value": "Integral is a unified multimodal model that extends pretrained vision-language models with image generation through shared visual representations. Built upon Qwen3.5-9B, Integral supports image understanding, text-to-image generation, and image editing within a single framework.",
+    "source": "file:README.md@sha256:0aa6ce96bd0d7d05fa001108d70c711e0b32eadf2b1d60880f16ec2378dfc153"
+  },
+  "glance": {
+    "task": {
+      "value": "Any to any",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 10958399386,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Integral",
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#model_type"
+    },
+    "architecture_id": {
+      "value": "integral",
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 82%, FP32 18%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-24",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-25",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 193,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:d47ea3600d2832907ab280e1efd9cde17ef5be4da157a851dc9121da36cc78fb#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSeq2SeqLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.31237",
+        "title": "Let Vision-Language Models Generate Images through Their Representations",
+        "first_author": "JB Kim",
+        "authors": 8,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/integral-9b"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Sage-Med/Sage-Med-Preview",
+  "revision": "428caa193447fc667db864ad6b43756059d0b734",
+  "manifest": "blake3:91bff94a040c0ca24019167dd4e2c4af544de43da2a31d2c814612084341ab2e",
+  "addressed": true,
+  "generated": "2026-11-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Sage-Med/Sage-Med-Preview",
+    "readme": "file:README.md@sha256:a489ff57561d12c15f21de20f249dc3f8a3227c11e1fbffaabfafd5d89ec1fc0",
+    "config": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa"
+  },
+  "summary": {
+    "value": "Sage-Med-Preview is a medical multimodal model developed by the Shanghai Artificial Intelligence Laboratory, built on Intern-S2-Preview with 35B total and 3B active parameters. It brings medical knowledge, image understanding, report generation and visual grounding into one model.",
+    "source": "file:README.md@sha256:a489ff57561d12c15f21de20f249dc3f8a3227c11e1fbffaabfafd5d89ec1fc0"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 35253613888,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Intern S2 Preview",
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#model_type"
+    },
+    "architecture_id": {
+      "value": "intern_s2_preview",
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "internlm/Intern-S2-Preview"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-25",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 110,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 251392,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "intern_s2_preview",
+      "source": "file:config.json@sha256:fbf94f03083a26b0110972f0361bdcc7baaf568edf298cb2c0f7acda1a927bfa#vision_config"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.34575",
+        "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+        "first_author": "Med Team",
+        "authors": 108,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}

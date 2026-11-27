@@ -1,0 +1,148 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "prithivMLmods/shot-reader-v2-MTP-Repacked-GGUF",
+  "revision": "3eff4806e7bd9277098e59de61bd2b7e865a0928",
+  "manifest": "blake3:498ed917ed78d9868772371047c95cb536ed930c979267da31cdf8235be8c3b8",
+  "addressed": true,
+  "generated": "2026-11-27",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/prithivMLmods/shot-reader-v2-MTP-Repacked-GGUF",
+    "readme": "file:README.md@sha256:54c7f842b8978510f695579f72929521b39325a2b46170030793260337d6d3bc",
+    "config": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d"
+  },
+  "summary": {
+    "value": "shot-reader-v2-MTP-Repacked-GGUF is a 9.7B Qwen 3.5 model for vision language by prithivMLmods, released Nov 2026, under Apache 2.0.",
+    "source": "derived:template"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 9653104368,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "voyager-so/shot-reader-v2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-24",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 1,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 664,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5_vision",
+      "source": "file:config.json@sha256:36564296b534e2722f1de01bd7c6ed9c63ae16fa4f72251d1b1285c688369e4d#vision_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}
