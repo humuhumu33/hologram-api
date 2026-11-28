@@ -1,16 +1,16 @@
 {
   "format": "hologram.overview/v1",
   "name": "black-forest-labs/FLUX.1-Kontext-dev",
-  "revision": "24e9dedc4ef646698dc8eb4e18ae2cec3c9fea0d",
+  "revision": "5b73edc910e96f4bf9588a4708e2b9a6d0755123",
   "addressed": false,
-  "generated": "2026-10-16",
+  "generated": "2026-11-28",
   "provenance": {
     "api": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-Kontext-dev",
-    "readme": "file:README.md@sha256:f8047bf6192e1d7d58da378efa1419861eda4c45c1a34b53bbb7e4dd68a72ff7"
+    "readme": "file:README.md@sha256:d6732aaf3a3399d27fc654d99be2315b427beea05e15171fd7566bc1c60ee86f"
   },
   "summary": {
     "value": "FLUX.1 Kontext [dev] is a 12 billion parameter rectified flow transformer capable of editing images based on text instructions. For more information, please read our blog post and our technical report.",
-    "source": "file:README.md@sha256:f8047bf6192e1d7d58da378efa1419861eda4c45c1a34b53bbb7e4dd68a72ff7"
+    "source": "file:README.md@sha256:d6732aaf3a3399d27fc654d99be2315b427beea05e15171fd7566bc1c60ee86f"
   },
   "glance": {
     "task": {
@@ -63,32 +63,55 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-01-01",
+      "value": "2026-11-19",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 2906,
+      "value": 2994,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 3909319,
+      "value": 4184328,
       "source": "api:downloadsAllTime"
     }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "hongzhuyi/VDEBench",
+        "task": "local",
+        "value": 0.423,
+        "date": "2026-11-05T09:01:39.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/hongzhuyi/VDEBench/blob/main/results/2026-11-05/flux1_kontext_dev/results.json",
+        "notes": "local setting, n=3,506, PaddleOCR-VL; mean of block-pooled IoU, CDM, BLEU-4 and TEDS; round half up to 3 decimals"
+      },
+      {
+        "dataset": "hongzhuyi/VDEBench",
+        "task": "global",
+        "value": 0.321,
+        "date": "2026-11-05T09:01:39.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/hongzhuyi/VDEBench/blob/main/results/2026-11-05/flux1_kontext_dev/results.json",
+        "notes": "global setting, n=3,506, PaddleOCR-VL; mean of block-pooled IoU, CDM, BLEU-4 and TEDS; round half up to 3 decimals"
+      }
+    ],
+    "source": "api:evalResults"
   },
   "family": {
     "children": {
       "value": {
         "Adapter": 246,
-        "Quantized": 24,
-        "Fine tuned": 64
+        "Quantized": 26,
+        "Fine tuned": 62
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
         "adapter": 246,
-        "quantized": 24,
-        "finetune": 64
+        "quantized": 26,
+        "finetune": 62
       },
       "source": "api:childrenModelCount"
     }
@@ -98,11 +121,6 @@
       "value": [
         {
           "provider": "fal-ai",
-          "status": "live",
-          "task": "image-to-image"
-        },
-        {
-          "provider": "replicate",
           "status": "live",
           "task": "image-to-image"
         },
@@ -132,8 +150,8 @@
       "count": 100,
       "top": [
         "black-forest-labs/FLUX.1-Kontext-Dev",
-        "ysharma/Workflow1111",
-        "prithivMLmods/Photo-Mate-i2i"
+        "prithivMLmods/Photo-Mate-i2i",
+        "kontext-community/kontext-relight"
       ]
     },
     "source": "api:spaces"
