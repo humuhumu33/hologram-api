@@ -1,0 +1,159 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "tencent/Hy-MT3-30B-A3B-FP8",
+  "revision": "2f9b56b50b9e0697853a625db6766219493fb96d",
+  "manifest": "blake3:42c467ee5101498442e6fe8a61c69826023148b136674765defc75f82a053e55",
+  "addressed": true,
+  "generated": "2026-11-29",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/tencent/Hy-MT3-30B-A3B-FP8",
+    "readme": "file:README.md@sha256:504724e090c8d91d66754a47f7b7e0c90d669ed5f78fe36053c749f2416efe34",
+    "config": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730"
+  },
+  "summary": {
+    "value": "Hy-MT3 is the third generation of the Tencent Hy multilingual translation model family. It includes three model sizes: 1.8B, 7B, and 30B-A3B (MoE), and expands language coverage from 38 languages in Hy-MT2 to 102 languages.",
+    "source": "file:README.md@sha256:504724e090c8d91d66754a47f7b7e0c90d669ed5f78fe36053c749f2416efe34"
+  },
+  "glance": {
+    "task": {
+      "value": "Translation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 30064725984,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Hy V3",
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#model_type"
+    },
+    "architecture_id": {
+      "value": "hy_v3",
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP8 98%, BF16 2%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "tencent/Hy-MT3-30B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 358,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 48,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 120832,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#max_position_embeddings"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 11158840.0,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "fp8",
+      "source": "file:config.json@sha256:b6a6fc8c0cfe4037d7367e7e04f4f6e55b913626c5f0948dc4c493c22a46d730#quantization_config"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2611.27673",
+        "title": "Hy-MT3: More Accurate, Robust and Practical Multilingual Translation Models in the Wild",
+        "first_author": "Mao Zheng",
+        "authors": 12,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}
