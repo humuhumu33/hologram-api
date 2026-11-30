@@ -1,0 +1,257 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nyralabs/CrisperWhisper",
+  "revision": "5a513ffabb3429bb61da3521c4e24fbd33ec3e7c",
+  "manifest": "blake3:c9d36f355307fa8896e2b4ed05c8da2decd1a629e8e015fcdc4ee5b944ac0b9a",
+  "addressed": true,
+  "generated": "2026-11-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nyralabs/CrisperWhisper",
+    "readme": "file:README.md@sha256:494d65eede5833ef8b14d0fb7cdda8048bfa120d45770b6c80e35e1af7fbc61f",
+    "config": "file:config.json@sha256:197e2b43c62c5d8b5d6dec4d4663fff3b7c13dcfb04c7dbecc5da1f8f2b13c21"
+  },
+  "summary": {
+    "value": "CrisperWhisper is an advanced variant of OpenAI's Whisper, designed for fast, precise, and verbatim speech recognition with accurate (crisp) word-level timestamps.",
+    "source": "file:README.md@sha256:494d65eede5833ef8b14d0fb7cdda8048bfa120d45770b6c80e35e1af7fbc61f"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1609879040,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Whisper",
+      "source": "file:config.json@sha256:197e2b43c62c5d8b5d6dec4d4663fff3b7c13dcfb04c7dbecc5da1f8f2b13c21#model_type"
+    },
+    "architecture_id": {
+      "value": "whisper",
+      "source": "file:config.json@sha256:197e2b43c62c5d8b5d6dec4d4663fff3b7c13dcfb04c7dbecc5da1f8f2b13c21#model_type"
+    },
+    "precision": {
+      "value": "FP16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "de",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "openai/whisper-large-v3"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2024-08-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-07-22",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 347,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1405178,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:197e2b43c62c5d8b5d6dec4d4663fff3b7c13dcfb04c7dbecc5da1f8f2b13c21#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1280,
+      "source": "file:config.json@sha256:197e2b43c62c5d8b5d6dec4d4663fff3b7c13dcfb04c7dbecc5da1f8f2b13c21#d_model"
+    },
+    "vocab": {
+      "value": 51866,
+      "source": "file:config.json@sha256:197e2b43c62c5d8b5d6dec4d4663fff3b7c13dcfb04c7dbecc5da1f8f2b13c21#vocab_size"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "mean_wer",
+        "value": 6.67,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "rtfx",
+        "value": 84.05,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "ami_wer",
+        "value": 8.71,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "earnings22_wer",
+        "value": 12.89,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "gigaspeech_wer",
+        "value": 10.24,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "librispeech_clean_wer",
+        "value": 1.82,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "librispeech_other_wer",
+        "value": 4,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "spgispeech_wer",
+        "value": 2.7,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "tedlium_wer",
+        "value": 3.2,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "voxpopuli_wer",
+        "value": 9.82,
+        "date": "2024-08-29",
+        "verified": false,
+        "source": "https://huggingface.co/hf-audio"
+      }
+    ],
+    "source": "api:evalResults"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Adapter": 1,
+        "Quantized": 2,
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "adapter": 1,
+        "quantized": 2,
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSpeechSeq2Seq",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2408.16589",
+        "title": "CrisperWhisper: Accurate Timestamps on Verbatim Speech Transcriptions",
+        "first_author": "Laurin Wagner",
+        "authors": 3,
+        "year": "2024"
+      },
+      {
+        "id": "2110.13900",
+        "title": "WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing",
+        "first_author": "Sanyuan Chen",
+        "authors": 19,
+        "year": "2021"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 18,
+      "top": [
+        "nyralabs/crisperwhisper2-controllable-asr",
+        "rafaaa2105/subtitles-translation",
+        "Conexion/nyrahealth-CrisperWhisper"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

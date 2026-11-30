@@ -1,0 +1,131 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "InfiX-ai/InfiX-V1-base",
+  "revision": "8c82757410bd4b7be9edfd011e7fa428ede85513",
+  "addressed": false,
+  "generated": "2026-11-30",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/InfiX-ai/InfiX-V1-base",
+    "readme": "file:README.md@sha256:62df696125e08a28b8215a5228c30983ac9557044e4bfa80b33e10b15bfa4815",
+    "config": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa"
+  },
+  "summary": {
+    "value": "InfiX-V1-base is the pre-trained base model of InfiX-V1, a Mixture-of-Experts (MoE) language model with 209B total parameters and 14B activated per token, pre-trained on 13.36T tokens. It is intended for continued pre-training, domain adaptation, and post-training research.",
+    "source": "file:README.md@sha256:62df696125e08a28b8215a5228c30983ac9557044e4bfa80b33e10b15bfa4815"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "experts": {
+      "value": 288,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 13,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Infix V1",
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#model_type"
+    },
+    "architecture_id": {
+      "value": "infix_v1",
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#max_position_embeddings"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2026-11-20",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-30",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 31,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 42,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 129280,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#max_position_embeddings"
+    },
+    "experts": {
+      "value": 288,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 13,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000000.0,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:9b2ec9c907c7347c2fa776e11241cacbe43f453c322ceed96d0ef4bf5ce042fa#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}
