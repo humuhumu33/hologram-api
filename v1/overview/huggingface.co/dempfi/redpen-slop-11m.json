@@ -1,0 +1,172 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dempfi/redpen-slop-11m",
+  "revision": "6e272b5611be78135b2b932682a4d701eb50eaae",
+  "manifest": "blake3:846e20d850fa0c297d181b106d479098e18b01bdea4574204125b3bedd19ab2c",
+  "addressed": true,
+  "generated": "2026-12-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dempfi/redpen-slop-11m",
+    "readme": "file:README.md@sha256:0b7e2103810bae577349f15a8f1cf6013a09904acddf81888c93af762ad5abe0",
+    "config": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682"
+  },
+  "summary": {
+    "value": "A linter for LLM prose. Redpen is an 11M-parameter token classifier that underlines the slop in a sentence, word by word.",
+    "source": "file:README.md@sha256:0b7e2103810bae577349f15a8f1cf6013a09904acddf81888c93af762ad5abe0"
+  },
+  "glance": {
+    "task": {
+      "value": "Token classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 11105282,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "BERT",
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#model_type"
+    },
+    "architecture_id": {
+      "value": "bert",
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#model_type"
+    },
+    "context": {
+      "value": 512,
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "google/bert_uncased_L-4_H-256_A-4"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-27",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 585,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 4,
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 256,
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#hidden_size"
+    },
+    "heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#num_attention_heads"
+    },
+    "vocab": {
+      "value": 30522,
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#vocab_size"
+    },
+    "context": {
+      "value": 512,
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:c776269f78c25702cf1de8dc07a5058d4dd00b9b3ebce07d2ea2147b53ebb682#tie_word_embeddings"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "Held-out human verdicts",
+        "task": "Precision (strict, threshold 0.99)",
+        "value": 0.97,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Held-out human verdicts",
+        "task": "ROC AUC",
+        "value": 0.901,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Held-out human verdicts",
+        "task": "Average precision",
+        "value": 0.91,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Held-out human verdicts",
+        "task": "F1 (threshold 0.5)",
+        "value": 0.802,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForTokenClassification",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

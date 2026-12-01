@@ -1,17 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "ccore/Inkling-2-Mini-3D-Coder",
-  "revision": "a186b57420e1f6a6f6c6160c52ca0fbc69c7a0a9",
-  "manifest": "blake3:c1e573cd4beef90ab66b3dad8d23239ba52213adaa5ae8fe7a449960f68057fe",
+  "revision": "4f0da7ac82069f402dc4efe401c40374c288350a",
+  "manifest": "blake3:80d58558291d05209e456e38d281497d3d282c23296d5e6abecda490c482a3f9",
   "addressed": true,
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "provenance": {
     "api": "https://huggingface.co/api/models/ccore/Inkling-2-Mini-3D-Coder",
-    "readme": "file:README.md@sha256:11804bad71e09ffd1f84dfbde943a3b8992dc635711cddd433caee89112eed5d"
+    "readme": "file:README.md@sha256:90209e775a4a2c8bf5bc8773e426adc043f50c7f5e8e776eeac2a717ce3f0fcd",
+    "config": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752"
   },
   "summary": {
     "value": "Inkling 2 Mini-3D-Coder generates interactive Three.js scenes with roughly 34–86% fewer output tokens in my tests. The LoRA used 34.7% fewer tokens on average across 19 scenes, and the strongest result I saw used 86.8% fewer.",
-    "source": "file:README.md@sha256:11804bad71e09ffd1f84dfbde943a3b8992dc635711cddd433caee89112eed5d"
+    "source": "file:README.md@sha256:90209e775a4a2c8bf5bc8773e426adc043f50c7f5e8e776eeac2a717ce3f0fcd"
   },
   "glance": {
     "task": {
@@ -31,20 +32,32 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 26070385152,
-      "source": "api:gguf.total"
+      "value": 26388641280,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#num_experts_per_tok"
     },
     "architecture": {
       "value": "Inkling2 Loop",
-      "source": "api:config.model_type"
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#model_type"
     },
     "architecture_id": {
       "value": "inkling2_loop",
-      "source": "api:config.model_type"
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#model_type"
     },
     "context": {
       "value": 1048576,
       "source": "api:gguf.context_length"
+    },
+    "precision": {
+      "value": "BF16 100%",
+      "source": "api:safetensors.parameters"
     },
     "format": {
       "value": "GGUF",
@@ -83,24 +96,60 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 97,
+      "value": 172,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 23424,
+      "value": 41088,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2304,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 201024,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#vocab_size"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#num_experts_per_tok"
+    },
+    "vision_encoder": {
+      "value": "inkling2_vision",
+      "source": "file:config.json@sha256:bf71791da143a6f0871db6df94f550d8b2789143844682f0c85cf97a2fc20752#vision_config"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 2
+        "Adapter": 2,
+        "Quantized": 3
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 2
+        "adapter": 2,
+        "quantized": 3
       },
       "source": "api:childrenModelCount"
     }
@@ -114,9 +163,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "hugging-apps/inkling-2-mini-3d-coder"
+        "hugging-apps/inkling-2-mini-3d-coder",
+        "VIDraft/AI-Model-Market"
       ]
     },
     "source": "api:spaces"

@@ -1,0 +1,237 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "ibm-granite/granite-vision-5.0-4b",
+  "revision": "3f336654d2c97e104c69039dbaa86aad50754069",
+  "manifest": "blake3:b4daedbef677ee09e5ec10f9867d99cb8fdd1f6cef029ce07e57433e50ed4e7d",
+  "addressed": true,
+  "generated": "2026-12-01",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/ibm-granite/granite-vision-5.0-4b",
+    "readme": "file:README.md@sha256:ac18f45f32f66cb5c1edf7269cdbcd9d994dd21bd1ea919aa6a151c7592b8023",
+    "config": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469"
+  },
+  "summary": {
+    "value": "Model Summary: Granite Vision 5.0 4B is a compact vision-language model (VLM) for visual document understanding. It extracts data from charts, converts complex tables into structured formats, captures fields from forms and invoices, and describes images, figures and diagrams.",
+    "source": "file:README.md@sha256:ac18f45f32f66cb5c1edf7269cdbcd9d994dd21bd1ea919aa6a151c7592b8023"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 3997203904,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Granite 4 Vision",
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#model_type"
+    },
+    "architecture_id": {
+      "value": "granite4_vision",
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "ja",
+        "pt",
+        "ar",
+        "cs",
+        "it",
+        "ko",
+        "nl",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "google/siglip2-so400m-patch16-384"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-10-14",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-11-29",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 36,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 247,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#hidden_size"
+    },
+    "heads": {
+      "value": 40,
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 100352,
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#vocab_size"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "siglip_vision_model",
+      "source": "file:config.json@sha256:f359b665851041fd2fbc53f14a2f92d3224d48b30028f184df7139f5d31ac469#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "1911.10683",
+        "title": "Image-based table recognition: data, model, and evaluation",
+        "first_author": "Xu Zhong",
+        "authors": 3,
+        "year": "2019"
+      },
+      {
+        "id": "2603.11243",
+        "title": "Self-Speculative Decoding for LLM-based ASR with CTC Encoder Drafts",
+        "first_author": "George Saon",
+        "authors": 6,
+        "year": "2026"
+      },
+      {
+        "id": "2502.09927",
+        "title": "Granite Vision: a lightweight, open-source multimodal model for enterprise Intelligence",
+        "first_author": "Granite Vision Team",
+        "authors": 63,
+        "year": "2025"
+      },
+      {
+        "id": "2603.27064",
+        "title": "ChartNet: A Million-Scale, High-Quality Multimodal Dataset for Robust Chart Understanding",
+        "first_author": "Jovana Kondic",
+        "authors": 27,
+        "year": "2026"
+      },
+      {
+        "id": "2402.03300",
+        "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+        "first_author": "Zhihong Shao",
+        "authors": 9,
+        "year": "2024"
+      },
+      {
+        "id": "2203.12555",
+        "title": "GriTS: Grid table similarity metric for table structure recognition",
+        "first_author": "Brandon Smock",
+        "authors": 3,
+        "year": "2022"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "ibm-granite/ChartNet"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 5,
+      "top": [
+        "ibm-granite/granite-vision-5.0-4b",
+        "VIDraft/AI-Model-Market",
+        "ibm-granite/granite-embedding-748m-vision-r2"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
