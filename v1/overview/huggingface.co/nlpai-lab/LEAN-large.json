@@ -1,0 +1,128 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nlpai-lab/LEAN-large",
+  "revision": "637410ad3f5adf91ef88846a65dbfb286a820b26",
+  "manifest": "blake3:cc84372039f333803daa48bdeff16fe273bc0836df1a12fd2a0c704640c8ea2a",
+  "addressed": true,
+  "generated": "2026-12-03",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nlpai-lab/LEAN-large",
+    "readme": "file:README.md@sha256:3f64337366b276220fffa904a66354427e19b262a1a160199227462db19616fe",
+    "config": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac"
+  },
+  "summary": {
+    "value": "LEAN-large is a lightweight extractive context compressor for retrieval-augmented generation, from the paper LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training. It follows the training recipe of LEAN-base with a ModernBERT-large encoder.",
+    "source": "file:README.md@sha256:3f64337366b276220fffa904a66354427e19b262a1a160199227462db19616fe"
+  },
+  "glance": {
+    "task": {
+      "value": "Question answering",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 394781696,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Modernbert",
+      "source": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac#model_type"
+    },
+    "architecture_id": {
+      "value": "modernbert",
+      "source": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac#model_type"
+    },
+    "context": {
+      "value": 8192,
+      "source": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "answerdotai/ModernBERT-large"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-02",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 28,
+      "source": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac#num_attention_heads"
+    },
+    "vocab": {
+      "value": 50368,
+      "source": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac#vocab_size"
+    },
+    "context": {
+      "value": 8192,
+      "source": "file:config.json@sha256:5345ab069d3f66951bf6d64d05c61e0ab2688239811dbac30e89157d56509fac#max_position_embeddings"
+    }
+  },
+  "datasets": {
+    "value": [
+      "hotpotqa/hotpot_qa",
+      "google-research-datasets/natural_questions"
+    ],
+    "source": "api:cardData.datasets"
+  }
+}

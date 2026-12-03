@@ -1,17 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "goldhub/YuE2-RS-FTW-4.6B",
-  "revision": "847a09902630df5a41bfb8eba30b303ad0ca4a8d",
-  "manifest": "blake3:f03c234c3b8ff9b858fbe1045b23ed078a358de6c7dd069ad2690b040b29de69",
+  "revision": "a9bc6f5ec3578ad12ffaff6efc74721bf4caa1aa",
+  "manifest": "blake3:b3f84872368c7e96263b5041cfc41b92b5bcbb071f4e4ee7ac617a13e2287789",
   "addressed": true,
-  "generated": "2026-12-01",
+  "generated": "2026-12-03",
   "provenance": {
     "api": "https://huggingface.co/api/models/goldhub/YuE2-RS-FTW-4.6B",
-    "readme": "file:README.md@sha256:b1e4f5ad87a9f5b1f2c42035f47af3809ed2d534033347d0cc681fb8d3c792e7"
+    "readme": "file:README.md@sha256:46472363c04cf8d43cc8297c4cfa9923243a479bdb86f5bb32dcb2c207f99f66",
+    "config": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716"
   },
   "summary": {
-    "value": "28 layers become 38, 3.63 B parameters become 4.64 B, and not one of the original weights is lost on the way. FTW 4.6B is Ruach Studio's own model, grown from m-a-p's YuE2-3B and in training now on three RTX 3090s in one home studio.",
-    "source": "file:README.md@sha256:b1e4f5ad87a9f5b1f2c42035f47af3809ed2d534033347d0cc681fb8d3c792e7"
+    "value": "28 layers become 38, 3.63 B parameters become 4.64 B, and not one of the original weights is lost on the way. FTW 4.6B is Ruach Studio's own model, grown in depth from m-a-p's YuE2-3B, the open lyrics-to-song model with no equal, and trained on three RTX 3090s in one home studio.",
+    "source": "file:README.md@sha256:46472363c04cf8d43cc8297c4cfa9923243a479bdb86f5bb32dcb2c207f99f66"
   },
   "glance": {
     "task": {
@@ -29,6 +30,30 @@
         "audio"
       ],
       "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4637404224,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Yue2",
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#model_type"
+    },
+    "architecture_id": {
+      "value": "yue2",
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#model_type"
+    },
+    "context": {
+      "value": 24576,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
     },
     "license": {
       "value": {
@@ -49,14 +74,13 @@
         "fr",
         "it",
         "el",
-        "pt",
-        "he"
+        "pt"
       ],
       "source": "api:cardData.language"
     },
     "base": {
       "value": {
-        "relation": "Fine tuned from",
+        "relation": "Quantized from",
         "models": [
           "m-a-p/YuE2-3B"
         ]
@@ -68,7 +92,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-28",
+      "value": "2026-12-02",
       "source": "api:lastModified"
     },
     "likes": {
@@ -79,5 +103,48 @@
       "value": 0,
       "source": "api:downloadsAllTime"
     }
+  },
+  "architecture": {
+    "layers": {
+      "value": 38,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 184704,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#vocab_size"
+    },
+    "context": {
+      "value": 24576,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 1000000,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:8661be8f01a6b4a62de1cf14e6c29d322d1e58f916487041a74446d41955b716#tie_word_embeddings"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "goldhub/YuE2-RS-FTW-4.6B-Ring"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

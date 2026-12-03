@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "iman1377/Optimized-Persian-LLM",
-  "revision": "7ff4d1693c8428e2c60d3dc0602ac69e47a30b7a",
-  "manifest": "blake3:018d6b2b868f01b9c6bb1c5df11dcacf772e757453cd07a89d3848b9d8a4fdaf",
+  "revision": "3b9acaf7c9771560464fcb799a5bc7d84a824462",
+  "manifest": "blake3:efa785cafed30e5471ac0ff749660d1b12868a4128b8a9de3e256f0e9a96afd1",
   "addressed": true,
-  "generated": "2026-12-01",
+  "generated": "2026-12-03",
   "provenance": {
     "api": "https://huggingface.co/api/models/iman1377/Optimized-Persian-LLM",
-    "readme": "file:README.md@sha256:2d1f1f173305de53fdb47d182342ba5943751682c40d5d1e03ad4c91618ee9f3",
-    "config": "file:config.json@sha256:533f37134e119004690f98f0cb296424df5ffbfabce707260230928e22abdcb0"
+    "readme": "file:README.md@sha256:316dc1db4bdcc52d12723d3d4e59d6430810f013633d7c5d2eec218d53876cb6",
+    "config": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e"
   },
   "summary": {
-    "value": "English: iman1377/optimized-persian-llm is a self-contained, general-purpose Persian and English Large Language Model built on a surgically optimized 26-layer Gemma-2-2B architecture (dmodel = 2304, Grouped-Query Attention, and an active pruned vocabulary).",
-    "source": "file:README.md@sha256:2d1f1f173305de53fdb47d182342ba5943751682c40d5d1e03ad4c91618ee9f3"
+    "value": "Optimized-Persian-LLM is a Gemma 2 model for text generation by iman1377, released Nov 2026, under Apache 2.0.",
+    "source": "derived:template"
   },
   "glance": {
     "task": {
@@ -33,14 +33,18 @@
     },
     "architecture": {
       "value": "Gemma 2",
-      "source": "file:config.json@sha256:533f37134e119004690f98f0cb296424df5ffbfabce707260230928e22abdcb0#model_type"
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#model_type"
     },
     "architecture_id": {
       "value": "gemma2",
-      "source": "file:config.json@sha256:533f37134e119004690f98f0cb296424df5ffbfabce707260230928e22abdcb0#model_type"
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#model_type"
+    },
+    "context": {
+      "value": 1024,
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#max_position_embeddings"
     },
     "library": {
-      "value": "pytorch",
+      "value": "transformers",
       "source": "api:library_name"
     },
     "license": {
@@ -59,43 +63,80 @@
       ],
       "source": "api:cardData.language"
     },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "iman1377/Optimized-Persian-LLM"
+        ]
+      },
+      "source": "api:baseModels"
+    },
     "released": {
       "value": "2026-11-28",
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-30",
+      "value": "2026-12-02",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 17,
+      "value": 20,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 1080,
+      "value": 1210,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "layers": {
       "value": 26,
-      "source": "file:config.json@sha256:533f37134e119004690f98f0cb296424df5ffbfabce707260230928e22abdcb0#num_hidden_layers"
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#num_hidden_layers"
     },
     "hidden": {
       "value": 2304,
-      "source": "file:config.json@sha256:533f37134e119004690f98f0cb296424df5ffbfabce707260230928e22abdcb0#hidden_size"
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#hidden_size"
     },
     "heads": {
       "value": 8,
-      "source": "file:config.json@sha256:533f37134e119004690f98f0cb296424df5ffbfabce707260230928e22abdcb0#num_attention_heads"
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#num_attention_heads"
     },
     "kv_heads": {
       "value": 4,
-      "source": "file:config.json@sha256:533f37134e119004690f98f0cb296424df5ffbfabce707260230928e22abdcb0#num_key_value_heads"
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#num_key_value_heads"
     },
     "vocab": {
-      "value": 109508,
-      "source": "file:config.json@sha256:533f37134e119004690f98f0cb296424df5ffbfabce707260230928e22abdcb0#vocab_size"
+      "value": 185869,
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#vocab_size"
+    },
+    "context": {
+      "value": 1024,
+      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
     }
   }
 }

@@ -1,0 +1,150 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "inclusionAI/Qwen3.8-27B-UBTree",
+  "revision": "57a986e798cca8475581ebbb9e6e667c753b8776",
+  "manifest": "blake3:9e5373b74b61a6eee67adc738d6c1cfa24001bfe2f76a988cf90255446962aa0",
+  "addressed": true,
+  "generated": "2026-12-03",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/inclusionAI/Qwen3.8-27B-UBTree",
+    "readme": "file:README.md@sha256:c8300859fab1d1f9dbd3bf42afc8da0fc7310909429c5bbd4cf311c688d681fe",
+    "config": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9"
+  },
+  "summary": {
+    "value": "Qwen3.8-27B-UBTree-B16 accelerates Qwen3.8-27B with a five-layer parallel draft network and a trainable bigram selector. The draft produces candidate tokens, the selector connects them into a tree, and Qwen3.8-27B checks the proposed continuations.",
+    "source": "file:README.md@sha256:c8300859fab1d1f9dbd3bf42afc8da0fc7310909429c5bbd4cf311c688d681fe"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 1841887774,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "sglang",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.8-27B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-01",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-02",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 25,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 602,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 5,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 5120,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#hidden_size"
+    },
+    "heads": {
+      "value": 24,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 10000000.0,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9#tie_word_embeddings"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2609.39972",
+        "title": "UBTree: Parallel Tree Drafting via Unigram and Bigram Models for Speculative Decoding",
+        "first_author": "Chumeng Liang",
+        "authors": 9,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  }
+}
