@@ -1,0 +1,174 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "OpenMed/OpenMed-NER-DiseaseDetect-SuperClinical-434M",
+  "revision": "da6257021de179e8479c6b336f8bd274b525646f",
+  "manifest": "blake3:55009415ccc862ed84451c7aeb58fd5b1cdaab121a24da77a82dd656f53590c0",
+  "addressed": true,
+  "generated": "2026-12-04",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/OpenMed/OpenMed-NER-DiseaseDetect-SuperClinical-434M",
+    "readme": "file:README.md@sha256:39f15ceb20a11af72e8a1618798c4157cc81cdce87787819cd51f271dde04351",
+    "config": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5"
+  },
+  "summary": {
+    "value": "Specialized model for Disease Entity Recognition - Disease entities from the BC5CDR dataset",
+    "source": "file:README.md@sha256:39f15ceb20a11af72e8a1618798c4157cc81cdce87787819cd51f271dde04351"
+  },
+  "glance": {
+    "task": {
+      "value": "Token classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 434015235,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Deberta V2",
+      "source": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5#model_type"
+    },
+    "architecture_id": {
+      "value": "deberta-v2",
+      "source": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5#model_type"
+    },
+    "context": {
+      "value": 512,
+      "source": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2025-07-16",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-08-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2814600,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5#num_attention_heads"
+    },
+    "vocab": {
+      "value": 128100,
+      "source": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5#vocab_size"
+    },
+    "context": {
+      "value": 512,
+      "source": "file:config.json@sha256:2d2085086d89140d516e74d8585e36690f70a2f52f95904f6fa4ce311cc9efb5#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForTokenClassification",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "token-classification"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2508.01630",
+        "title": "OpenMed NER: Open-Source, Domain-Adapted State-of-the-Art Transformers for Biomedical NER Across 12 Public Datasets",
+        "first_author": "Maziyar Panahi",
+        "authors": 1,
+        "year": "2025"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 2,
+      "top": [
+        "OpenMed/openmed-clinical-ner",
+        "renyi211/OpenMed_NER"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

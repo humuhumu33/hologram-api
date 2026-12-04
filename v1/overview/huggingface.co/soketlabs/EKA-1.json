@@ -1,16 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "soketlabs/EKA-1",
-  "revision": "32faa85342345e49b98013d923f826414de79561",
-  "addressed": false,
-  "generated": "2026-12-01",
+  "revision": "1d233b573b920066d1fd45f415a68d6786837563",
+  "manifest": "blake3:d2aca5dd9284702bdb8da69288f3e666ce7dc73613d6a25c9c996d48f011e460",
+  "addressed": true,
+  "generated": "2026-12-04",
   "provenance": {
     "api": "https://huggingface.co/api/models/soketlabs/EKA-1",
-    "readme": "file:README.md@sha256:5025395418f764dd055bd053ff4f7f56f541cb9d961b332413c6b6d0f449aa9a"
+    "readme": "file:README.md@sha256:6bbd91e4bb804eff05c25aa95e3619ca4a7710c38c667748596f9944202e6823",
+    "config": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555"
   },
   "summary": {
     "value": "EKA-1 is a Math, Code, and Reasoning(MCR) text model developed under Project EKA, supported and funded by the IndiaAI Mission. It is a Hybrid MoE model with 26.3B total parameters, of which 3.6B are active per token.",
-    "source": "file:README.md@sha256:5025395418f764dd055bd053ff4f7f56f541cb9d961b332413c6b6d0f449aa9a"
+    "source": "file:README.md@sha256:6bbd91e4bb804eff05c25aa95e3619ca4a7710c38c667748596f9944202e6823"
   },
   "glance": {
     "task": {
@@ -33,13 +35,25 @@
       "value": 26300483392,
       "source": "api:safetensors.total"
     },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#num_experts_per_tok"
+    },
     "architecture": {
       "value": "Eka V1",
-      "source": "api:config.model_type"
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#model_type"
     },
     "architecture_id": {
       "value": "eka_v1",
-      "source": "api:config.model_type"
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#model_type"
+    },
+    "context": {
+      "value": 65536,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#max_position_embeddings"
     },
     "precision": {
       "value": "BF16 100%",
@@ -67,16 +81,72 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-01",
+      "value": "2026-12-03",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 20,
+      "value": 30,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 261,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 52,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2688,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 256000,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#vocab_size"
+    },
+    "context": {
+      "value": 65536,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#max_position_embeddings"
+    },
+    "experts": {
+      "value": 128,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000.0,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:f7bba5239e9574647ec8592f5a47b3c7721971ad4fdc6d145a844442725c2555#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {

@@ -1,0 +1,157 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "allenai/Molmo3-8B",
+  "revision": "c142d44cd6a01715a847701b4e6c6c40a5476590",
+  "manifest": "blake3:a6d7a9c28f404d206e4a5e4679ca0d3a514d39153d1300a761942bce9cd1c19c",
+  "addressed": true,
+  "generated": "2026-12-04",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/allenai/Molmo3-8B",
+    "readme": "file:README.md@sha256:84a685219ba04fcc3036d4b33ae67e9bf0ad35f61956c5b8f05ce749a1a60fa9",
+    "config": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc"
+  },
+  "summary": {
+    "value": "Molmo3 is a family of fully open vision-language models from the Allen Institute for AI (Ai2), focused on spatial and 3D understanding and grounding.",
+    "source": "file:README.md@sha256:84a685219ba04fcc3036d4b33ae67e9bf0ad35f61956c5b8f05ce749a1a60fa9"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8695178240,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Molmo3",
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#model_type"
+    },
+    "architecture_id": {
+      "value": "molmo3",
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#model_type"
+    },
+    "context": {
+      "value": 16384,
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3-8B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-03",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 26,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 36,
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 152064,
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#vocab_size"
+    },
+    "context": {
+      "value": 16384,
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "molmo3_vision",
+      "source": "file:config.json@sha256:acc5af5731d6cb00a5e4b6e9f668e36afbb1ee51f133e4ee80218892fbfa57cc#vision_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/molmo3-8b"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

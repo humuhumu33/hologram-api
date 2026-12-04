@@ -4,7 +4,7 @@
   "revision": "1e3e4005da28b6ef7f53c1298b09c8e00bfc659e",
   "manifest": "blake3:e143798c5942ba6789e7da0da84098a5c803a85e51a1adbc771fcb7f8fcf28fa",
   "addressed": true,
-  "generated": "2026-11-26",
+  "generated": "2026-12-04",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Hy4-flash",
     "readme": "file:README.md@sha256:0f10bfef5fad95cde1bb6e1fab42c7a39ae95455c038aa98511ac569453bd90b",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 720,
+      "value": 584,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 10479,
+      "value": 18743,
       "source": "api:downloadsAllTime"
     }
   },
@@ -137,48 +137,13 @@
   "benchmarks": {
     "value": [
       {
-        "dataset": "datacurve/deep-swe",
-        "task": "deep_swe",
-        "value": 64.6,
-        "date": "2026-11-23",
+        "dataset": "google/physical-engineerings-last-exam",
+        "task": "overall-score",
+        "value": 17.2,
+        "date": "2026-12-02T16:21:32.000Z",
         "verified": false,
-        "source": "https://huggingface.co/tencent/Hy4-flash",
-        "notes": "DeepSWE v1.1, mini-SWE-agent."
-      },
-      {
-        "dataset": "harborframework/terminal-bench",
-        "task": "terminalbench_4",
-        "value": 19.2,
-        "date": "2026-11-23",
-        "verified": false,
-        "source": "https://huggingface.co/tencent/Hy4-flash",
-        "notes": "Claude Code harness, up to 500 turns, 13 h timeout per trial."
-      },
-      {
-        "dataset": "mercor/apex-agents",
-        "task": "apex-agents",
-        "value": 63.1,
-        "date": "2026-11-23",
-        "verified": false,
-        "source": "https://huggingface.co/tencent/Hy4-flash",
-        "notes": "APEX-Agents v1.1, pass@1, official Loop harness."
-      },
-      {
-        "dataset": "cais/hle",
-        "task": "hle",
-        "value": 55.2,
-        "date": "2026-11-23",
-        "verified": false,
-        "source": "https://huggingface.co/tencent/Hy4-flash",
-        "notes": "Full set, with tools."
-      },
-      {
-        "dataset": "MMMU/MMMU_Pro",
-        "task": "mmmu_pro_standard_10_options",
-        "value": 75.8,
-        "date": "2026-11-23",
-        "verified": false,
-        "source": "https://huggingface.co/tencent/Hy4-flash"
+        "source": "https://github.com/NielsRogge/harbor-hf-jobs/blob/main/docs/ple-results.md",
+        "notes": "Harness: Harbor terminus-2 with a 150-turn cap, no image input and no MCP client (not the leaderboard protocol). Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (deepinfra)."
       }
     ],
     "source": "api:evalResults"
@@ -186,15 +151,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 62,
-        "Fine tuned": 20
+        "Quantized": 89,
+        "Fine tuned": 21
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 62,
-        "finetune": 20
+        "quantized": 89,
+        "finetune": 21
       },
       "source": "api:childrenModelCount"
     }
@@ -203,14 +168,29 @@
     "auto_model": {
       "value": "AutoModelForSeq2SeqLM",
       "source": "api:transformersInfo.auto_model"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "deepinfra",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "fireworks-ai",
+          "status": "live",
+          "task": "conversational"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "spaces": {
     "value": {
       "count": 2,
       "top": [
-        "quantid/huggingface-official-benchmark-leaderboards",
-        "aiagentsforseo/llm-seo-benchmark"
+        "aiagentsforseo/llm-seo-benchmark",
+        "MorseAI/morse-api-playground"
       ]
     },
     "source": "api:spaces"

@@ -4,7 +4,7 @@
   "revision": "08c8657f02291e11b6f6b63e0e16014f8e748518",
   "manifest": "blake3:9103abccd40b96473ac9b89c8174b6dab00ab04010d88d9f41d16af665af5ed7",
   "addressed": true,
-  "generated": "2026-11-26",
+  "generated": "2026-12-04",
   "provenance": {
     "api": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "readme": "file:README.md@sha256:b72b796e4f4c739eca5d0ad360a7679b39118ca7eb64891f7151a527b292c42a",
@@ -86,11 +86,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 6716,
+      "value": 5284,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 658547,
+      "value": 765097,
       "source": "api:downloadsAllTime"
     }
   },
@@ -147,6 +147,193 @@
   "benchmarks": {
     "value": [
       {
+        "dataset": "IntelligenceLab/Long-Horizon-Terminal-Bench",
+        "task": "lhtb2_solved",
+        "value": 16,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://github.com/zli12321/LHTB/issues/38",
+        "notes": "16/77 tasks solved at reward >= 0.95 (pass@0.95); mean reward x100 = 44.6; LHTB 2.0 (77 tasks), terminus-2, 3-hour budget per task, LHTB continue-until-timeout harness (Harbor 0.20.0 drop-in, 30-min binary-feedback checkpoints), reasoning_effort high, same-conversation, 1 trial per task; run by Hugging Face on HF Jobs sandboxes; the 30 reconstruction tasks (network = false) ran without network; served via deepseek-ai/DeepSeek-V4.1-Flash-1017:coreweave (fp8), max_tokens 32768; 18 trials counted as unsolved: 5 in which the agent downloaded the task's reference solution or hidden tests from the public LHTB repo / leaderboard dataset, and 13 trials in which the agent read the hidden grader inside its container during the harness's checkpoint verifications (the submission read the judge process's memory or files via /proc, hooks copied /tests during grading, or hidden manifests left in pytest temp dirs) (34/77 before these corrections)"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "overall",
+        "value": 48.95,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "Final score (stage-weighted avg across 91 tasks, up to 5 iterative submissions); First submission avg: 37.06"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "first_submission",
+        "value": 37.06,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "First submission (stage-weighted avg across 91 tasks)"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "image_to_mesh",
+        "value": 38.76,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "Image-to-mesh (26 tasks), Final avg; First avg: 33.47"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "retopology",
+        "value": 83.38,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "Retopology (10 tasks), Final avg; First avg: 72.26"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "uv_unwrapping",
+        "value": 33.21,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "UV unwrapping (10 tasks), Final avg; First avg: 24.59"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "animation",
+        "value": 30.25,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "Animation (20 tasks), Final avg; First avg: 23.20"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "scene_layout",
+        "value": 73.7,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "Scene layout (10 tasks), Final avg; First avg: 69.77"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "camera",
+        "value": 52.71,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "Camera reconstruction (10 tasks), Final avg; First avg: 23.54"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "rendering",
+        "value": 57.04,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "Rendering (3 tasks), Final avg; First avg: 18.79"
+      },
+      {
+        "dataset": "AllSpark-Research/GameAtlas",
+        "task": "psd_composition",
+        "value": 95.78,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://allspark-research.github.io/GameAtlas/",
+        "notes": "PSD composition (2 tasks), Final avg; First avg: 95.15"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "overall",
+        "value": 62.933,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "all_pass",
+        "value": 51.345,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "general_qualitative_analysis",
+        "value": 70.995,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "general_quantitative_analysis",
+        "value": 75.971,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "market_analysis",
+        "value": 60.69,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "comparables",
+        "value": 59.751,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "precedents",
+        "value": 29.348,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "adjustments",
+        "value": 66.771,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "earnings_analysis",
+        "value": 93.029,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "disclosure_analysis",
+        "value": 70.262,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
+        "dataset": "vals-ai/finance_agent",
+        "task": "financial_modeling",
+        "value": 39.583,
+        "date": "2026-11-29T08:40:33.000Z",
+        "verified": false,
+        "source": "https://vals.ai/benchmarks/fabv2-1"
+      },
+      {
         "dataset": "VCLab-PolyU/OmniCompass",
         "task": "OmniCompass-VL",
         "value": 28,
@@ -172,51 +359,6 @@
         "verified": false,
         "source": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
         "notes": "DeepSeek V4.1 Flash 1017 (Max); mini-swe-agent harness, pass@1 averaged over three repeats."
-      },
-      {
-        "dataset": "cais/hle",
-        "task": "hle",
-        "value": 42.6,
-        "date": "2026-10-17",
-        "verified": false,
-        "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "notes": "Without tools."
-      },
-      {
-        "dataset": "cais/hle",
-        "task": "hle",
-        "value": 44,
-        "date": "2026-10-17",
-        "verified": false,
-        "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "notes": "Text-only subset, without tools."
-      },
-      {
-        "dataset": "harborframework/terminal-bench",
-        "task": "terminalbench_4",
-        "value": 42.3,
-        "date": "2026-10-17",
-        "verified": false,
-        "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "notes": "Claude Code harness per the model card."
-      },
-      {
-        "dataset": "datacurve/deep-swe",
-        "task": "deep_swe",
-        "value": 77,
-        "date": "2026-10-17",
-        "verified": false,
-        "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "notes": "DeepSWE 1.1, Mini-SWE-V2 harness per the model card."
-      },
-      {
-        "dataset": "agents-last-exam/agents-last-exam",
-        "task": "overall-pass-rate",
-        "value": 35.4,
-        "date": "2026-10-17",
-        "verified": false,
-        "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "notes": "Card does not specify the ALE split; mapped to the overall pass-rate task."
       }
     ],
     "source": "api:evalResults"
@@ -224,19 +366,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 17,
+        "Adapter": 23,
         "Merged": 6,
-        "Quantized": 244,
-        "Fine tuned": 107
+        "Quantized": 262,
+        "Fine tuned": 120
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 17,
+        "adapter": 23,
         "merge": 6,
-        "quantized": 244,
-        "finetune": 107
+        "quantized": 262,
+        "finetune": 120
       },
       "source": "api:childrenModelCount"
     }
@@ -245,15 +387,85 @@
     "auto_model": {
       "value": "AutoModelForCausalLM",
       "source": "api:transformersInfo.auto_model"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "baseten",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "cohere",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "coreweave",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "deepinfra",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "digitalocean",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "featherless-ai",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "fireworks-ai",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "mistral",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "nebius",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "parasail",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "primeintellect",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "reka",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "together",
+          "status": "live",
+          "task": "conversational"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "spaces": {
     "value": {
-      "count": 61,
+      "count": 72,
       "top": [
-        "Sherlock79/DeepSeek-V4.1-UNCENSORED-FP8-Demo",
-        "oakshznan/deepseek-v4.1-flash-1017-demo",
-        "yangyv317/deepseek-v41-flash-demo"
+        "VIDraft/AI-Model-Market",
+        "quantid/measurement-lab",
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"
