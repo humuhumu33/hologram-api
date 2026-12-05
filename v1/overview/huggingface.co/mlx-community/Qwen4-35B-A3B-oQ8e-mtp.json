@@ -1,0 +1,152 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "mlx-community/Qwen4-35B-A3B-oQ8e-mtp",
+  "revision": "29cb24835d3c523ee1a1ebc70e29a33d450f61c0",
+  "manifest": "blake3:c38a8c0af89a33b002bd1c3174a10b45bb76eaed66530464f032fa40c480e095",
+  "addressed": true,
+  "generated": "2026-12-05",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/mlx-community/Qwen4-35B-A3B-oQ8e-mtp",
+    "readme": "file:README.md@sha256:9fcf79d297115af2eb6f211977d0d6c8f017716e6d39827375e36b6b00eab3c4",
+    "config": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84"
+  },
+  "summary": {
+    "value": "The 23.0 GB n-gram table can stay on SSD with the SSD N-gram Offload model setting in oMLX, which reads only the rows each token needs. KV cache and runtime buffers come on top of these numbers.",
+    "source": "file:README.md@sha256:9fcf79d297115af2eb6f211977d0d6c8f017716e6d39827375e36b6b00eab3c4"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56823261843,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Qwen 4 MoE",
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4_moe",
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#max_position_embeddings"
+    },
+    "precision": {
+      "value": "UINT32 99%, BF16 1%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "mlx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-04",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 22,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 8138,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "8 bit",
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "qwen4_moe_vision",
+      "source": "file:config.json@sha256:4c7777e8bf37ce6c362e5824b1216797c05d27f4f87d1853f00af4b4c13eee84#vision_config"
+    }
+  }
+}

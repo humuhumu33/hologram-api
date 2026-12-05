@@ -1,0 +1,156 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "qvac/VisionPsy2-490M",
+  "revision": "5a6e1d464f8cda4cbef532d097f936200f7da27c",
+  "manifest": "blake3:3f9707aca18477e5c1fefa62045a96acde973d49c56dd970f9445c42f6b1e668",
+  "addressed": true,
+  "generated": "2026-12-05",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/qvac/VisionPsy2-490M",
+    "readme": "file:README.md@sha256:3f3d3276eef3518a51177e2535c053a474192aff8c97008beae167b982b8b6b5",
+    "config": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6"
+  },
+  "summary": {
+    "value": "VisionPsy2-490M is an ultra-efficient \\490M parameter vision-language model engineered specifically for extreme low-latency and resource-constrained edge hardware.",
+    "source": "file:README.md@sha256:3f3d3276eef3518a51177e2535c053a474192aff8c97008beae167b982b8b6b5"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 487670592,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5",
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5",
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-0.8B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-10-27",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-03",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 675,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 16,
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#hidden_size"
+    },
+    "heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 144256,
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen3_5_vision",
+      "source": "file:config.json@sha256:83ccbc0e1a7be0df96427329b9162964666bbf3351650fea91ebfdeac77b51d6#vision_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

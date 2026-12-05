@@ -1,26 +1,27 @@
 {
   "format": "hologram.overview/v1",
   "name": "unsloth/Qwen4-35B-A3B-MLX-4bit",
-  "revision": "5bd475d476564d08547250ef48373f5faf387e62",
-  "manifest": "blake3:dbfc5420aa78504c4afb35b767560e6fee1f89e3328e1687f98b908b65a01392",
+  "revision": "a24adf00bacd9ff46c46471bc98c6985fca48b9d",
+  "manifest": "blake3:6fc5a5e41ff8edac0524ba9ec070412857f5da16a49107ce0ab22de48964c3f1",
   "addressed": true,
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-MLX-4bit",
-    "readme": "file:README.md@sha256:bc89afa8c863d84718a8026a4745672b6664032b284848a3b0c975c9f5d0e211",
-    "config": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d"
+    "readme": "file:README.md@sha256:b791fb5aa9d36cfae852ebe8ba2ab6ec77157e552f1549c36533888be7553eed",
+    "config": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322"
   },
   "summary": {
     "value": "To run with mlx-lm, put Unsloth's mlxqwen4moe.py (in the Unsloth repo under studio/backend/core/inference/) next to your script, then:",
-    "source": "file:README.md@sha256:bc89afa8c863d84718a8026a4745672b6664032b284848a3b0c975c9f5d0e211"
+    "source": "file:README.md@sha256:b791fb5aa9d36cfae852ebe8ba2ab6ec77157e552f1549c36533888be7553eed"
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -32,40 +33,36 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 55518000128,
+      "value": 55964571376,
       "source": "api:safetensors.total"
     },
     "experts": {
       "value": 256,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#num_experts"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#num_experts"
     },
     "experts_active": {
       "value": 8,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#num_experts_per_tok"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#num_experts_per_tok"
     },
     "architecture": {
       "value": "Qwen 4 MoE",
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#model_type"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#model_type"
     },
     "architecture_id": {
       "value": "qwen4_moe",
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#model_type"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#model_type"
     },
     "context": {
       "value": 1048576,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#max_position_embeddings"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#max_position_embeddings"
     },
     "precision": {
-      "value": "UINT32 100%",
+      "value": "UINT32 99%, BF16 1%",
       "source": "api:safetensors.parameters"
     },
     "format": {
       "value": "Safetensors",
       "source": "api:safetensors|gguf"
-    },
-    "library": {
-      "value": "mlx",
-      "source": "api:library_name"
     },
     "license": {
       "value": {
@@ -94,54 +91,67 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 13,
+      "value": 53,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 24693,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "layers": {
       "value": 40,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#num_hidden_layers"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#num_hidden_layers"
     },
     "hidden": {
       "value": 2048,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#hidden_size"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#hidden_size"
     },
     "heads": {
       "value": 16,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#num_attention_heads"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#num_attention_heads"
     },
     "kv_heads": {
       "value": 2,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#num_key_value_heads"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#num_key_value_heads"
     },
     "vocab": {
       "value": 248320,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#vocab_size"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#vocab_size"
     },
     "context": {
       "value": 1048576,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#max_position_embeddings"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#max_position_embeddings"
     },
     "experts": {
       "value": 256,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#num_experts"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#num_experts"
     },
     "experts_active": {
       "value": 8,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#num_experts_per_tok"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#num_experts_per_tok"
     },
     "tied": {
       "value": false,
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#tie_word_embeddings"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#tie_word_embeddings"
     },
     "quantization": {
       "value": "4 bit",
-      "source": "file:config.json@sha256:c078683743a6c1cfcc6809acb3002a6f08271c9b2f8e8ce5d5c48445f7789a7d#quantization_config"
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "qwen4_moe_vision",
+      "source": "file:config.json@sha256:e4a5ebceb7b280fb0764719db5306e6fcd6ef6f77da5a93f02de6dc91b781322#vision_config"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }
