@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "iman1377/Optimized-Persian-LLM",
-  "revision": "0e754f34ff81a98d91aabf40cf046b72ce05ecf5",
-  "manifest": "blake3:714beaca677cd31f7bcb92add79b63fe0296d8ccc8412636b54720ad6e92c972",
+  "revision": "ee98bc2eff29ad54547c941adb45804af91457d1",
+  "manifest": "blake3:1acbf423461e891bf4ccfc19b14b21c7404266c3b8dcdb9efce2ac7242d19f53",
   "addressed": true,
-  "generated": "2026-12-04",
+  "generated": "2026-12-06",
   "provenance": {
     "api": "https://huggingface.co/api/models/iman1377/Optimized-Persian-LLM",
-    "readme": "file:README.md@sha256:192fe2ec75d4a5185032e772f7ee71f0fce55138cfffa5204d44206077ac3bdb",
-    "config": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e"
+    "readme": "file:README.md@sha256:3bd979fc2c1ebfddcd48ea1511b75635530dc0784f60b2bc56c2d7bda861bed7",
+    "config": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363"
   },
   "summary": {
-    "value": "Optimized-Persian-LLM is a Gemma 2 model for text generation by iman1377, released Nov 2026, under Apache 2.0.",
-    "source": "derived:template"
+    "value": "Ready-to-run Gemma 3 1B for Persian and English, built on Google's quantization-aware checkpoint. One Q40 GGUF file (687 MiB), no custom code, runs with llama.cpp on CPU, one GPU or many.",
+    "source": "file:README.md@sha256:3bd979fc2c1ebfddcd48ea1511b75635530dc0784f60b2bc56c2d7bda861bed7"
   },
   "glance": {
     "task": {
@@ -31,17 +31,29 @@
       ],
       "source": "derived:pipeline_tag"
     },
+    "parameters": {
+      "value": 999885952,
+      "source": "api:safetensors.total"
+    },
     "architecture": {
-      "value": "Gemma 2",
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#model_type"
+      "value": "Gemma 3 Text",
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#model_type"
     },
     "architecture_id": {
-      "value": "gemma2",
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#model_type"
+      "value": "gemma3_text",
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#model_type"
     },
     "context": {
-      "value": 1024,
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#max_position_embeddings"
+      "value": 32768,
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
     },
     "library": {
       "value": "transformers",
@@ -49,10 +61,10 @@
     },
     "license": {
       "value": {
-        "id": "apache-2.0",
-        "name": "Apache 2.0",
-        "commercial": "yes",
-        "note": "Permissive, with patent grant"
+        "id": "gemma",
+        "name": "Gemma Terms",
+        "commercial": "conditions",
+        "note": "Prohibited use policy applies"
       },
       "source": "api:cardData.license"
     },
@@ -65,9 +77,9 @@
     },
     "base": {
       "value": {
-        "relation": "Fine tuned from",
+        "relation": "Quantized from",
         "models": [
-          "iman1377/Optimized-Persian-LLM"
+          "google/gemma-3-1b-it-qat-q4_0-unquantized"
         ]
       },
       "source": "api:baseModels"
@@ -77,7 +89,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-03",
+      "value": "2026-12-05",
       "source": "api:lastModified"
     },
     "likes": {
@@ -85,48 +97,38 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2083,
+      "value": 4376,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "layers": {
       "value": 26,
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#num_hidden_layers"
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#num_hidden_layers"
     },
     "hidden": {
-      "value": 2304,
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#hidden_size"
+      "value": 1152,
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#hidden_size"
     },
     "heads": {
-      "value": 8,
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#num_attention_heads"
+      "value": 4,
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#num_attention_heads"
     },
     "kv_heads": {
-      "value": 4,
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#num_key_value_heads"
+      "value": 1,
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#num_key_value_heads"
     },
     "vocab": {
-      "value": 185869,
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#vocab_size"
+      "value": 262144,
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#vocab_size"
     },
     "context": {
-      "value": 1024,
-      "source": "file:config.json@sha256:996a1413a7228a4396db2713049748ab8e00caec7bf84a3c06a917006149150e#max_position_embeddings"
-    }
-  },
-  "family": {
-    "children": {
-      "value": {
-        "Fine tuned": 1
-      },
-      "source": "api:childrenModelCount"
+      "value": 32768,
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#max_position_embeddings"
     },
-    "children_raw": {
-      "value": {
-        "finetune": 1
-      },
-      "source": "api:childrenModelCount"
+    "rope_theta": {
+      "value": 1000000,
+      "source": "file:config.json@sha256:fe40a10186f2d026eeca90f55b9f749ee72a38a39f295bd1acb9085fc5a4d363#rope_theta"
     }
   },
   "run": {

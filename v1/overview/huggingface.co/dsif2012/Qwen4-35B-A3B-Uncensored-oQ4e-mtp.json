@@ -1,0 +1,152 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp",
+  "revision": "2c74665d3081bfaff5ffab148e6cc79c4fde6376",
+  "manifest": "blake3:316ecf948a98e6bba489367b311a157ee6c4eb6592e80357b01b5ff5a8ee4ffd",
+  "addressed": true,
+  "generated": "2026-12-06",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp",
+    "readme": "file:README.md@sha256:2121992f1c401a83f05d7f83ba2c224dbe83b81ba3dcec6c460b417b98667adb",
+    "config": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766"
+  },
+  "summary": {
+    "value": "A 4-bit MLX build of OpenUncensored/Qwen4-35B-A3B-Uncensored (a refusal-ablated edit of Qwen/Qwen4-35B-A3B), quantized with oMLX oQ4e and with the native MTP head kept, so multi-token-prediction speculative decoding works on Apple Silicon.",
+    "source": "file:README.md@sha256:2121992f1c401a83f05d7f83ba2c224dbe83b81ba3dcec6c460b417b98667adb"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56823261843,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Qwen 4 MoE",
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4_moe",
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#max_position_embeddings"
+    },
+    "precision": {
+      "value": "UINT32 99%, BF16 1%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "mlx",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "OpenUncensored/Qwen4-35B-A3B-Uncensored"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-06",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 9191,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "4 bit",
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "qwen4_moe_vision",
+      "source": "file:config.json@sha256:ceec6164f00a5817c3aa120c408bfbb42af26552eaeef853206939fb97d79766#vision_config"
+    }
+  }
+}

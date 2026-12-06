@@ -1,19 +1,40 @@
 {
   "format": "hologram.overview/v1",
   "name": "neroued/Qwen4-35B-A3B-NInfer",
-  "revision": "9d2d7d030a6266a15daec5eb447374420c244a95",
-  "manifest": "blake3:69739a5ed18dc35d557ec0a118236af19ca42e75917f34e70d1c1d737edbf16c",
+  "revision": "007cddbfff128ee6eeddeb516f978b521c8dcb74",
+  "manifest": "blake3:5ee66f90b627eb0bfe531b2ed61c1adac18f2aa6f354dc57e1918996bdecff32",
   "addressed": true,
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "provenance": {
     "api": "https://huggingface.co/api/models/neroued/Qwen4-35B-A3B-NInfer",
-    "readme": "file:README.md@sha256:98b45ea81164d1e1a1dd82255207053b15cd6c69d922a1c5cf3387ce604d4b74"
+    "readme": "file:README.md@sha256:c92217f5e4495b629ad98729bfe73930a87a54d3199bf91d9b0465aa4e1882b8"
   },
   "summary": {
-    "value": "Qwen4-35B-A3B-NInfer is a model by neroued, released Dec 2026, under Apache 2.0.",
-    "source": "derived:template"
+    "value": "A single-file native NInfer v3 artifact of Qwen/Qwen4-35B-A3B with offline-calibrated Blackwell W4A4 NVFP4 routed MoE experts, row-scaled FP8 projections and Main output head, paged NF4 10M-row n-gram PLE table (automatically resident in Host RAM for zero MoE expert CPU offload on a single 32 GiB RTX 5090),…",
+    "source": "file:README.md@sha256:c92217f5e4495b629ad98729bfe73930a87a54d3199bf91d9b0465aa4e1882b8"
   },
   "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "library": {
+      "value": "ninfer",
+      "source": "api:library_name"
+    },
     "license": {
       "value": {
         "id": "apache-2.0",
@@ -23,21 +44,77 @@
       },
       "source": "api:cardData.license"
     },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
     "released": {
       "value": "2026-12-04",
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-04",
+      "value": "2026-12-05",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 24,
+      "value": 28,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 25907,
       "source": "api:downloadsAllTime"
     }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "GPQA-Diamond",
+        "task": "Mean sample accuracy (4 repeats, 0-shot, rule)",
+        "value": 87.12,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "AIME 2026",
+        "task": "Mean sample accuracy (3 repeats, 0-shot, rule)",
+        "value": 94.44,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "AIME 2025",
+        "task": "Mean sample accuracy (3 repeats, 0-shot, rule)",
+        "value": 96.67,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "IFBench",
+        "task": "Prompt-level strict accuracy (0-shot, rule)",
+        "value": 45.67,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "IFBench",
+        "task": "Prompt-level loose accuracy (0-shot, rule)",
+        "value": 54.33,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "MMMU-Pro (standard, 10 options)",
+        "task": "Accuracy (0-shot, rule)",
+        "value": 76.3,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
   }
 }

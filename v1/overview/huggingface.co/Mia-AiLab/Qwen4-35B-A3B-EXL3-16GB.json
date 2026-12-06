@@ -1,0 +1,148 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB",
+  "revision": "7bcdef51fda6862f8fbf13c7f3f2928d0b5c5ad5",
+  "manifest": "blake3:d8a75de7fcf2fe0d8258b4ea760243558b14ee54a049edf89c6d960cf2101313",
+  "addressed": true,
+  "generated": "2026-12-06",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB",
+    "readme": "file:README.md@sha256:930d29456baca0fa5030199829e318fa7f69e7d66d39144052e793f3f1909e19",
+    "config": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e"
+  },
+  "summary": {
+    "value": "Full-model EXL3 (mcg codebook, outscales=always) quantization of Qwen/Qwen4-35B-A3B at 2.67 bpw routed experts, engineered for 16 GB VRAM with 256K context (INT4 KV) + Vision (BF16) + MTP + host-RAM Engram.",
+    "source": "file:README.md@sha256:930d29456baca0fa5030199829e318fa7f69e7d66d39144052e793f3f1909e19"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 27966244371,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Qwen 4 MoE",
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4_moe",
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 77%, I16 23%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 41,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 249,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "exl3 3 bit",
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "qwen4_moe_vision",
+      "source": "file:config.json@sha256:6f92b50fdb4b755f9908859c9fb68fe0c67b11c1a8ec5f2aea22c3616197694e#vision_config"
+    }
+  }
+}
