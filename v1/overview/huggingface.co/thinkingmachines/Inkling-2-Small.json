@@ -4,7 +4,7 @@
   "revision": "885d78bfca61a7e9a498e33cfa7ad35850533b8c",
   "manifest": "blake3:56691ba28cfd15fb36140b6bb0bf3d0c1b6111e82f7e720f13c15f5d2f60442c",
   "addressed": true,
-  "generated": "2026-11-29",
+  "generated": "2026-12-07",
   "provenance": {
     "api": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Small",
     "readme": "file:README.md@sha256:1512f8d8ffe1a8622d0f487a9817e8f4c776bfb56a335fc4d6029670b5697723",
@@ -82,11 +82,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1602,
+      "value": 684,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 121611,
+      "value": 209792,
       "source": "api:downloadsAllTime"
     }
   },
@@ -259,6 +259,60 @@
         "verified": false,
         "source": "https://thinkingmachines.ai/model-card/inkling-2-small/",
         "notes": "Terminal-Bench v4.0, mini-swe-agent v2.4.6 harness"
+      },
+      {
+        "dataset": "GeneralAnalysis/deepcve-public",
+        "task": "public_average_reward",
+        "value": 41.02,
+        "date": "2026-12-04T07:49:02.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/GeneralAnalysis/deepcve-public/blob/a10c6cf62644c14da3959d88ac795cafeac68c38/README.md#public-leaderboard",
+        "notes": "mini-swe-agent, max reasoning effort. 148 scored attempts across 60 public tasks; each task has equal weight. December 3, 2026 release."
+      },
+      {
+        "dataset": "GeneralAnalysis/deepcve-public",
+        "task": "public_pass_rate",
+        "value": 31.11,
+        "date": "2026-12-04T07:49:02.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/datasets/GeneralAnalysis/deepcve-public/blob/a10c6cf62644c14da3959d88ac795cafeac68c38/README.md#public-leaderboard",
+        "notes": "mini-swe-agent, max reasoning effort. 148 scored attempts across 60 public tasks; each task has equal weight. December 3, 2026 release."
+      },
+      {
+        "dataset": "google/physical-engineerings-last-exam",
+        "task": "overall-score",
+        "value": 33.5,
+        "date": "2026-12-04T16:31:45.000Z",
+        "verified": false,
+        "source": "https://github.com/NielsRogge/harbor-hf-jobs/blob/main/docs/ple-results.md",
+        "notes": "Harness: Codex 0.162.1 (reasoning effort high, reasoning passed back between turns), 6-hour limit per task. Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (primeintellect)."
+      },
+      {
+        "dataset": "google/physical-engineerings-last-exam",
+        "task": "overall-score",
+        "value": 23.1,
+        "date": "2026-12-04T16:31:45.000Z",
+        "verified": false,
+        "source": "https://github.com/NielsRogge/harbor-hf-jobs/blob/main/docs/ple-results.md",
+        "notes": "Harness: Harbor terminus-2 with a 150-turn cap, no image input and no MCP client (not the leaderboard protocol). Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (primeintellect)."
+      },
+      {
+        "dataset": "IntelligenceLab/Long-Horizon-Terminal-Bench",
+        "task": "lhtb2_solved",
+        "value": 10,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://github.com/zli12321/LHTB/issues/38",
+        "notes": "10/77 tasks solved at reward >= 0.95 (pass@0.95); mean reward x100 = 50.1; LHTB 2.0 (77 tasks), terminus-2, 3-hour budget per task, LHTB continue-until-timeout harness (Harbor 0.20.0 drop-in, 30-min binary-feedback checkpoints), reasoning_effort high, same-conversation, 1 trial per task; run by Hugging Face on HF Jobs sandboxes; the 30 reconstruction tasks (network = false) ran without network; served via thinkingmachines/Inkling-2-Small:together, max_tokens 32768"
+      },
+      {
+        "dataset": "harborframework/terminal-bench",
+        "task": "terminalbench_4_1",
+        "value": 13,
+        "date": "2026-12-04T10:18:31.000Z",
+        "verified": false,
+        "source": "https://www.tbench.ai/leaderboard",
+        "notes": "Official Terminal-Bench 4.1 leaderboard run: mini-swe-agent harness, reasoning effort xhigh, 66 tasks x 5 trials."
       }
     ],
     "source": "api:evalResults"
@@ -266,17 +320,17 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 3,
-        "Quantized": 27,
-        "Fine tuned": 10
+        "Adapter": 11,
+        "Quantized": 35,
+        "Fine tuned": 12
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 3,
-        "quantized": 27,
-        "finetune": 10
+        "adapter": 11,
+        "quantized": 35,
+        "finetune": 12
       },
       "source": "api:childrenModelCount"
     }
@@ -289,15 +343,45 @@
     "processor": {
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "deepinfra",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "fireworks-ai",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "nebius",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "primeintellect",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "together",
+          "status": "live",
+          "task": "conversational"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "spaces": {
     "value": {
-      "count": 6,
+      "count": 11,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "quantid/measurement-lab",
-        "quantid/huggingface-official-benchmark-leaderboards"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "quantid/measurement-lab"
       ]
     },
     "source": "api:spaces"

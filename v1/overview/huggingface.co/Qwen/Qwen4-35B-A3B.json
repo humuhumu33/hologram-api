@@ -1,18 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Qwen/Qwen4-35B-A3B",
-  "revision": "849378c8db0d4537b7c6731738147378729d8920",
-  "manifest": "blake3:df1936470e29d928b5377c6e50861073d650112ec33ebb2ed6d8b6fb73aa8457",
+  "revision": "e45bb9529f2e6c3f4c2c91984926a3e1619f296d",
+  "manifest": "blake3:53e24cf72c80043f2420e4afc2de63a8eaddc23aba8b1bc9bb2dbd2d30b1245c",
   "addressed": true,
-  "generated": "2026-12-04",
+  "generated": "2026-12-07",
   "provenance": {
     "api": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B",
-    "readme": "file:README.md@sha256:7703ae6c7d083ae929fdc70e014905f8b97b6417ca750bbeed2a71eca670a47e",
+    "readme": "file:README.md@sha256:281699305a2641fe351ee786519554c36b2d379e3d0e30bda31ed54fdab50fc1",
     "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
   },
   "summary": {
     "value": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.",
-    "source": "file:README.md@sha256:7703ae6c7d083ae929fdc70e014905f8b97b6417ca750bbeed2a71eca670a47e"
+    "source": "file:README.md@sha256:281699305a2641fe351ee786519554c36b2d379e3d0e30bda31ed54fdab50fc1"
   },
   "glance": {
     "task": {
@@ -82,15 +82,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-04",
+      "value": "2026-12-07",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 1397,
+      "value": 6198,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 12,
+      "value": 133411,
       "source": "api:downloadsAllTime"
     }
   },
@@ -136,20 +136,81 @@
       "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#vision_config"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "datacurve/deep-swe",
+        "task": "deep_swe",
+        "value": 61.8,
+        "date": "2026-12-04T10:03:57.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "notes": "DeepSWE v1.1."
+      },
+      {
+        "dataset": "Idavidrein/gpqa",
+        "task": "diamond",
+        "value": 86.9,
+        "date": "2026-12-04T10:03:57.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "notes": "GPQA Diamond."
+      },
+      {
+        "dataset": "IntelligenceLab/Long-Horizon-Terminal-Bench",
+        "task": "lhtb2_solved",
+        "value": 13,
+        "date": "2026-12-05",
+        "verified": false,
+        "source": "https://github.com/zli12321/LHTB/issues/38",
+        "notes": "13/77 tasks solved at reward >= 0.95 (pass@0.95); mean reward x100 = 51.2; LHTB 2.0 (77 tasks), terminus-2, 3-hour budget per task, LHTB continue-until-timeout harness (Harbor 0.20.0 drop-in, 30-min binary-feedback checkpoints), reasoning_effort high, same-conversation, 1 trial per task; run by Hugging Face on HF Jobs sandboxes; the 30 reconstruction tasks (network = false) ran without network; web access on the other tasks filtered to block the benchmark's own sources; served via Qwen/Qwen4-35B-A3B:akashml (fp8), max_tokens 32768, context capped at 262144 tokens; 1 trial in which the agent read the hidden grader inside its container during the harness's checkpoint verifications (hidden manifests left in pytest temp dirs, then a captured copy of the verifier's tests) is counted as unsolved (14/77 before this correction); sokoban was re-run on Qwen/Qwen4-35B-A3B:primeintellect (fp8) after infrastructure failures (akashml had left the router) and scored 0; duckdb-optimizer-closure failed on infrastructure in all four attempts and counts as unsolved"
+      },
+      {
+        "dataset": "google/physical-engineerings-last-exam",
+        "task": "overall-score",
+        "value": 24.8,
+        "date": "2026-12-05T09:56:06.000Z",
+        "verified": false,
+        "source": "https://github.com/NielsRogge/harbor-hf-jobs/blob/main/docs/ple-results.md",
+        "notes": "Harness: Codex 0.162.1 (reasoning effort high, reasoning passed back between turns), 6-hour limit per task. Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (akashml)."
+      },
+      {
+        "dataset": "google/physical-engineerings-last-exam",
+        "task": "overall-score",
+        "value": 27.7,
+        "date": "2026-12-05T09:56:06.000Z",
+        "verified": false,
+        "source": "https://github.com/NielsRogge/harbor-hf-jobs/blob/main/docs/ple-results.md",
+        "notes": "Harness: Harbor terminus-2 with a 150-turn cap, no image input and no MCP client (not the leaderboard protocol). Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (akashml)."
+      },
+      {
+        "dataset": "harborframework/terminal-bench",
+        "task": "terminalbench_4_1",
+        "value": 21.2,
+        "date": "2026-12-04T10:16:10.000Z",
+        "verified": false,
+        "source": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+        "notes": "Scored by Artificial Analysis, not the model authors: Qwen4 35B A3B (Xhigh), mini-swe-agent harness, all 66 tasks, pass@1 averaged over three repeats."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
-        "Adapter": 1,
-        "Quantized": 48,
-        "Fine tuned": 17
+        "Adapter": 59,
+        "Merged": 4,
+        "Quantized": 931,
+        "Fine tuned": 263
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 1,
-        "quantized": 48,
-        "finetune": 17
+        "adapter": 59,
+        "merge": 4,
+        "quantized": 931,
+        "finetune": 263
       },
       "source": "api:childrenModelCount"
     }
@@ -162,13 +223,30 @@
     "processor": {
       "value": "AutoProcessor",
       "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "featherless-ai",
+          "status": "live",
+          "task": "conversational"
+        },
+        {
+          "provider": "primeintellect",
+          "status": "live",
+          "task": "conversational"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
     }
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 22,
       "top": [
-        "webml-community/Qwen4-WebGPU"
+        "trl-lib/trl-recipes",
+        "webml-community/Qwen4-WebGPU",
+        "apathy-exe/Qwen4-35B-A3B"
       ]
     },
     "source": "api:spaces"

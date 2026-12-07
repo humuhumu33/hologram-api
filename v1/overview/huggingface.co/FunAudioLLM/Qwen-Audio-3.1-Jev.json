@@ -1,33 +1,33 @@
 {
   "format": "hologram.overview/v1",
   "name": "FunAudioLLM/Qwen-Audio-3.1-Jev",
-  "revision": "b75807fcec42050ab711902df7d75e9ecf4c0f95",
-  "manifest": "blake3:25860d11ea167990760bb642a17a27aafa176b59504e20495a9fe4cf14df39d1",
+  "revision": "be16029396113b809b8ca5212b7851152f67fda4",
+  "manifest": "blake3:d8a7a5957ace8011d76eb23e7d140045e4b0834f2671cce18d81ae09e3b1be45",
   "addressed": true,
-  "generated": "2026-12-01",
+  "generated": "2026-12-07",
   "provenance": {
     "api": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev",
-    "readme": "file:README.md@sha256:1070f99e5d48353f598fff0bd5ed4e70440a79e0410eeb04d0715b1c157ee0fe",
-    "config": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e"
+    "readme": "file:README.md@sha256:b5b80f4e2150de109d81dfb12c383a83d2843d4ee950f3edb39a3e2442a49593",
+    "config": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f"
   },
   "summary": {
-    "value": "Qwen-Audio-3.1-Jev is an audio decision model. Given audio and a natural-language question, it produces a structured decision through three interfaces.",
-    "source": "file:README.md@sha256:1070f99e5d48353f598fff0bd5ed4e70440a79e0410eeb04d0715b1c157ee0fe"
+    "value": "Project Page & Demos · Technical Report · Code Repository · 日本語で Tiny を試す",
+    "source": "file:README.md@sha256:b5b80f4e2150de109d81dfb12c383a83d2843d4ee950f3edb39a3e2442a49593"
   },
   "glance": {
     "task": {
-      "value": "Embeddings",
+      "value": "Audio classification",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
-        "text"
+        "audio"
       ],
       "source": "derived:pipeline_tag"
     },
     "output": {
       "value": [
-        "vector"
+        "label"
       ],
       "source": "derived:pipeline_tag"
     },
@@ -37,23 +37,23 @@
     },
     "experts": {
       "value": 256,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#num_experts"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#num_experts"
     },
     "experts_active": {
       "value": 8,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#num_experts_per_tok"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#num_experts_per_tok"
     },
     "architecture": {
       "value": "Qwen Audio Jev",
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#model_type"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#model_type"
     },
     "architecture_id": {
       "value": "qwen_audio_jev",
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#model_type"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#model_type"
     },
     "context": {
       "value": 32768,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#max_position_embeddings"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#max_position_embeddings"
     },
     "precision": {
       "value": "BF16",
@@ -81,58 +81,74 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-01",
+      "value": "2026-12-07",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 20,
+      "value": 54,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 87,
+      "value": 1032,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "layers": {
       "value": 40,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#num_hidden_layers"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#num_hidden_layers"
     },
     "hidden": {
       "value": 2048,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#hidden_size"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#hidden_size"
     },
     "heads": {
       "value": 16,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#num_attention_heads"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#num_attention_heads"
     },
     "kv_heads": {
       "value": 2,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#num_key_value_heads"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#num_key_value_heads"
     },
     "vocab": {
       "value": 248576,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#vocab_size"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#vocab_size"
     },
     "context": {
       "value": 32768,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#max_position_embeddings"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#max_position_embeddings"
     },
     "experts": {
       "value": 256,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#num_experts"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#num_experts"
     },
     "experts_active": {
       "value": 8,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#num_experts_per_tok"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#num_experts_per_tok"
     },
     "tied": {
       "value": false,
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#tie_word_embeddings"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#tie_word_embeddings"
     },
     "audio_encoder": {
       "value": "present",
-      "source": "file:config.json@sha256:74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e#audio_config"
+      "source": "file:config.json@sha256:eca53b39658caa19a40497bd3b9bfc5c2a790b565039d7270da600c5a6e2148f#audio_config"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
     }
   },
   "run": {
@@ -155,9 +171,11 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 3,
       "top": [
-        "hugging-apps/qwen-audio-jev"
+        "VIDraft/AI-Model-Market",
+        "FunAudioLLM/qwen-audio-jev",
+        "eustlb/audio-classification-models-on-the-hub"
       ]
     },
     "source": "api:spaces"

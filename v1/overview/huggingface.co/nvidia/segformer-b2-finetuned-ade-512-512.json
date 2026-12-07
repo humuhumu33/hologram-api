@@ -1,0 +1,135 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "nvidia/segformer-b2-finetuned-ade-512-512",
+  "revision": "de01bae28967510f9ddd496c60a969357195400c",
+  "manifest": "blake3:813e85863e53e731c6c87b9dc70a7b8595b4966808404ca8607f07cabfe73843",
+  "addressed": true,
+  "generated": "2026-12-07",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/nvidia/segformer-b2-finetuned-ade-512-512",
+    "readme": "file:README.md@sha256:7b532a0053fc1769553386090fbc928ed8d0f5b5d5b20cfa8f51e46f56ef3c6d",
+    "config": "file:config.json@sha256:ee7400840fdb1e5045f0b2eba78bf053df8e33a309c4acec31705a48c8cc5c00"
+  },
+  "summary": {
+    "value": "SegFormer model fine-tuned on ADE20k at resolution 512x512. It was introduced in the paper SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers by Xie et al. and first released in this repository.",
+    "source": "file:README.md@sha256:7b532a0053fc1769553386090fbc928ed8d0f5b5d5b20cfa8f51e46f56ef3c6d"
+  },
+  "glance": {
+    "task": {
+      "value": "Image segmentation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "mask"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "architecture": {
+      "value": "Segformer",
+      "source": "file:config.json@sha256:ee7400840fdb1e5045f0b2eba78bf053df8e33a309c4acec31705a48c8cc5c00#model_type"
+    },
+    "architecture_id": {
+      "value": "segformer",
+      "source": "file:config.json@sha256:ee7400840fdb1e5045f0b2eba78bf053df8e33a309c4acec31705a48c8cc5c00#model_type"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2022-03-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2022-08-06",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 11,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 2667103,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2,
+        "Fine tuned": 16
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2,
+        "finetune": 16
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "SegformerForSemanticSegmentation",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoImageProcessor",
+      "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "image-segmentation"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2105.15203",
+        "title": "SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers",
+        "first_author": "Enze Xie",
+        "authors": 6,
+        "year": "2021"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "scene_parse_150"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 41,
+      "top": [
+        "cyun9286/PURE-Studio",
+        "coco-gelamay/missing-items",
+        "sanjaybora04/floor-visualizer"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
