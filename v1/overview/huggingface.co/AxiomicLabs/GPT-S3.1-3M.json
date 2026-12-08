@@ -1,0 +1,134 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AxiomicLabs/GPT-S3.1-3M",
+  "revision": "e2c97e060b9406fd5ad608704c8b47944a12f02d",
+  "manifest": "blake3:2964946315288b070ff30c93fbcb03a08857d55648f0980e3e8f9afb2342ab7f",
+  "addressed": true,
+  "generated": "2026-12-08",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AxiomicLabs/GPT-S3.1-3M",
+    "readme": "file:README.md@sha256:724fbbdcdc00c7411c7d60b856d44cf6b1194f96741e7e037e5ba6a1f2ab3db7",
+    "config": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e"
+  },
+  "summary": {
+    "value": "GPT-S3.1-3M is Axiomic Labs' GPT-S3 architecture retrained on a new data mix. It keeps GPT-S3's hybrid GDN2/gated GQA architecture, Full Attention Residuals and tokenizer, and was trained from scratch with TrainWork.",
+    "source": "file:README.md@sha256:724fbbdcdc00c7411c7d60b856d44cf6b1194f96741e7e037e5ba6a1f2ab3db7"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2973666,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Gpts3 Hybrid",
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#model_type"
+    },
+    "architecture_id": {
+      "value": "gpts3_hybrid",
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#model_type"
+    },
+    "context": {
+      "value": 1024,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 498,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 8,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 144,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#hidden_size"
+    },
+    "heads": {
+      "value": 3,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 1,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 4096,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#vocab_size"
+    },
+    "context": {
+      "value": 1024,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 10000.0,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:00a8e584ae14ab45d87457efeafa01314ed59ebfc8f100b645c0e0c38263fd3e#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

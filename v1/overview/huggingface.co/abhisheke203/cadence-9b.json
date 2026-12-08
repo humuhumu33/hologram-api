@@ -1,0 +1,151 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "abhisheke203/cadence-9b",
+  "revision": "abd7488aceaeef9f16b3d29a3eb50345f7708feb",
+  "manifest": "blake3:fc1b5e0f1a59ee03d6d011ac87c9e714b752b4450e922e736d7179a4cd167fcb",
+  "addressed": true,
+  "generated": "2026-12-08",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/abhisheke203/cadence-9b",
+    "readme": "file:README.md@sha256:3299cddb842a80ca69b59271c4b6c50b5883106fd5df5b99dedbe6bb91ad1374",
+    "config": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2"
+  },
+  "summary": {
+    "value": "Cadence-9B is a fine-tuned Qwen/Qwen3.5-9B checkpoint trained on scrubbed pre-November 2022 human writing (OpenWebText, EnronSent, SHP) using two-stage LoRA SFT + on-policy contrastive DPO, with AI detectors kept strictly out of training and filtering.",
+    "source": "file:README.md@sha256:3299cddb842a80ca69b59271c4b6c50b5883106fd5df5b99dedbe6bb91ad1374"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8953803264,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5 Text",
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5_text",
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-06",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-07",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 63,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 172,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:e5cc17c99df17dd73a4cfb5dd9341d54002855d784120e9d4555c9a03931b6c2#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 3
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "paarth-a/cadence-9b"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

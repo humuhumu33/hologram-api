@@ -1,0 +1,274 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AI71ai/Sirocco-ASR-v1",
+  "revision": "5af40d7e334800427affa42003f7a187614122f1",
+  "manifest": "blake3:877382ed7ed9b62e5b2f9dd25ac2b5fe59b1315f159a6d41e98aae3797c4a26a",
+  "addressed": true,
+  "generated": "2026-12-08",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AI71ai/Sirocco-ASR-v1",
+    "readme": "file:README.md@sha256:22ea790a2b356a210f81538da1f27f666dd56d0de54c6cb46af31e53eaa6af95",
+    "config": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3"
+  },
+  "summary": {
+    "value": "Sirocco-ASR-v1 is a 2.1-billion-parameter speech-to-text model for Arabic, released with open weights under CC BY-NC 4.0. On the six test sets of the Open Universal Arabic ASR Leaderboard it averages 19.35% word error rate, the lowest of the twelve systems we compared, four commercial services among them.",
+    "source": "file:README.md@sha256:22ea790a2b356a210f81538da1f27f666dd56d0de54c6cb46af31e53eaa6af95"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2099922192,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Cohere ASR",
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#model_type"
+    },
+    "architecture_id": {
+      "value": "cohere_asr",
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#model_type"
+    },
+    "context": {
+      "value": 1024,
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 98%, FP32 2%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-4.0",
+        "name": "CC BY NC 4.0",
+        "commercial": "no",
+        "note": "Non commercial only"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ar",
+        "arb",
+        "afb",
+        "ars",
+        "acw",
+        "arz",
+        "apc",
+        "ary",
+        "arq",
+        "mey",
+        "ayn",
+        "acq",
+        "acm"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-11-23",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-08",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 986,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 8,
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#hidden_size"
+    },
+    "heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 16399,
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#vocab_size"
+    },
+    "context": {
+      "value": 1024,
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:765204645af089aeaee5bb45f065ba65d3fb432f4baabc6a7487bac888fcbfe3#tie_word_embeddings"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "Open Universal Arabic ASR Leaderboard, average of its six test sets",
+        "task": "WER",
+        "value": 19.35,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Open Universal Arabic ASR Leaderboard, average of its six test sets",
+        "task": "CER",
+        "value": 6.91,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "SADA 2022 (test)",
+        "task": "WER",
+        "value": 26.21,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "SADA 2022 (test)",
+        "task": "CER",
+        "value": 12.73,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Common Voice 18.0, Arabic (test)",
+        "task": "WER",
+        "value": 4.92,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Common Voice 18.0, Arabic (test)",
+        "task": "CER",
+        "value": 1.44,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "MASC (clean test)",
+        "task": "WER",
+        "value": 14.81,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "MASC (clean test)",
+        "task": "CER",
+        "value": 3.35,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "MASC (noisy test)",
+        "task": "WER",
+        "value": 22.22,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "MASC (noisy test)",
+        "task": "CER",
+        "value": 6.25,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "MGB-2 (test)",
+        "task": "WER",
+        "value": 7.4,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "MGB-2 (test)",
+        "task": "CER",
+        "value": 3.01,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Casablanca (test)",
+        "task": "WER",
+        "value": 40.57,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Casablanca (test)",
+        "task": "CER",
+        "value": 14.67,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "FLEURS, Arabic (test)",
+        "task": "WER",
+        "value": 5.81,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "FLEURS, Arabic (test)",
+        "task": "CER",
+        "value": 3.54,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSpeechSeq2Seq",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 4,
+      "top": [
+        "elmresearchcenter/open_universal_arabic_asr_leaderboard",
+        "fihria/darija-asr-leaderboard",
+        "hugging-apps/sirocco-asr-v1"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

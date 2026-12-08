@@ -1,0 +1,122 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Mia-AiLab/Ergo-1.1T-EXL3-4x-DGX-Sparks",
+  "revision": "0e4091a28801dc0104575e5977dc5f2c6e43b809",
+  "manifest": "blake3:bdefb28d63c5b01ab9b475c74fe7731ac8af9abe2fe0d8d9a40d322ecb9e3000",
+  "addressed": true,
+  "generated": "2026-12-08",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Mia-AiLab/Ergo-1.1T-EXL3-4x-DGX-Sparks",
+    "readme": "file:README.md@sha256:a0d64a8aad2159db6d9a4f2f942fb747ebcd5f08e8bbb09a6c2d774e979c4b36",
+    "config": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf"
+  },
+  "summary": {
+    "value": "EXL3 (2.50 bpw) quantization of Amazon-FMR/Ergo-bf16 (1.1T MoE, 64 layers, 256 routed experts/layer), engineered to run across 4× DGX Spark with generous KV cache headroom.",
+    "source": "file:README.md@sha256:a0d64a8aad2159db6d9a4f2f942fb747ebcd5f08e8bbb09a6c2d774e979c4b36"
+  },
+  "glance": {
+    "parameters": {
+      "value": 192729874176,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Ergo",
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#model_type"
+    },
+    "architecture_id": {
+      "value": "ergo",
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#max_position_embeddings"
+    },
+    "precision": {
+      "value": "I16 88%, BF16 11%, FP32 1%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Amazon-FMR/Ergo-bf16"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 160,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 64,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 8192,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 262144,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 1000000.0,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "exl3",
+      "source": "file:config.json@sha256:85e80955d9aa98198094b7f350dcccbe1a0ed4c41306a7c73fdcba09c583a9bf#quantization_config"
+    }
+  }
+}

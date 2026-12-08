@@ -1,0 +1,167 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "fabriciocarraro/Martelo-1",
+  "revision": "afd4b0a8ec39e4397ffaad6a324b1ba2dba48f27",
+  "manifest": "blake3:ccd8d6413d2a084cd24c9d87cb429a3653eb63692e373da467e5159664c974b7",
+  "addressed": true,
+  "generated": "2026-12-08",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/fabriciocarraro/Martelo-1",
+    "readme": "file:README.md@sha256:5d616c71b411a77cbd28fc4b129fb59c5d1491acd87f04e68caf79d81c97e21a",
+    "config": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9"
+  },
+  "summary": {
+    "value": "A decision model for Brazilian Portuguese, fine-tuned from maritaca-ai/S5-nano. It reads a state (a text or a JSON value) and answers typed questions about it (a choice, yes or no, or a score), each with a calibrated probability.",
+    "source": "file:README.md@sha256:5d616c71b411a77cbd28fc4b129fb59c5d1491acd87f04e68caf79d81c97e21a"
+  },
+  "glance": {
+    "task": {
+      "value": "Text classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4205751296,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5 Text",
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5_text",
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "pt",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "maritaca-ai/S5-nano"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-03",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 201,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:5cb32802001c39a3fdda2a559656d91646da4d350a9665a7628909ef2d0717d9#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/martelo-1"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
