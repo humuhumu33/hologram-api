@@ -4,7 +4,7 @@
   "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
   "manifest": "blake3:d60f7bf9ddde0c986ee38661089b7ba7e771aeedfaf43fc9cb3c2b88b420d8d3",
   "addressed": true,
-  "generated": "2026-12-01",
+  "generated": "2026-12-09",
   "provenance": {
     "api": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini",
     "readme": "file:README.md@sha256:275cf5967a1633d7dfd1d0891fb117999870ec6e7ac4e08cafbd65f022d7c610",
@@ -82,11 +82,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 7139,
+      "value": 4114,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 264829,
+      "value": 399778,
       "source": "api:downloadsAllTime"
     }
   },
@@ -210,13 +210,103 @@
         "notes": "With Python tool."
       },
       {
-        "dataset": "allenai/IFBench_test",
-        "task": "prompt_level_loose",
-        "value": 73.3,
+        "dataset": "vals-ai/vals_index",
+        "task": "overall",
+        "value": 44.03,
         "date": "2026-11-30",
         "verified": false,
-        "source": "https://huggingface.co/datasets/OpenEvals/inkling-2-mini-ifbench",
-        "notes": "Prompt-level loose accuracy, one run of all 300 prompts. Served by Prime Intellect via HF Inference Providers; temperature 1.0 (generation_config), default reasoning effort, max_tokens 32768; scored with Ai2's IFBench verifiers."
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "finance_agent",
+        "value": 56.54,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "emb",
+        "value": 66.02,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "terminal_bench_4",
+        "value": 6.57,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "vibe_code_bench",
+        "value": 58,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "code_migration",
+        "value": 22.58,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "legal_research",
+        "value": 17.79,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "legal_agent_benchmark",
+        "value": 5,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "tax_agent_bench",
+        "value": 14.12,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "google/physical-engineerings-last-exam",
+        "task": "overall-score",
+        "value": 23.6,
+        "date": "2026-12-04T16:31:46.000Z",
+        "verified": false,
+        "source": "https://github.com/NielsRogge/harbor-hf-jobs/blob/main/docs/ple-results.md",
+        "notes": "Harness: Codex 0.162.1 (reasoning effort high, reasoning passed back between turns), 6-hour limit per task. Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (deepinfra)."
+      },
+      {
+        "dataset": "google/physical-engineerings-last-exam",
+        "task": "overall-score",
+        "value": 15.7,
+        "date": "2026-12-04T16:31:46.000Z",
+        "verified": false,
+        "source": "https://github.com/NielsRogge/harbor-hf-jobs/blob/main/docs/ple-results.md",
+        "notes": "Harness: Harbor terminus-2 with a 150-turn cap, no image input and no MCP client (not the leaderboard protocol). Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (primeintellect)."
+      },
+      {
+        "dataset": "IntelligenceLab/Long-Horizon-Terminal-Bench",
+        "task": "lhtb2_solved",
+        "value": 7,
+        "date": "2026-12-01",
+        "verified": false,
+        "source": "https://github.com/zli12321/LHTB/issues/38",
+        "notes": "7/77 tasks solved at reward >= 0.95 (pass@0.95); mean reward x100 = 46.2; LHTB 2.0 (77 tasks), terminus-2, 3-hour budget per task, LHTB continue-until-timeout harness (Harbor 0.20.0 drop-in, 30-min binary-feedback checkpoints), reasoning_effort high, same-conversation, 1 trial per task; run by Hugging Face on HF Jobs sandboxes; the 30 reconstruction tasks (network = false) ran without network; served via thinkingmachines/Inkling-2-Mini:deepinfra (fp4), max_tokens 32768"
       }
     ],
     "source": "api:evalResults"
@@ -224,19 +314,19 @@
   "family": {
     "children": {
       "value": {
-        "Adapter": 67,
+        "Adapter": 156,
         "Merged": 6,
-        "Quantized": 412,
-        "Fine tuned": 164
+        "Quantized": 502,
+        "Fine tuned": 221
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "adapter": 67,
+        "adapter": 156,
         "merge": 6,
-        "quantized": 412,
-        "finetune": 164
+        "quantized": 502,
+        "finetune": 221
       },
       "source": "api:childrenModelCount"
     }
@@ -268,11 +358,11 @@
   },
   "spaces": {
     "value": {
-      "count": 26,
+      "count": 53,
       "top": [
         "harness-hub/harness-leaderboard",
-        "akhaliq/inkling-2-mini",
-        "hugging-apps/inkling-2-mini-3d-coder"
+        "hugging-apps/inkling-2-mini-3d-coder",
+        "trl-lib/trl-recipes"
       ]
     },
     "source": "api:spaces"

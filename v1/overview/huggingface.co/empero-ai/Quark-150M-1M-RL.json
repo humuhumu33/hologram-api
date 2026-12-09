@@ -1,0 +1,153 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "empero-ai/Quark-150M-1M-RL",
+  "revision": "09fc28cd695b1e56a02e63266dff774d84ba6c31",
+  "manifest": "blake3:690c3cb7650a63c138d76a76d66919445c207ebe76a87f2bf31756078c1874d1",
+  "addressed": true,
+  "generated": "2026-12-09",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/empero-ai/Quark-150M-1M-RL",
+    "readme": "file:README.md@sha256:267a1c22d04863d9e51d5f1d9c4e3483bd116ea64c06f02c8a2fa49fdfa51b62",
+    "config": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef"
+  },
+  "summary": {
+    "value": "Quark-150M-1M-SFT after reinforcement learning (GRPO): a 165M-parameter chat model with a 1M-token context that can think in a private monologue and call tools.",
+    "source": "file:README.md@sha256:267a1c22d04863d9e51d5f1d9c4e3483bd116ea64c06f02c8a2fa49fdfa51b62"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 165254528,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Quark",
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#model_type"
+    },
+    "architecture_id": {
+      "value": "quark",
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "empero-ai/Quark-150M-1M-SFT"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-07",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-07",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 14,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 79,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 16,
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 32896,
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:4097e0835d784b6810e1590caf0cce733417c471b95c543f47c33cdc50c525ef#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForCausalLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}

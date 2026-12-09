@@ -1,0 +1,176 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA",
+  "revision": "8c7bd7f57076db42e5ad9b14f41d3978f774b081",
+  "manifest": "blake3:0cd36fce7f27bec7c647219105c6d2b3d6cc400dc78a9c2f806df933cee1a028",
+  "addressed": true,
+  "generated": "2026-12-09",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA",
+    "readme": "file:README.md@sha256:2094623209ee1b97f652a9f776b894c36eae009f735301190b595298a2888278"
+  },
+  "summary": {
+    "value": "Measured via llama-perplexity b13043 --kl-divergence --chunks 32 -c 512 (verification/v40pilorakl.log): - Held-Out BFCL v3 Tools (8,192 pos): PPL 1.7116 → 1.6461 (-3.83%, #1 lowest across all releases), Mean KLD = 0.0790 ± 0.0032, Same top-p = 94.66% - General WikiText-2 Prose (8,192 pos): PPL 5.9876 → 5.3804…",
+    "source": "file:README.md@sha256:2094623209ee1b97f652a9f776b894c36eae009f735301190b595298a2888278"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 22179840,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "peft",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Adapter for",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-09",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 15,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 5421,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "Live Pi 1.8.0 Multi-Language SWE 3-Seed Avg (N=60, Thinking Med)",
+        "value": 88.33,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "Live Pi 1.8.0 Peak Pass Rate (All 20 Polyglot Repos, Seed 42)",
+        "value": 100,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "BFCL v3 All 7 Splits (1,820 · UD-IQ4_XS + v4.0 LoRA)",
+        "value": 87.97,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "BFCL v3 + Full IFEval-541 Combined (2,361 · UD-IQ4_XS + v4.0 LoRA)",
+        "value": 85.77,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "Full IFEval-541 Prompt-Strict (541 · UD-IQ4_XS + v4.0 LoRA)",
+        "value": 78.37,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "HumanEval+ (164 · UD-IQ4_XS + v4.0 LoRA)",
+        "value": 89.02,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "MATH-500 (200 · UD-IQ4_XS + v4.0 LoRA)",
+        "value": 79,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "Grand Total All 3,123 Official Public Tasks (UD-IQ4_XS + v4.0 LoRA)",
+        "value": 83.8,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3-Seed Live Pi 1.8.0 (60 Runs) + 3,123 Official Held-Out Public Tasks (BFCL v3 + IFEval-541 + 762 Guardrails)",
+        "task": "8,192-Position BFCL Tools Perplexity (UD-IQ4_XS, -3.83% vs Stock)",
+        "value": 1.6461,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Merged": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "merge": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  }
+}

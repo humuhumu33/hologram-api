@@ -1,0 +1,157 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "incoai/Qwen4-35B-A3B-DFlash2",
+  "revision": "c5a9152602aa9af9165e518f1df3aa09688217fe",
+  "manifest": "blake3:78a84671e888c4bb1cbe6006bafcadd2f30e477fbc9b86e9341dd48808854c90",
+  "addressed": true,
+  "generated": "2026-12-09",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/incoai/Qwen4-35B-A3B-DFlash2",
+    "readme": "file:README.md@sha256:fc3353bbfc184d0c358fa8089c13263ec286d0ee86e34b8bbc057379dbc792b3",
+    "config": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f"
+  },
+  "summary": {
+    "value": "This repository contains the DFlash 2 draft model for Qwen/Qwen4-35B-A3B, fine-tuned from RadixArk's RadixArk/Qwen4-35B-A3B-Dflash2 on long-context data. It is not a standalone language model: it runs inside a speculative decoding server and drafts tokens for the target model to verify.",
+    "source": "file:README.md@sha256:fc3353bbfc184d0c358fa8089c13263ec286d0ee86e34b8bbc057379dbc792b3"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 395158784,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "RadixArk/Qwen4-35B-A3B-Dflash2"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-08",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-08",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 975,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 5,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 10000000,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

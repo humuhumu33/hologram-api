@@ -1,0 +1,181 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "T-Systems-onsite/cross-en-de-roberta-sentence-transformer",
+  "revision": "73fdad86ea7ac68989712ce2007ab43ae89a2ad7",
+  "manifest": "blake3:ed6526cf9b1bcfde70f7407854256fb5aa28f8f277a2e8016331862dfd98601e",
+  "addressed": true,
+  "generated": "2026-12-09",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/T-Systems-onsite/cross-en-de-roberta-sentence-transformer",
+    "readme": "file:README.md@sha256:5a4d0ea08fb866c68a92d4baa681fed1a6969b5b0fdab17ae88333d06f1311d6",
+    "config": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746"
+  },
+  "summary": {
+    "value": "The speciality of this model is that it also works cross-lingually. Regardless of the language, the sentences are translated into very similar vectors according to their semantics.",
+    "source": "file:README.md@sha256:5a4d0ea08fb866c68a92d4baa681fed1a6969b5b0fdab17ae88333d06f1311d6"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 278044162,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "XLM RoBERTa",
+      "source": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746#model_type"
+    },
+    "architecture_id": {
+      "value": "xlm-roberta",
+      "source": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746#model_type"
+    },
+    "context": {
+      "value": 514,
+      "source": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32 100%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "de",
+        "en",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2022-03-02",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2024-09-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 71,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 11439314,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 12,
+      "source": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746#num_attention_heads"
+    },
+    "vocab": {
+      "value": 250002,
+      "source": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746#vocab_size"
+    },
+    "context": {
+      "value": 514,
+      "source": "file:config.json@sha256:ebbb3a8ca4cbb170e85b79e0d27f7cbcef6dde0eaf2caa4b64942708af256746#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 3
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 3
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "feature-extraction"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "1908.10084",
+        "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+        "first_author": "Nils Reimers",
+        "authors": 2,
+        "year": "2019"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "datasets": {
+    "value": [
+      "stsb_multi_mt"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 12,
+      "top": [
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "AFischer1985/AI-RAG-Interface-to-Hub",
+        "abidlabs/mteb-leaderboard"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
