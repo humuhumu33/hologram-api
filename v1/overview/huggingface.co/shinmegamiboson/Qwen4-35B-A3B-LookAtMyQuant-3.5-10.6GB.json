@@ -1,0 +1,141 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+  "revision": "1f52bb1fe448f6672f5f551c32af9628b73cdb0c",
+  "manifest": "blake3:ddd8671eb93b0f9743ae89ce5437faf79b1602e057fe6ed3aaf7c621246428cb",
+  "addressed": true,
+  "generated": "2026-12-10",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+    "readme": "file:README.md@sha256:43b156212edaaf15104eb02e76172a622139b21247b4514adecba2e54618ef1b",
+    "config": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
+  },
+  "summary": {
+    "value": "Qwen/Qwen4-35B-A3B packed into a 3.5 GB peak RAM + 10.6 GB flash split checkpoint (qwen4-packed-1-split) built directly from the 11.4 GB Distilled 2-Bit weights, sized to fit inside an 8 GB smartphone or 8 GB laptop memory budget.",
+    "source": "file:README.md@sha256:43b156212edaaf15104eb02e76172a622139b21247b4514adecba2e54618ef1b"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Qwen 4 MoE",
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4_moe",
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#max_position_embeddings"
+    },
+    "library": {
+      "value": "trellis",
+      "source": "api:library_name"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-05",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-05",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 62,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 10911,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "qwen4_moe_vision",
+      "source": "file:config.json@sha256:14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba#vision_config"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "ridloabelian/quant-reality-checker"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
