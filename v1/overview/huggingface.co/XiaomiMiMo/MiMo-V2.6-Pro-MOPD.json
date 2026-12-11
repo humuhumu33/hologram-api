@@ -4,7 +4,7 @@
   "revision": "adea8e2c5373181e5a973fa1ecb343cb31af214b",
   "manifest": "blake3:67cf4084dfbc7dae405a254b10e26bd2902c6f1732b39570e81c308e1455905c",
   "addressed": true,
-  "generated": "2026-12-03",
+  "generated": "2026-12-11",
   "provenance": {
     "api": "https://huggingface.co/api/models/XiaomiMiMo/MiMo-V2.6-Pro-MOPD",
     "readme": "file:README.md@sha256:2976b1b1d3f1d5fd540b6ec2b9e9ce171dc1f444b66d67ae4423ffdbe79a8086",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 53,
+      "value": 56,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 41178,
+      "value": 55691,
       "source": "api:downloadsAllTime"
     }
   },
@@ -154,6 +154,27 @@
       "source": "file:config.json@sha256:a9dc00e2a0c2c172efd198f42e81e41c95472021b57c65366c06587d44038b62#audio_config"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "LiquidAI/audio-fc",
+        "task": "audiofc_v10_limited",
+        "value": 90.2,
+        "date": "2026-12-03T12:06:29.000Z",
+        "verified": false,
+        "notes": "Scenario-level accuracy (%) over 1,000 scenarios with 20 candidate tools per scenario. GPT-5.4 semantic_v32. Evaluated model revision da71ee15e76a8849bd1a9610195c452007a79678."
+      },
+      {
+        "dataset": "LiquidAI/audio-fc",
+        "task": "audiofc_v10_continued",
+        "value": 87.5,
+        "date": "2026-12-03T12:06:29.000Z",
+        "verified": false,
+        "notes": "Scenario-level accuracy (%) over 1,000 scenarios with 20 candidate tools per scenario. GPT-5.4 semantic_v32. Evaluated model revision da71ee15e76a8849bd1a9610195c452007a79678."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
@@ -175,5 +196,16 @@
       "value": "AutoModelForCausalLM",
       "source": "api:transformersInfo.auto_model"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 3,
+      "top": [
+        "quantid/huggingface-official-benchmark-leaderboards",
+        "VIDraft/ai-media",
+        "quantid/measurement-lab"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

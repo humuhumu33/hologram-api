@@ -1,0 +1,160 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "AmphionLive/AmphionLive-1.0-9B",
+  "revision": "7b643d3d18aa0f9af163d79f38b98ca35f2756a0",
+  "manifest": "blake3:5191850d0b3170dcefd4fe71496831d5f7a52f704004adb70d703a7ea9e73def",
+  "addressed": true,
+  "generated": "2026-12-11",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/AmphionLive/AmphionLive-1.0-9B",
+    "readme": "file:README.md@sha256:08ee699aacc52fd57ab58e0c234e4e6ffe00907c094c06ff428edec92ddbb3a5",
+    "config": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b"
+  },
+  "summary": {
+    "value": "AmphionLive-1.0 is a multilingual full-duplex speech interaction model. It processes incoming audio in 80 ms frames while it speaks, so users can interrupt mid-reply.",
+    "source": "file:README.md@sha256:08ee699aacc52fd57ab58e0c234e4e6ffe00907c094c06ff428edec92ddbb3a5"
+  },
+  "glance": {
+    "task": {
+      "value": "Audio to audio",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 8953803264,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3.5 Text",
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_5_text",
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-28",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-10",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 345,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 32,
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 4096,
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#vocab_size"
+    },
+    "context": {
+      "value": 262144,
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#max_position_embeddings"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:d4476c357f4484c134bbf72f83d2fbe8aefa08593712c149752d401359a93a1b#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.13684",
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "first_author": "Jiaqi Li",
+        "authors": 10,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/amphionlive"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

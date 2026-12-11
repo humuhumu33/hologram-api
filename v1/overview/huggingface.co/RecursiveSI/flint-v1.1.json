@@ -4,7 +4,7 @@
   "revision": "db1fdc0fbffecf3b1df4fa2b0d44b75e5237e469",
   "manifest": "blake3:68140cb4bb905446e31827f3ceac654c102409c9f94797ba46b6bfd26742d8ce",
   "addressed": true,
-  "generated": "2026-12-03",
+  "generated": "2026-12-11",
   "provenance": {
     "api": "https://huggingface.co/api/models/RecursiveSI/flint-v1.1",
     "readme": "file:README.md@sha256:b7d57986a3a166296931dfe2951fb3ba39d2712bbab3ace0840ecc94baea680e",
@@ -85,11 +85,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 57,
+      "value": 442,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 5797,
       "source": "api:downloadsAllTime"
     }
   },
@@ -135,18 +135,50 @@
       "source": "file:config.json@sha256:a57c33d11f725099105b657043c113149763066d204fd472d0b2ee399abc2ba7#tie_word_embeddings"
     }
   },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "ScaleAI/SWE-bench_Pro",
+        "task": "SWE_Bench_Pro",
+        "value": 91.5,
+        "date": "2026-12-04T15:59:19.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/RecursiveSI/flint-v1.1",
+        "notes": "SWE-bench Pro v2; mini-swe-agent; mean pass@1 over 5 attempts; temperature 1.0, top-p 0.95, top-k 20."
+      },
+      {
+        "dataset": "SWE-bench/SWE-bench_Verified",
+        "task": "swe_bench_%_resolved",
+        "value": 76.6,
+        "date": "2026-12-04T15:59:19.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/RecursiveSI/flint-v1.1",
+        "notes": "mini-swe-agent; mean pass@1 over 5 attempts; temperature 1.0, top-p 0.95, top-k 20."
+      },
+      {
+        "dataset": "harborframework/terminal-bench-2.1",
+        "task": "terminalbench_2_1",
+        "value": 64.5,
+        "date": "2026-12-04T15:59:19.000Z",
+        "verified": false,
+        "source": "https://huggingface.co/RecursiveSI/flint-v1.1",
+        "notes": "Terminus 2 harness; mean pass@1 over 5 attempts; temperature 1.0, top-p 0.95, top-k 20; solutions obtained through web retrieval counted as unsuccessful."
+      }
+    ],
+    "source": "api:evalResults"
+  },
   "family": {
     "children": {
       "value": {
-        "Quantized": 19,
-        "Fine tuned": 1
+        "Quantized": 45,
+        "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 19,
-        "finetune": 1
+        "quantized": 45,
+        "finetune": 5
       },
       "source": "api:childrenModelCount"
     }
@@ -163,10 +195,9 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 1,
       "top": [
-        "VIDraft/AI-Model-Market",
-        "pranay5255/flint-v1.1-demo"
+        "quantid/huggingface-official-benchmark-leaderboards"
       ]
     },
     "source": "api:spaces"
