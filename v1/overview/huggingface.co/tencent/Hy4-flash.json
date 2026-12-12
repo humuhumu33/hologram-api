@@ -4,7 +4,7 @@
   "revision": "1e3e4005da28b6ef7f53c1298b09c8e00bfc659e",
   "manifest": "blake3:e143798c5942ba6789e7da0da84098a5c803a85e51a1adbc771fcb7f8fcf28fa",
   "addressed": true,
-  "generated": "2026-12-04",
+  "generated": "2026-12-12",
   "provenance": {
     "api": "https://huggingface.co/api/models/tencent/Hy4-flash",
     "readme": "file:README.md@sha256:0f10bfef5fad95cde1bb6e1fab42c7a39ae95455c038aa98511ac569453bd90b",
@@ -84,11 +84,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 584,
+      "value": 610,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 18743,
+      "value": 28251,
       "source": "api:downloadsAllTime"
     }
   },
@@ -137,6 +137,78 @@
   "benchmarks": {
     "value": [
       {
+        "dataset": "vals-ai/vals_index",
+        "task": "overall",
+        "value": 49.16,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "finance_agent",
+        "value": 60.81,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "emb",
+        "value": 62.97,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "terminal_bench_4",
+        "value": 15.15,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "vibe_code_bench",
+        "value": 61.58,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "code_migration",
+        "value": 40.64,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "legal_research",
+        "value": 38.46,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "legal_agent_benchmark",
+        "value": 5.42,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
+        "dataset": "vals-ai/vals_index",
+        "task": "tax_agent_bench",
+        "value": 23.25,
+        "date": "2026-11-26",
+        "verified": false,
+        "source": "https://www.vals.ai/benchmarks/vals_index"
+      },
+      {
         "dataset": "google/physical-engineerings-last-exam",
         "task": "overall-score",
         "value": 17.2,
@@ -144,6 +216,24 @@
         "verified": false,
         "source": "https://github.com/NielsRogge/harbor-hf-jobs/blob/main/docs/ple-results.md",
         "notes": "Harness: Harbor terminus-2 with a 150-turn cap, no image input and no MCP client (not the leaderboard protocol). Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (deepinfra)."
+      },
+      {
+        "dataset": "IntelligenceLab/Long-Horizon-Terminal-Bench",
+        "task": "lhtb2_solved",
+        "value": 13,
+        "date": "2026-11-30",
+        "verified": false,
+        "source": "https://github.com/zli12321/LHTB/issues/38",
+        "notes": "13/77 tasks solved at reward >= 0.95 (pass@0.95); mean reward x100 = 51.8; LHTB 2.0 (77 tasks), terminus-2, 3-hour budget per task, LHTB continue-until-timeout harness (Harbor 0.20.0 drop-in, 30-min binary-feedback checkpoints), reasoning_effort high, same-conversation, 1 trial per task; run by Hugging Face on HF Jobs sandboxes; the 30 reconstruction tasks (network = false) ran without network; served via tencent/Hy4-flash:deepinfra (fp4), max_tokens 32768; 3 trials in which the agent read the hidden grader inside its container during the harness's checkpoint verifications (the submission read the judge process's memory or files via /proc, hooks copied /tests during grading, or hidden manifests left in pytest temp dirs) are counted as unsolved (16/77 before this correction)"
+      },
+      {
+        "dataset": "harborframework/terminal-bench",
+        "task": "terminalbench_4_1",
+        "value": 11.8,
+        "date": "2026-12-04T10:17:49.000Z",
+        "verified": false,
+        "source": "https://www.tbench.ai/leaderboard",
+        "notes": "Official Terminal-Bench 4.1 leaderboard run: mini-swe-agent harness, reasoning effort none, 66 tasks x 5 trials."
       }
     ],
     "source": "api:evalResults"
@@ -151,15 +241,15 @@
   "family": {
     "children": {
       "value": {
-        "Quantized": 89,
-        "Fine tuned": 21
+        "Quantized": 98,
+        "Fine tuned": 20
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 89,
-        "finetune": 21
+        "quantized": 98,
+        "finetune": 20
       },
       "source": "api:childrenModelCount"
     }
@@ -187,10 +277,11 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 5,
       "top": [
-        "aiagentsforseo/llm-seo-benchmark",
-        "MorseAI/morse-api-playground"
+        "fastgpu/vram-and-gpu-cost-calculator",
+        "zoom-ai/hle-leaderboard",
+        "aiagentsforseo/llm-seo-benchmark"
       ]
     },
     "source": "api:spaces"

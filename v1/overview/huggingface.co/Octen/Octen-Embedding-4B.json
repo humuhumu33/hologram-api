@@ -1,0 +1,164 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Octen/Octen-Embedding-4B",
+  "revision": "dcfdcdaf02e2f4fc26a22ee36936b2afcad8b208",
+  "manifest": "blake3:27505462998fd4cb4ad1a694fc119f4c7b48f9bd0f011b3514d2d391f81aa66c",
+  "addressed": true,
+  "generated": "2026-12-12",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Octen/Octen-Embedding-4B",
+    "readme": "file:README.md@sha256:9b1b656f6871224cb10edd95112eb529f089c4f46f17dd13789e45a767094230",
+    "config": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724"
+  },
+  "summary": {
+    "value": "Octen-Embedding-4B is a text embedding model developed by Octen for semantic search and retrieval tasks. This model is fine-tuned from Qwen/Qwen3-Embedding-4B and supports multiple languages, providing high-quality embeddings for various applications.",
+    "source": "file:README.md@sha256:9b1b656f6871224cb10edd95112eb529f089c4f46f17dd13789e45a767094230"
+  },
+  "glance": {
+    "task": {
+      "value": "Sentence similarity",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 4021774336,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3",
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3",
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#model_type"
+    },
+    "context": {
+      "value": 40960,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "sentence-transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh",
+        "multilingual"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3-Embedding-4B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2025-12-30",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-10-10",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 30,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 656471,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 36,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#hidden_size"
+    },
+    "heads": {
+      "value": 32,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 151665,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#vocab_size"
+    },
+    "context": {
+      "value": 40960,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#max_position_embeddings"
+    },
+    "rope_theta": {
+      "value": 1000000,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#rope_theta"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:f2aa2a94872bfc292850e42fff33221655da32e9913bb420d0a193145e481724#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 10,
+        "Fine tuned": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 10,
+        "finetune": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "jadenhochh/Expert_Finder_Octen-Embedding-4B"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -4,7 +4,7 @@
   "revision": "dcd3fd83fb181622fbc606fbb1709901982a62c2",
   "manifest": "blake3:b4e20071eceac91ab36652ee26ca489decdb9192197f7baaed034e8cee239861",
   "addressed": true,
-  "generated": "2026-12-04",
+  "generated": "2026-12-12",
   "provenance": {
     "api": "https://huggingface.co/api/models/XiaomiMiMo/MiMo-V2.6-Flash-RL",
     "readme": "file:README.md@sha256:132596ea76492320f5283756015e3f696f289b87fcf38e4b71602a8c901b0557",
@@ -92,11 +92,11 @@
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 596,
+      "value": 602,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 173444,
+      "value": 188524,
       "source": "api:downloadsAllTime"
     }
   },
@@ -157,6 +157,42 @@
   "benchmarks": {
     "value": [
       {
+        "dataset": "SeerRay-Lab/TAE-Bench",
+        "task": "teb191",
+        "value": 55.5,
+        "date": "2026-12-11T08:41:15.000Z",
+        "verified": false,
+        "source": "https://github.com/SeerRay-Lab/TAE-Bench/blob/main/results/summary.csv",
+        "notes": "106/191 tasks solved; listed as MiMo-V2.6-Flash in the paper"
+      },
+      {
+        "dataset": "SeerRay-Lab/TAE-Bench",
+        "task": "routine",
+        "value": 66.22,
+        "date": "2026-12-11T08:41:15.000Z",
+        "verified": false,
+        "source": "https://github.com/SeerRay-Lab/TAE-Bench/blob/main/results/summary.csv",
+        "notes": "98/148 tasks solved; listed as MiMo-V2.6-Flash in the paper"
+      },
+      {
+        "dataset": "SeerRay-Lab/TAE-Bench",
+        "task": "strategic",
+        "value": 18.6,
+        "date": "2026-12-11T08:41:15.000Z",
+        "verified": false,
+        "source": "https://github.com/SeerRay-Lab/TAE-Bench/blob/main/results/summary.csv",
+        "notes": "8/43 tasks solved; listed as MiMo-V2.6-Flash in the paper"
+      },
+      {
+        "dataset": "harborframework/terminal-bench",
+        "task": "terminalbench_4_1",
+        "value": 16.1,
+        "date": "2026-12-04T10:18:10.000Z",
+        "verified": false,
+        "source": "https://www.tbench.ai/leaderboard",
+        "notes": "Official Terminal-Bench 4.1 leaderboard run: mini-swe-agent harness, reasoning effort none, 66 tasks x 5 trials."
+      },
+      {
         "dataset": "hkust-nlp/Toolathlon",
         "task": "toolathlon_verified",
         "value": 73.6,
@@ -204,7 +240,7 @@
     "children": {
       "value": {
         "Adapter": 2,
-        "Quantized": 42,
+        "Quantized": 43,
         "Fine tuned": 5
       },
       "source": "api:childrenModelCount"
@@ -212,7 +248,7 @@
     "children_raw": {
       "value": {
         "adapter": 2,
-        "quantized": 42,
+        "quantized": 43,
         "finetune": 5
       },
       "source": "api:childrenModelCount"
@@ -226,16 +262,6 @@
     "providers": {
       "value": [
         {
-          "provider": "cohere",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
-          "provider": "deepinfra",
-          "status": "live",
-          "task": "conversational"
-        },
-        {
           "provider": "featherless-ai",
           "status": "live",
           "task": "conversational"
@@ -246,11 +272,11 @@
   },
   "spaces": {
     "value": {
-      "count": 4,
+      "count": 5,
       "top": [
+        "fastgpu/vram-and-gpu-cost-calculator",
         "donaldJJ/llm-vram-calculator",
-        "quaedra/best-local-llm-for-your-gpu",
-        "hfpolicy/state-of-oss-spaces-agents-oct-2026"
+        "quaedra/best-local-llm-for-your-gpu"
       ]
     },
     "source": "api:spaces"

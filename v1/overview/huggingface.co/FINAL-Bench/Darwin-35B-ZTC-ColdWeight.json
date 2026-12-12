@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
-  "revision": "0932348f7c4417a1ddbd0ce17be4d6bc23766b7f",
-  "manifest": "blake3:f3c8887711020f19c5c83f5733236ce1958c78c3a575313142e85c9ceabc1be6",
+  "revision": "4eba59649003fc90eea1f4197082967bbe7a2d9d",
+  "manifest": "blake3:db0d2b2d7aa2de98f218fe9dcafc26f45fddd130841e885fe14d05dfd719aed9",
   "addressed": true,
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "provenance": {
     "api": "https://huggingface.co/api/models/FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
     "readme": "file:README.md@sha256:d84eb226c4c41fa5e02da5ca0a532b105195fcd4e63e3cdd05e487bbddccb398",
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-10",
+      "value": "2026-12-12",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 23,
+      "value": 24,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 476,
+      "value": 650,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,6 +156,33 @@
         "verified": false,
         "source": "https://huggingface.co/FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
         "notes": "GPQA Diamond, all 198 items, 176 correct. ZTC-gated adaptive compute: pass 1 greedy (temperature 0, thinking on, think budget 49,152 tokens) on every item; items flagged low-confidence by the built-in ZTC decision model, plus items whose thinking hit the budget, (67/198) re-evaluated with majority-of-4 sampling (temperature 0.6, top_p 0.95, top_k 20, think budget 98,304 tokens; a tie keeps the pass-1 answer). Gating uses the ZTC confidence only, never the answer key. Answer read from the final text after thinking (ANSWER: LETTER); an unparseable answer counts as wrong. Options shuffled with a fixed per-item seed. vLLM, FP8 base weights with Darwin weights applied."
+      },
+      {
+        "dataset": "llamaindex/ParseBench-2",
+        "task": "charts",
+        "value": 68.02252087417881,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://github.com/run-llama/ParseBench",
+        "notes": "Self-reported, charts only. All 568 pages, mean chart_next x 100, parse-bench 2.2.4. Model revision 0932348f7c4417a1ddbd0ce17be4d6bc23766b7f. FP8, vLLM, single-page images to Markdown tables, greedy decoding, thinking disabled, max 4096 output tokens. No external judge."
+      },
+      {
+        "dataset": "tiiuae/PBench",
+        "task": "level_0",
+        "value": 67.1337891797777,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://github.com/tiiuae/Falcon-Perception/tree/c457916c9974efbacfa91f0f6ecc2c49c6543e56/eval",
+        "notes": "Self-reported, Level 0 only. DGX Spark: Darwin-35B-ZTC-ColdWeight FP8 (revision 0932348f7c4417a1ddbd0ce17be4d6bc23766b7f) + facebook/sam2.1-hiera-tiny (de431c4043854a71d8101e17995dfe596bf101a5). 1024 long edge, greedy boxes, thinking off, max 6144 tokens. SAM 2.1 single masks; mask NMS 0.5, macro F1 x 100 over IoU 0.50:0.05:0.95. All 1930 samples, 1930 positive targets; 13 malformed or unfinished outputs counted as no detections. No external judge."
+      },
+      {
+        "dataset": "likaixin/ScreenSpot-Pro",
+        "task": "origin_windows",
+        "value": 59.67741935483871,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding/blob/0b9125d150399a8ba408731d6c671fa40b0b2941/eval_screenspot_pro.py",
+        "notes": "Self-reported, agentic two-pass, Origin Windows only (English positive, 37/62, action accuracy x 100), not overall. FINAL-Bench/Darwin-35B-ZTC-ColdWeight FP8 weights 0932348f7c4417a1ddbd0ce17be4d6bc23766b7f, DGX Spark, greedy, thinking off. First point on the full 3840x2160 screenshot, then one 512x384 crop around that prediction, clamped at edges and magnified 3x via Lanczos. Remap the second point to the original screen; accept [x,y] and two explicit labeled forms on the crop, otherwise keep the first point. Secondary analysis of a two-scale run; uses only the 3x view for refinement. Same 62 items for comparing variants, no held-out replication. Original full-screen baseline 26/62; prespecified strict two-scale consensus 32/62. No ground truth supplied to the model or used to select individual points."
       }
     ],
     "source": "api:evalResults"
@@ -205,9 +232,10 @@
   },
   "spaces": {
     "value": {
-      "count": 1,
+      "count": 2,
       "top": [
-        "FINAL-Bench/POCKET-Darwin-35B-CPU"
+        "FINAL-Bench/POCKET-Darwin-35B-CPU",
+        "quantid/measurement-lab"
       ]
     },
     "source": "api:spaces"

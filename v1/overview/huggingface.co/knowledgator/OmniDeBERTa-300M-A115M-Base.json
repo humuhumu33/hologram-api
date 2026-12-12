@@ -1,0 +1,161 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "knowledgator/OmniDeBERTa-300M-A115M-Base",
+  "revision": "967f6e9868485f53d7bfdb12bc5224a840fcacd1",
+  "manifest": "blake3:fab8fc7e3d053223cc03f9b5b247aa39b004bb99510650f6bb9b2534af38813a",
+  "addressed": true,
+  "generated": "2026-12-12",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/knowledgator/OmniDeBERTa-300M-A115M-Base",
+    "readme": "file:README.md@sha256:8ddfe5afe8bf8fed360565be91b1bc110cd4ef478521dc7f596433611ceda303",
+    "config": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b"
+  },
+  "summary": {
+    "value": "OmniDeBERTa-300M-A115M-Base is the pre-trained model of OmniDeBERTa, one DeBERTa encoder for English text, images and speech. Text tokens, image patches and audio frames share every attention layer, and each layer has one feed-forward expert per modality, so every token passes through 115M parameters.",
+    "source": "file:README.md@sha256:8ddfe5afe8bf8fed360565be91b1bc110cd4ef478521dc7f596433611ceda303"
+  },
+  "glance": {
+    "task": {
+      "value": "Embeddings",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "vector"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 301441064,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Omni Deberta",
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#model_type"
+    },
+    "architecture_id": {
+      "value": "omni_deberta",
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#model_type"
+    },
+    "context": {
+      "value": 8192,
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-11-06",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-10",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 148,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 16,
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 768,
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#hidden_size"
+    },
+    "heads": {
+      "value": 12,
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#num_attention_heads"
+    },
+    "vocab": {
+      "value": 128100,
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#vocab_size"
+    },
+    "context": {
+      "value": 8192,
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:6b63c54ee16304ff3b40bfcf3452ad0f1cd653cd300559b74ed9dea79d89eb8b#tie_word_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMaskedLM",
+      "source": "api:transformersInfo.auto_model"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2612.11176",
+        "title": "OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech",
+        "first_author": "Mykhailo Shtopko",
+        "authors": 4,
+        "year": "2026"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "knowledgator/OmniDeBERTa"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
