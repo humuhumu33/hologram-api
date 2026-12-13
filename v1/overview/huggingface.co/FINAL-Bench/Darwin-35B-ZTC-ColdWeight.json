@@ -1,10 +1,10 @@
 {
   "format": "hologram.overview/v1",
   "name": "FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
-  "revision": "4eba59649003fc90eea1f4197082967bbe7a2d9d",
-  "manifest": "blake3:db0d2b2d7aa2de98f218fe9dcafc26f45fddd130841e885fe14d05dfd719aed9",
+  "revision": "5ce206fd1f1b8814651e61ede0491379be2904cf",
+  "manifest": "blake3:f842b4f4c62534e7d467ac62eeb143aa0430826675a4b9abc6d2644f8ec1a393",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "provenance": {
     "api": "https://huggingface.co/api/models/FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
     "readme": "file:README.md@sha256:d84eb226c4c41fa5e02da5ca0a532b105195fcd4e63e3cdd05e487bbddccb398",
@@ -88,15 +88,15 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-12",
+      "value": "2026-12-13",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 24,
+      "value": 25,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 650,
+      "value": 866,
       "source": "api:downloadsAllTime"
     }
   },
@@ -156,6 +156,15 @@
         "verified": false,
         "source": "https://huggingface.co/FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
         "notes": "GPQA Diamond, all 198 items, 176 correct. ZTC-gated adaptive compute: pass 1 greedy (temperature 0, thinking on, think budget 49,152 tokens) on every item; items flagged low-confidence by the built-in ZTC decision model, plus items whose thinking hit the budget, (67/198) re-evaluated with majority-of-4 sampling (temperature 0.6, top_p 0.95, top_k 20, think budget 98,304 tokens; a tie keeps the pass-1 answer). Gating uses the ZTC confidence only, never the answer key. Answer read from the final text after thinking (ANSWER: LETTER); an unparseable answer counts as wrong. Options shuffled with a fixed per-item seed. vLLM, FP8 base weights with Darwin weights applied."
+      },
+      {
+        "dataset": "allenai/olmOCR-bench",
+        "task": "long_tiny_text",
+        "value": 94.34389140271493,
+        "date": "2026-12-13",
+        "verified": false,
+        "source": "https://github.com/allenai/olmocr/blob/f7cfe4c22098b154c76b6ec950d1c0a464eecf8d/olmocr/bench/benchmark.py",
+        "notes": "Self-reported Long Tiny Text only, not overall. 417/442 presence tests; unrounded percent. 62 PDFs, one final transcript each. DGX Spark vLLM Darwin-35B-ZTC-ColdWeight FP8 0932348f7c4417a1ddbd0ce17be4d6bc23766b7f. Two cached independent full-page image-only OCR passes (Poppler 2304 and 3200 px, greedy, thinking off, seed 20261212, max output 10240 and 7168 tokens). Primary: lower resolution with lowercase line-break dehyphenation and compound checks. Recover short inline omissions from the second reading with unique six-token flanks in both, novelty and size checks. Conservative spelling consensus. Two gaps restored; no spelling substitutions. Developed on this public benchmark after inspecting failure patterns; not held out. No test labels, page-specific choices or test IDs in inference or correction. Fixed all outputs before scoring. Official evaluate_candidate and TextPresenceTest, separate baseline excluded."
       },
       {
         "dataset": "llamaindex/ParseBench-2",
@@ -232,9 +241,10 @@
   },
   "spaces": {
     "value": {
-      "count": 2,
+      "count": 3,
       "top": [
         "FINAL-Bench/POCKET-Darwin-35B-CPU",
+        "quantid/huggingface-official-benchmark-leaderboards",
         "quantid/measurement-lab"
       ]
     },

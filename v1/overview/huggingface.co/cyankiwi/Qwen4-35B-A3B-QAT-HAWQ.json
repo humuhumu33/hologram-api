@@ -1,0 +1,160 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "cyankiwi/Qwen4-35B-A3B-QAT-HAWQ",
+  "revision": "dce1f6dfdeb8b257c01a8837997ad5f3343e9537",
+  "manifest": "blake3:e4655fa54b5aef63d072f4a5da0a5f70543ed9ccf40c2a75ad3a8d9b438f2220",
+  "addressed": true,
+  "generated": "2026-12-13",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/cyankiwi/Qwen4-35B-A3B-QAT-HAWQ",
+    "readme": "file:README.md@sha256:9db961b93c074a48b9a75ed58248998d5edb27728c6eead6137cd5ef164a0ce7",
+    "config": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d"
+  },
+  "summary": {
+    "value": "Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.",
+    "source": "file:README.md@sha256:9db961b93c074a48b9a75ed58248998d5edb27728c6eead6137cd5ef164a0ce7"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 60431411859,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "Qwen 4 MoE",
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4_moe",
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#max_position_embeddings"
+    },
+    "precision": {
+      "value": "INT32 59%, FP8 34%, BF16 7%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "other",
+        "name": "other"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-07",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-08",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 1341,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2048,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 248320,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#max_position_embeddings"
+    },
+    "experts": {
+      "value": 256,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#num_experts"
+    },
+    "experts_active": {
+      "value": 8,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "compressed-tensors",
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "qwen4_moe_vision",
+      "source": "file:config.json@sha256:5712b007c824e1f1ae309c8c00b1410a59fdd40f8d8f1c9b37974aab9b0d9b5d#vision_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  }
+}

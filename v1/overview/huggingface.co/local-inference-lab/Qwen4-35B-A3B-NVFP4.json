@@ -4,15 +4,13 @@
   "revision": "2dcbb0bfb2aa3144d979d588ed01c97732aa5bee",
   "manifest": "blake3:20dea0f7cecf1e62f858ef19c4495f998251c6eed74d0615e85cfa9cbc71c7ad",
   "addressed": true,
-  "generated": "2026-12-05",
+  "generated": "2026-12-13",
   "provenance": {
-    "api": "https://huggingface.co/api/models/local-inference-lab/Qwen4-35B-A3B-NVFP4",
-    "readme": "file:README.md@sha256:c1eb64ca172b62d4308820a8396a877cfae6a8347aa23b34e54239d42b731a5e",
-    "config": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68"
+    "api": "https://huggingface.co/api/models/local-inference-lab/Qwen4-35B-A3B-NVFP4"
   },
   "summary": {
-    "value": "Total checkpoint size is 42.5 GiB (23.4 GiB GPU weights + 19.1 GiB FP8 PLE n-gram table).",
-    "source": "file:README.md@sha256:c1eb64ca172b62d4308820a8396a877cfae6a8347aa23b34e54239d42b731a5e"
+    "value": "Qwen4-35B-A3B-NVFP4 is a 56.8B Qwen 4 MoE model for vision language by local-inference-lab, released Dec 2026, under Apache 2.0.",
+    "source": "derived:template"
   },
   "glance": {
     "task": {
@@ -33,31 +31,19 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 39858509680,
+      "value": 56823261843,
       "source": "api:safetensors.total"
-    },
-    "experts": {
-      "value": 256,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#num_experts"
-    },
-    "experts_active": {
-      "value": 8,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#num_experts_per_tok"
     },
     "architecture": {
       "value": "Qwen 4 MoE",
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#model_type"
+      "source": "api:config.model_type"
     },
     "architecture_id": {
       "value": "qwen4_moe",
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#model_type"
-    },
-    "context": {
-      "value": 1048576,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#max_position_embeddings"
+      "source": "api:config.model_type"
     },
     "precision": {
-      "value": "UINT8 81%, FP8 55%, BF16 7%",
+      "value": "UINT8 95%, FP8 4%, BF16 2%",
       "source": "api:safetensors.parameters"
     },
     "format": {
@@ -65,7 +51,7 @@
       "source": "api:safetensors|gguf"
     },
     "library": {
-      "value": "Model Optimizer",
+      "value": "transformers",
       "source": "api:library_name"
     },
     "license": {
@@ -87,66 +73,39 @@
       "source": "api:baseModels"
     },
     "released": {
-      "value": "2026-12-04",
+      "value": "2026-12-07",
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-04",
+      "value": "2026-12-11",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 18,
+      "value": 12,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 2305,
+      "value": 6829,
       "source": "api:downloadsAllTime"
     }
   },
-  "architecture": {
-    "layers": {
-      "value": 40,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#num_hidden_layers"
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
     },
-    "hidden": {
-      "value": 2048,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#hidden_size"
-    },
-    "heads": {
-      "value": 16,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#num_attention_heads"
-    },
-    "kv_heads": {
-      "value": 2,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#num_key_value_heads"
-    },
-    "vocab": {
-      "value": 248320,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#vocab_size"
-    },
-    "context": {
-      "value": 1048576,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#max_position_embeddings"
-    },
-    "experts": {
-      "value": 256,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#num_experts"
-    },
-    "experts_active": {
-      "value": 8,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#num_experts_per_tok"
-    },
-    "tied": {
-      "value": false,
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#tie_word_embeddings"
-    },
-    "quantization": {
-      "value": "modelopt",
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#quantization_config"
-    },
-    "vision_encoder": {
-      "value": "qwen4_moe_vision",
-      "source": "file:config.json@sha256:4691b3c7763710f47b4abdfe46f928814e40541451f0be6efc16eface0249d68#vision_config"
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "ruhrgut8en/dgx-spark-messungen"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

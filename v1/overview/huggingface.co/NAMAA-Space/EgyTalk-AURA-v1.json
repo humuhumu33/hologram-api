@@ -1,0 +1,190 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "NAMAA-Space/EgyTalk-AURA-v1",
+  "revision": "2ad4cdca4ec4e45e1225fd8840a1ce67ae2e9237",
+  "manifest": "blake3:fff6e2ab911fdc5bd9e6d0e8a3b7c6b79988cdec88a864f7bea5e4be40dfad0f",
+  "addressed": true,
+  "generated": "2026-12-13",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/NAMAA-Space/EgyTalk-AURA-v1",
+    "readme": "file:README.md@sha256:24725591c07453d0f7e885081128a9fe538ca683a270c1129544b82f9010a445",
+    "config": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367"
+  },
+  "summary": {
+    "value": "A fine-tune of Gemma 4 E4B-it that turns a clip of Egyptian Arabic speech (up to 30 s) into one structured JSON annotation:",
+    "source": "file:README.md@sha256:24725591c07453d0f7e885081128a9fe538ca683a270c1129544b82f9010a445"
+  },
+  "glance": {
+    "task": {
+      "value": "Any to any",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 7996156502,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Gemma 4",
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#model_type"
+    },
+    "architecture_id": {
+      "value": "gemma4",
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#model_type"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ar"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "google/gemma-4-E4B-it"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-11-29",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-06",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 290,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 42,
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 2560,
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#hidden_size"
+    },
+    "heads": {
+      "value": 8,
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 2,
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 262144,
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#vocab_size"
+    },
+    "context": {
+      "value": 131072,
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#max_position_embeddings"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "gemma4_vision",
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#vision_config"
+    },
+    "audio_encoder": {
+      "value": "gemma4_audio",
+      "source": "file:config.json@sha256:3e5f0ee3226874416d0587f6c17780a807c034b7dee5612a0f24b81bbf387367#audio_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForMultimodalLM",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2607.02770",
+        "title": "Gemma 4 Technical Report",
+        "first_author": "Gemma Team",
+        "authors": 301,
+        "year": "2026"
+      },
+      {
+        "id": "2410.04527",
+        "title": "Casablanca: Data and Models for Multidialectal Arabic Speech Recognition",
+        "first_author": "Bashar Talafha",
+        "authors": 27,
+        "year": "2024"
+      },
+      {
+        "id": "2412.13788",
+        "title": "Open Universal Arabic ASR Leaderboard",
+        "first_author": "Yingzhi Wang",
+        "authors": 3,
+        "year": "2024"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "hugging-apps/egytalk-aura"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
