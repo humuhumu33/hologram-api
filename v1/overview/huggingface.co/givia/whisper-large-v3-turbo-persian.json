@@ -1,0 +1,172 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "givia/whisper-large-v3-turbo-persian",
+  "revision": "e817c3218df7ef652590f3e53b9035ab8f2c5fb2",
+  "manifest": "blake3:dda5a3183ca163150d5c64bd9e040898b0c2c627f7a265b81e5eca8abd3dfbf5",
+  "addressed": true,
+  "generated": "2026-12-16",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/givia/whisper-large-v3-turbo-persian",
+    "readme": "file:README.md@sha256:a1236f424aee3c53034a88e4dc6c4e1d690cf6cdecf9cb269045f7ea89d594f4",
+    "config": "file:config.json@sha256:f4ea85a246a9be8fb010b29eabf892c832e1d8124028f368e86f99671faa4732"
+  },
+  "summary": {
+    "value": "A full fine-tune of openai/whisper-large-v3-turbo for Persian speech recognition, trained on 260 hours of openly licensed Persian speech: conversational YouTube audio with creator-made subtitles plus formal read speech.",
+    "source": "file:README.md@sha256:a1236f424aee3c53034a88e4dc6c4e1d690cf6cdecf9cb269045f7ea89d594f4"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 808878080,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Whisper",
+      "source": "file:config.json@sha256:f4ea85a246a9be8fb010b29eabf892c832e1d8124028f368e86f99671faa4732#model_type"
+    },
+    "architecture_id": {
+      "value": "whisper",
+      "source": "file:config.json@sha256:f4ea85a246a9be8fb010b29eabf892c832e1d8124028f368e86f99671faa4732#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-4.0",
+        "name": "CC BY 4.0",
+        "commercial": "yes",
+        "note": "Attribution required"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "fa"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "openai/whisper-large-v3-turbo"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-10-12",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-13",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 36,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 8140,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "hidden": {
+      "value": 1280,
+      "source": "file:config.json@sha256:f4ea85a246a9be8fb010b29eabf892c832e1d8124028f368e86f99671faa4732#d_model"
+    },
+    "vocab": {
+      "value": 51866,
+      "source": "file:config.json@sha256:f4ea85a246a9be8fb010b29eabf892c832e1d8124028f368e86f99671faa4732#vocab_size"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:f4ea85a246a9be8fb010b29eabf892c832e1d8124028f368e86f99671faa4732#tie_word_embeddings"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "FLEURS (fa_ir, test, 300-clip subset)",
+        "task": "WER (%)",
+        "value": 6.9,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 5,
+        "Fine tuned": 4
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 5,
+        "finetune": 4
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSpeechSeq2Seq",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "datasets": {
+    "value": [
+      "google/fleurs",
+      "espnet/yodas2",
+      "shekar-ai/Neyshekar",
+      "aliyzd95/common_voice_26_0_fa",
+      "MahtaFetrat/Mana-TTS"
+    ],
+    "source": "api:cardData.datasets"
+  },
+  "spaces": {
+    "value": {
+      "count": 3,
+      "top": [
+        "mehrshadjavid/jcutpersiansub",
+        "mahanramzani/mahanramzanizirnevis",
+        "meshkati76/persian-asr-compare"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "NAMAA-Space/Cohere-Speech-Tashkeel-3-Nano",
+  "revision": "9db3733e3000b2fee2e6971f471c455cc86888a1",
+  "manifest": "blake3:efbfa9bc1ada113335207e646051b1c37ee4817a721fff92aa3564c3508d31bc",
+  "addressed": true,
+  "generated": "2026-12-16",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/NAMAA-Space/Cohere-Speech-Tashkeel-3-Nano",
+    "readme": "file:README.md@sha256:3b4f49cedc071c8dc1a62611a06c72646e71824bc83f332126c042e864b3febc",
+    "config": "file:config.json@sha256:41f51eec63b0be623195a268da4522be067a310a571cc5a72b4e548509c5ec09"
+  },
+  "summary": {
+    "value": "Compact Arabic speech recognition with full diacritics, featuring Letter-Locked Tashkeel to add vowel marks while preserving the base Nano transcript’s letters.",
+    "source": "file:README.md@sha256:3b4f49cedc071c8dc1a62611a06c72646e71824bc83f332126c042e864b3febc"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 455985527,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Cohere ASR V2",
+      "source": "file:config.json@sha256:41f51eec63b0be623195a268da4522be067a310a571cc5a72b4e548509c5ec09#model_type"
+    },
+    "architecture_id": {
+      "value": "cohere_asr_v2",
+      "source": "file:config.json@sha256:41f51eec63b0be623195a268da4522be067a310a571cc5a72b4e548509c5ec09#model_type"
+    },
+    "precision": {
+      "value": "BF16 97%, FP32 3%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ar"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "CohereLabs/cohere-transcribe-2.0-nano"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-08",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-09",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 12,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 144,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "vocab": {
+      "value": 16384,
+      "source": "file:config.json@sha256:41f51eec63b0be623195a268da4522be067a310a571cc5a72b4e548509c5ec09#vocab_size"
+    },
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:41f51eec63b0be623195a268da4522be067a310a571cc5a72b4e548509c5ec09#tie_word_embeddings"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForSpeechSeq2Seq",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Omartificial-Intelligence-Space/Cohere-Speech-Tashkeel-3-demo"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}
