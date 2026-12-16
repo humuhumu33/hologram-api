@@ -1,17 +1,17 @@
 {
   "format": "hologram.overview/v1",
   "name": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-  "revision": "62aec8c02a0178dea570ee5cd6b3fe17d22229a8",
-  "manifest": "blake3:5a083de0043e43fdb47a3a1d4bc9faa0eeccf179b49e3af2117070c0e5f43ce8",
+  "revision": "d84dcdef7b153330554f89c54070152486b12b8f",
+  "manifest": "blake3:49a3e8c23530f38ee4d9885935fcde42bde601b5e01880c87601d7f03c8497f9",
   "addressed": true,
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "provenance": {
     "api": "https://huggingface.co/api/models/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-    "readme": "file:README.md@sha256:568f5a58772889e1ff740b4f43596dc7545637cafb9dde12b7fcf09ca1554720"
+    "readme": "file:README.md@sha256:733b8571448f34750fd6d2974567af57bfaadf53b2510b847bb13c43d1c4a4c6"
   },
   "summary": {
     "value": "DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions.",
-    "source": "file:README.md@sha256:568f5a58772889e1ff740b4f43596dc7545637cafb9dde12b7fcf09ca1554720"
+    "source": "file:README.md@sha256:733b8571448f34750fd6d2974567af57bfaadf53b2510b847bb13c43d1c4a4c6"
   },
   "glance": {
     "task": {
@@ -31,9 +31,25 @@
       ],
       "source": "derived:pipeline_tag"
     },
-    "library": {
-      "value": "transformers",
-      "source": "api:library_name"
+    "parameters": {
+      "value": 748494643824,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "DeepSeek 41",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek41",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
     },
     "license": {
       "value": {
@@ -46,7 +62,7 @@
     },
     "base": {
       "value": {
-        "relation": "Fine tuned from",
+        "relation": "Quantized from",
         "models": [
           "deepseek-ai/DeepSeek-V4.1-Flash-1214"
         ]
@@ -58,22 +74,41 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-14",
+      "value": "2026-12-15",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 71,
+      "value": 235,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 0,
+      "value": 32508,
       "source": "api:downloadsAllTime"
     }
   },
-  "run": {
-    "auto_model": {
-      "value": "AutoModel",
-      "source": "api:transformersInfo.auto_model"
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 1,
+        "Fine tuned": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 1,
+        "finetune": 2
+      },
+      "source": "api:childrenModelCount"
     }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "VIDraft/AI-Model-Market"
+      ]
+    },
+    "source": "api:spaces"
   }
 }

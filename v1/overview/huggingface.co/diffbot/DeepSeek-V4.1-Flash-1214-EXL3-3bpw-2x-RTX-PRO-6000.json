@@ -1,0 +1,152 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+  "revision": "f39eeeba84861e62350d19ed7f9152e7db93fd4a",
+  "manifest": "blake3:881513b722da9db40fff51224f1b288f6e88457de022349f49c5ccefb42ee904",
+  "addressed": true,
+  "generated": "2026-12-15",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000",
+    "readme": "file:README.md@sha256:7545f421b9d31c53f04d9076f479eb837a2ca089706ca45402e44171d48bc08d",
+    "config": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da"
+  },
+  "summary": {
+    "value": "DeepSeek-V4.1-Flash-1214 on two RTX PRO 6000 Blackwell cards (sm120, 96 GB each), with its full 1M-token context. The routed experts are our own calibrated EXL3 3-bit quantization of the 1214 weights (coolbho3k's method); the other tensors keep DeepSeek's FP8.",
+    "source": "file:README.md@sha256:7545f421b9d31c53f04d9076f479eb837a2ca089706ca45402e44171d48bc08d"
+  },
+  "glance": {
+    "task": {
+      "value": "Vision language",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "image",
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 218691507682,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 384,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#num_experts_per_tok"
+    },
+    "architecture": {
+      "value": "DeepSeek V41",
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#model_type"
+    },
+    "architecture_id": {
+      "value": "deepseek_v41",
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#max_position_embeddings"
+    },
+    "precision": {
+      "value": "I16 48%, UINT8 45%, FP8 3%, FP16 3%, BF16 1%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-14",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-14",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 18,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 134,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 40,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 5120,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#hidden_size"
+    },
+    "heads": {
+      "value": 64,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 1,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 129280,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#vocab_size"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#max_position_embeddings"
+    },
+    "experts": {
+      "value": 384,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#n_routed_experts"
+    },
+    "experts_active": {
+      "value": 6,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#num_experts_per_tok"
+    },
+    "rope_theta": {
+      "value": 10000,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#rope_theta"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#tie_word_embeddings"
+    },
+    "quantization": {
+      "value": "exl3 3 bit",
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#quantization_config"
+    },
+    "vision_encoder": {
+      "value": "deepseek_v41_vision",
+      "source": "file:config.json@sha256:bad937c7f60de323013551d406f45f1bc60534b5c646651e10fd873b6d9db4da#vision_config"
+    }
+  }
+}

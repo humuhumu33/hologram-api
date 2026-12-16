@@ -1,0 +1,241 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "Trelis/streaming-transcription-1",
+  "revision": "653644a05787ee9443c39587f748c41a292c4f36",
+  "manifest": "blake3:f935d4efa4a4575826e2408c242531a9be957aaa2f0ef3d7f58d89c136673e0c",
+  "addressed": true,
+  "generated": "2026-12-15",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/Trelis/streaming-transcription-1",
+    "readme": "file:README.md@sha256:e4f1c2c965e02467104f8461ca64b16f96c020e80460a9a9cf39cc2f6dd86eba",
+    "config": "file:config.json@sha256:2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f"
+  },
+  "summary": {
+    "value": "A native multilingual streaming automatic speech recognition model built for real-time voice agents, live captioning, and conversational telephony.",
+    "source": "file:README.md@sha256:e4f1c2c965e02467104f8461ca64b16f96c020e80460a9a9cf39cc2f6dd86eba"
+  },
+  "glance": {
+    "task": {
+      "value": "Speech recognition",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2349217408,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Qwen 3 ASR",
+      "source": "file:config.json@sha256:2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f#model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3_asr",
+      "source": "file:config.json@sha256:2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f#model_type"
+    },
+    "precision": {
+      "value": "BF16",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "ar",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "pl",
+        "pt",
+        "ru",
+        "sv",
+        "th",
+        "tr",
+        "vi",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "released": {
+      "value": "2026-12-10",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-14",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 13,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 852,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "mean_wer",
+        "value": 6.17,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "rtfx",
+        "value": 216.74,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "ami_wer",
+        "value": 9.46,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "earnings22_wer",
+        "value": 11.12,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "gigaspeech_wer",
+        "value": 8.43,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "librispeech_clean_wer",
+        "value": 1.72,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "librispeech_other_wer",
+        "value": 4.98,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "spgispeech_wer",
+        "value": 2.91,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "tedlium_wer",
+        "value": 2.55,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "voxpopuli_wer",
+        "value": 8.15,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "common_voice_wer",
+        "value": 16.92,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      },
+      {
+        "dataset": "hf-audio/open-asr-leaderboard",
+        "task": "voxpopuli_cleaned_aa_wer",
+        "value": 3.43,
+        "date": "2026-12-12",
+        "verified": false,
+        "source": "https://huggingface.co/Trelis/streaming-transcription-1",
+        "notes": "Block-causal encoder (480 ms attention window, left_ctx=96) with offline full-utterance greedy decoding on public test splits (bfloat16)"
+      }
+    ],
+    "source": "api:evalResults"
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 2
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "spaces": {
+    "value": {
+      "count": 1,
+      "top": [
+        "Trelis/streaming-transcription-1"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

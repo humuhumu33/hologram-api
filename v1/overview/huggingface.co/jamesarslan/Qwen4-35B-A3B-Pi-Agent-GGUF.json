@@ -1,0 +1,159 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF",
+  "revision": "4bf8defc7674118babafd46a335a9b4acd1a1471",
+  "manifest": "blake3:4c09437b290508033ff485562df8dc8b75b73943f735ba26cccad4841c764aeb",
+  "addressed": true,
+  "generated": "2026-12-15",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/jamesarslan/Qwen4-35B-A3B-Pi-Agent-GGUF",
+    "readme": "file:README.md@sha256:27854cc875f110c5751b93491fc04f039d18c7a48a6ce41090d4fba69e7b24f8"
+  },
+  "summary": {
+    "value": "Every tier splits cleanly into two files following Unsloth's 2-shard Engram layout — -00001-of-00002.gguf holds all 911 GPU tensors (with 100% (310/310) of fine-tuned Attention + DeltaNet + Shared-Expert tensors protected at lossless Q80), and -00002-of-00002.gguf holds only the untouched 20.5B…",
+    "source": "file:README.md@sha256:27854cc875f110c5751b93491fc04f039d18c7a48a6ce41090d4fba69e7b24f8"
+  },
+  "glance": {
+    "task": {
+      "value": "Text generation",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 56376690560,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen4exp",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 1048576,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen4-35B-A3B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-04",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-09",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 17,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 21252,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
+        "task": "BFCL v3 All 7 Splits (1,820 · Standalone UD-IQ4_XS)",
+        "value": 88.63,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
+        "task": "BFCL v3 + Full IFEval-541 Combined (2,361 · Standalone UD-IQ4_XS)",
+        "value": 86.36,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
+        "task": "Full IFEval-541 Prompt-Strict (541 · Standalone UD-IQ4_XS)",
+        "value": 78.74,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
+        "task": "HumanEval+ (164 · Standalone UD-IQ4_XS)",
+        "value": 88.41,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
+        "task": "Grand Total All 3,123 Official Public Tasks (Standalone UD-IQ4_XS)",
+        "value": 84.12,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
+        "task": "Real-Tensor BF16 Merge Weight Shift (310 Tensors)",
+        "value": 78.92,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
+        "task": "8,192-Position BFCL Tools KL Signal-to-Noise Ratio (Q8_0 vs IQ4_XS)",
+        "value": 10.76,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "3,123 Official Held-Out Public Tasks (BFCL v3 All 7 Splits + Full IFEval-541 + 762 Guardrails)",
+        "task": "Live Pi 1.8.0 Deep Multi-File SWE (8 Hardest Repos, Thinking Med)",
+        "value": 100,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  }
+}
