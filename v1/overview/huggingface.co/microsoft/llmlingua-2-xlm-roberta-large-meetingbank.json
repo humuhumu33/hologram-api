@@ -1,0 +1,169 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "microsoft/llmlingua-2-xlm-roberta-large-meetingbank",
+  "revision": "ebaba9b0e874dadd3003ffcff828e4397e568089",
+  "manifest": "blake3:61bbfccbcbb5fdcf5ae5ea55a26043f583845b9b34240c9ade72a15fdbb15c64",
+  "addressed": true,
+  "generated": "2026-12-17",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/microsoft/llmlingua-2-xlm-roberta-large-meetingbank",
+    "readme": "file:README.md@sha256:7c6765b0f7c43cd79dfdec165666d46b31bf72398e07332fb8aa999fcb06423a",
+    "config": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706"
+  },
+  "summary": {
+    "value": "This model was introduced in the paper LLMLingua-2: Data Distillation for Efficient and Faithful Task-Agnostic Prompt Compression (Pan et al, 2024). It is a XLM-RoBERTa (large-sized model) finetuned to perform token classification for task agnostic prompt compression.",
+    "source": "file:README.md@sha256:7c6765b0f7c43cd79dfdec165666d46b31bf72398e07332fb8aa999fcb06423a"
+  },
+  "glance": {
+    "task": {
+      "value": "Token classification",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "label"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 558945282,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "XLM RoBERTa",
+      "source": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706#model_type"
+    },
+    "architecture_id": {
+      "value": "xlm-roberta",
+      "source": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706#model_type"
+    },
+    "context": {
+      "value": 514,
+      "source": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706#max_position_embeddings"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "mit",
+        "name": "MIT",
+        "commercial": "yes",
+        "note": "Permissive"
+      },
+      "source": "api:cardData.license"
+    },
+    "released": {
+      "value": "2024-03-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2025-01-08",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 30,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 4009032,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 24,
+      "source": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706#num_attention_heads"
+    },
+    "vocab": {
+      "value": 250102,
+      "source": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706#vocab_size"
+    },
+    "context": {
+      "value": 514,
+      "source": "file:config.json@sha256:a3fdcf4e63057797101ecc84412bc654f9adb4e8d4ed3c91c5afb28eda327706#max_position_embeddings"
+    }
+  },
+  "family": {
+    "children": {
+      "value": {
+        "Quantized": 5,
+        "Fine tuned": 1
+      },
+      "source": "api:childrenModelCount"
+    },
+    "children_raw": {
+      "value": {
+        "quantized": 5,
+        "finetune": 1
+      },
+      "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForTokenClassification",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoTokenizer",
+      "source": "api:transformersInfo.processor"
+    },
+    "providers": {
+      "value": [
+        {
+          "provider": "hf-inference",
+          "status": "live",
+          "task": "token-classification"
+        }
+      ],
+      "source": "api:inferenceProviderMapping"
+    }
+  },
+  "papers": {
+    "value": [
+      {
+        "id": "2403.12968",
+        "title": "LLMLingua-2: Data Distillation for Efficient and Faithful Task-Agnostic Prompt Compression",
+        "first_author": "Zhuoshi Pan",
+        "authors": 13,
+        "year": "2024"
+      }
+    ],
+    "source": "api:tags(arxiv)+api:papers"
+  },
+  "spaces": {
+    "value": {
+      "count": 25,
+      "top": [
+        "microsoft/llmlingua-2",
+        "itsaryanchauhan/winnow",
+        "Arafath10/llmlingua-2"
+      ]
+    },
+    "source": "api:spaces"
+  }
+}

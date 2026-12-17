@@ -1,0 +1,120 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "EdgeInstant/EdgeIn-Omni-2B",
+  "revision": "be129bcbf3248bd3144fd6fb69126ea74af5510c",
+  "manifest": "blake3:9f1309532a5def768c50adc4bb9b73c6b0ebe97fbeeb8de27a0f840464314aab",
+  "addressed": true,
+  "generated": "2026-12-17",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/EdgeInstant/EdgeIn-Omni-2B",
+    "readme": "file:README.md@sha256:ad638307f4a0b4af4051f671d3dc3a6c8a272b54bee446145050a74691c29d34",
+    "config": "file:config.json@sha256:df1c1f9a5a41eb49b504cd206620a005a50cb32730c1765db0743a0b3376e076"
+  },
+  "summary": {
+    "value": "An on-device, full-duplex omni model that runs in real time on a $100 board",
+    "source": "file:README.md@sha256:ad638307f4a0b4af4051f671d3dc3a6c8a272b54bee446145050a74691c29d34"
+  },
+  "glance": {
+    "task": {
+      "value": "Any to any",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 2597856704,
+      "source": "api:safetensors.total"
+    },
+    "architecture": {
+      "value": "Edgeinstant",
+      "source": "file:config.json@sha256:df1c1f9a5a41eb49b504cd206620a005a50cb32730c1765db0743a0b3376e076#model_type"
+    },
+    "architecture_id": {
+      "value": "edgeinstant",
+      "source": "file:config.json@sha256:df1c1f9a5a41eb49b504cd206620a005a50cb32730c1765db0743a0b3376e076#model_type"
+    },
+    "precision": {
+      "value": "BF16 85%, FP32 15%",
+      "source": "api:safetensors.parameters"
+    },
+    "format": {
+      "value": "Safetensors",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "transformers",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "cc-by-nc-sa-4.0",
+        "name": "CC BY NC SA 4.0",
+        "commercial": "no",
+        "note": "Non commercial, share alike"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "zh",
+        "en"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Fine tuned from",
+        "models": [
+          "Qwen/Qwen3.5-2B"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-15",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-16",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 16,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 481,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "tied": {
+      "value": true,
+      "source": "file:config.json@sha256:df1c1f9a5a41eb49b504cd206620a005a50cb32730c1765db0743a0b3376e076#tie_word_embeddings"
+    },
+    "audio_encoder": {
+      "value": "qwen3_omni_moe_audio_encoder",
+      "source": "file:config.json@sha256:df1c1f9a5a41eb49b504cd206620a005a50cb32730c1765db0743a0b3376e076#audio_config"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModel",
+      "source": "api:transformersInfo.auto_model"
+    }
+  }
+}
