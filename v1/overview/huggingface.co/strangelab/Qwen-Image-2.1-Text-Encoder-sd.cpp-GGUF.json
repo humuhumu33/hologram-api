@@ -1,0 +1,237 @@
+{
+  "format": "hologram.overview/v1",
+  "name": "strangelab/Qwen-Image-2.1-Text-Encoder-sd.cpp-GGUF",
+  "revision": "bd17495a584356ba447e3b5fb5a0012c4f723f52",
+  "manifest": "blake3:79af7de0b6a3af07447a4cc155bb6d51c043872ec2d3c6093e6f2fee73803c88",
+  "addressed": true,
+  "generated": "2026-12-18",
+  "provenance": {
+    "api": "https://huggingface.co/api/models/strangelab/Qwen-Image-2.1-Text-Encoder-sd.cpp-GGUF",
+    "readme": "file:README.md@sha256:90a5daf399aa7856c0f70789928a3a43410cabcfb7ca2527821eb67f05b4fb01"
+  },
+  "summary": {
+    "value": "One 4.52 GB file works with both image models in sd-cli. It saves 510.5 MB over Qwen’s Q4KM.",
+    "source": "file:README.md@sha256:90a5daf399aa7856c0f70789928a3a43410cabcfb7ca2527821eb67f05b4fb01"
+  },
+  "glance": {
+    "task": {
+      "value": "Text to image",
+      "source": "api:pipeline_tag"
+    },
+    "input": {
+      "value": [
+        "text"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "output": {
+      "value": [
+        "image"
+      ],
+      "source": "derived:pipeline_tag"
+    },
+    "parameters": {
+      "value": 7568405504,
+      "source": "api:gguf.total"
+    },
+    "architecture": {
+      "value": "Qwen3vl",
+      "source": "api:config.model_type"
+    },
+    "architecture_id": {
+      "value": "qwen3vl",
+      "source": "api:config.model_type"
+    },
+    "context": {
+      "value": 262144,
+      "source": "api:gguf.context_length"
+    },
+    "format": {
+      "value": "GGUF",
+      "source": "api:safetensors|gguf"
+    },
+    "library": {
+      "value": "gguf",
+      "source": "api:library_name"
+    },
+    "license": {
+      "value": {
+        "id": "apache-2.0",
+        "name": "Apache 2.0",
+        "commercial": "yes",
+        "note": "Permissive, with patent grant"
+      },
+      "source": "api:cardData.license"
+    },
+    "languages": {
+      "value": [
+        "en",
+        "zh"
+      ],
+      "source": "api:cardData.language"
+    },
+    "base": {
+      "value": {
+        "relation": "Quantized from",
+        "models": [
+          "Qwen/Qwen3-VL-8B-Instruct-GGUF"
+        ]
+      },
+      "source": "api:baseModels"
+    },
+    "released": {
+      "value": "2026-12-17",
+      "source": "api:createdAt"
+    },
+    "updated": {
+      "value": "2026-12-17",
+      "source": "api:lastModified"
+    },
+    "likes": {
+      "value": 0,
+      "source": "api:likes"
+    },
+    "downloads_all_time": {
+      "value": 0,
+      "source": "api:downloadsAllTime"
+    }
+  },
+  "benchmarks": {
+    "value": [
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "Original Qwen Q4_K_M encoder (bytes)",
+        "value": 5027784800,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "Encoder only Q4_K_M (bytes)",
+        "value": 4517274592,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "Download reduction (bytes)",
+        "value": 510510208,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "Encoder download reduction (%)",
+        "value": 10.2,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "With Q4_K_M denoiser and BF16 VAE (bytes)",
+        "value": 9392349400,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "Combined reduction (%)",
+        "value": 5.2,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "Fixed text prompts (count)",
+        "value": 3,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "Exact RGB matches with original Q4_K_M (count)",
+        "value": 3,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Three fixed prompts, two English and one Chinese, 512 x 512, Qwen Image 2.1 Turbo, Apple M4 Metal, sd-cli 25168e5. Agreement only.",
+        "task": "Maximum absolute RGB channel difference (0 to 255)",
+        "value": 0,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, two text prompts and one reference edit, Apple M4 Metal, 512 x 512, sd-cli 25168e5. RGB agreement only.",
+        "task": "Qwen Q4_K_M with Ideogram 4.6 Q4_K_M and FLUX.2 VAE (bytes)",
+        "value": 11172997876,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, two text prompts and one reference edit, Apple M4 Metal, 512 x 512, sd-cli 25168e5. RGB agreement only.",
+        "task": "Compact Q4_K_M with Ideogram 4.6 Q4_K_M and FLUX.2 VAE (bytes)",
+        "value": 10662487668,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, two text prompts and one reference edit, Apple M4 Metal, 512 x 512, sd-cli 25168e5. RGB agreement only.",
+        "task": "Ideogram 4.6 combined download reduction (%)",
+        "value": 4.6,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, two text prompts and one reference edit, Apple M4 Metal, 512 x 512, sd-cli 25168e5. RGB agreement only.",
+        "task": "Ideogram 4.6 cases (count)",
+        "value": 3,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, two text prompts and one reference edit, Apple M4 Metal, 512 x 512, sd-cli 25168e5. RGB agreement only.",
+        "task": "Exact RGB matches with original Qwen Q4_K_M (count)",
+        "value": 3,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, two text prompts and one reference edit, Apple M4 Metal, 512 x 512, sd-cli 25168e5. RGB agreement only.",
+        "task": "Maximum absolute RGB channel difference (0 to 255)",
+        "value": 0,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, same sign edit repeated with FLUX.2 Klein BF16 VAE, Apple M4 Metal, 512 x 512, sd-cli 25168e5.",
+        "task": "Qwen Q4_K_M with Ideogram 4.6 and Klein VAE (bytes)",
+        "value": 11004905198,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, same sign edit repeated with FLUX.2 Klein BF16 VAE, Apple M4 Metal, 512 x 512, sd-cli 25168e5.",
+        "task": "Compact Q4_K_M with Ideogram 4.6 and Klein VAE (bytes)",
+        "value": 10494394990,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, same sign edit repeated with FLUX.2 Klein BF16 VAE, Apple M4 Metal, 512 x 512, sd-cli 25168e5.",
+        "task": "Repeated sign edits per encoder (count)",
+        "value": 1,
+        "verified": false,
+        "source": "model card"
+      },
+      {
+        "dataset": "Ideogram 4.6 dev, same sign edit repeated with FLUX.2 Klein BF16 VAE, Apple M4 Metal, 512 x 512, sd-cli 25168e5.",
+        "task": "Exact RGB matches to Qwen with the same Klein VAE (count)",
+        "value": 1,
+        "verified": false,
+        "source": "model card"
+      }
+    ],
+    "source": "api:cardData.model-index"
+  }
+}
