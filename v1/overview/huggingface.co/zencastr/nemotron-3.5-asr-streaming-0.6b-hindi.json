@@ -1,13 +1,14 @@
 {
   "format": "hologram.overview/v1",
   "name": "zencastr/nemotron-3.5-asr-streaming-0.6b-hindi",
-  "revision": "2af0b6587c4e2c245ea19d55dd8f8b83639b3121",
-  "manifest": "blake3:d33a853ae30e1a5467dc60a95c70d16cb4dfd0b43285ddfe63b8bf4f2e590fbe",
+  "revision": "8d4af8f50a7501ad9f221825a9333fb7822e3dd6",
+  "manifest": "blake3:7c8b459e25a405f4fe53d1bbfc708a3549ee6192cdd17b33254398e05471f55b",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "provenance": {
     "api": "https://huggingface.co/api/models/zencastr/nemotron-3.5-asr-streaming-0.6b-hindi",
-    "readme": "file:README.md@sha256:2282d75c81dae2ea79b057f3292a1b8468d6f0af63c41939d91023a2fc9a2805"
+    "readme": "file:README.md@sha256:2282d75c81dae2ea79b057f3292a1b8468d6f0af63c41939d91023a2fc9a2805",
+    "config": "file:config.json@sha256:d434f38ec494376cf568e5ddd19a720060f7c3132b7667bce88bcb67ba696190"
   },
   "summary": {
     "value": "To improve the transcription of Hindi-language audio recordings, we fine-tune NVIDIA’s nemotron-3.5-asr-streaming-0.6b model using Hindi conversations recorded with Zencastr’s podcasting platform.",
@@ -31,16 +32,20 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 648268960,
-      "source": "api:gguf.total"
+      "value": 637997088,
+      "source": "api:safetensors.total"
     },
     "architecture": {
-      "value": "ASR",
-      "source": "api:config.model_type"
+      "value": "Nemotron3 5 ASR",
+      "source": "file:config.json@sha256:d434f38ec494376cf568e5ddd19a720060f7c3132b7667bce88bcb67ba696190#model_type"
     },
     "architecture_id": {
-      "value": "asr",
-      "source": "api:config.model_type"
+      "value": "nemotron3_5_asr",
+      "source": "file:config.json@sha256:d434f38ec494376cf568e5ddd19a720060f7c3132b7667bce88bcb67ba696190#model_type"
+    },
+    "precision": {
+      "value": "FP32",
+      "source": "api:safetensors.parameters"
     },
     "format": {
       "value": "GGUF",
@@ -77,7 +82,7 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-16",
+      "value": "2026-12-18",
       "source": "api:lastModified"
     },
     "likes": {
@@ -85,8 +90,14 @@
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 15,
+      "value": 129,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "vocab": {
+      "value": 13088,
+      "source": "file:config.json@sha256:d434f38ec494376cf568e5ddd19a720060f7c3132b7667bce88bcb67ba696190#vocab_size"
     }
   },
   "benchmarks": {

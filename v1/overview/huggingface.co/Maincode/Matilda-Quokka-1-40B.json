@@ -1,26 +1,27 @@
 {
   "format": "hologram.overview/v1",
   "name": "Maincode/Matilda-Quokka-1-40B",
-  "revision": "86b1d4e3462822e60f077c1454d501cd24adfb15",
-  "manifest": "blake3:586e007da3eabc0d4f5966221be4c5c8cea0968a8dc71eabe25fb7750d75fd44",
+  "revision": "8271ff85d023e3b55ec1607200610ff8739aa233",
+  "manifest": "blake3:9a189869cca020bcc01e223cfee5088d00a172f5ae14bc60d5ed892cc05489fc",
   "addressed": true,
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "provenance": {
     "api": "https://huggingface.co/api/models/Maincode/Matilda-Quokka-1-40B",
-    "readme": "file:README.md@sha256:dd8df8b053a927d01d78774a7c06e3c8ba6c757bc17cbc62387b216424296cc8",
-    "config": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682"
+    "readme": "file:README.md@sha256:1208b095a7f3bc3737d8c3b2669098265e369d34fb1551e5a87018102890ffce",
+    "config": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176"
   },
   "summary": {
-    "value": "Matilda Quokka 1 is a 40B-parameter open-weights reasoning model from Maincode. It is a dense transformer with 96 layers and 39.1B parameters.",
-    "source": "file:README.md@sha256:dd8df8b053a927d01d78774a7c06e3c8ba6c757bc17cbc62387b216424296cc8"
+    "value": "Matilda Quokka 1 is a 40B-parameter open-weights reasoning model from Maincode. It is a dense transformer with 96 layers and 39.1B parameters, plus the Quokka image tower (0.46B parameters), which turns images into tokens the language model reads alongside text.",
+    "source": "file:README.md@sha256:1208b095a7f3bc3737d8c3b2669098265e369d34fb1551e5a87018102890ffce"
   },
   "glance": {
     "task": {
-      "value": "Text generation",
+      "value": "Vision language",
       "source": "api:pipeline_tag"
     },
     "input": {
       "value": [
+        "image",
         "text"
       ],
       "source": "derived:pipeline_tag"
@@ -32,20 +33,20 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 39098816256,
+      "value": 39559546352,
       "source": "api:safetensors.total"
     },
     "architecture": {
       "value": "Quokka",
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#model_type"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#model_type"
     },
     "architecture_id": {
       "value": "quokka",
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#model_type"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#model_type"
     },
     "context": {
       "value": 262144,
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#max_position_embeddings"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#max_position_embeddings"
     },
     "precision": {
       "value": "BF16 100%",
@@ -73,59 +74,63 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-12-17",
+      "value": "2026-12-19",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 226,
+      "value": 330,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 18,
+      "value": 1068,
       "source": "api:downloadsAllTime"
     }
   },
   "architecture": {
     "layers": {
       "value": 96,
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#num_hidden_layers"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#num_hidden_layers"
     },
     "hidden": {
       "value": 5120,
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#hidden_size"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#hidden_size"
     },
     "heads": {
       "value": 24,
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#num_attention_heads"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#num_attention_heads"
     },
     "kv_heads": {
       "value": 4,
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#num_key_value_heads"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#num_key_value_heads"
     },
     "vocab": {
       "value": 248320,
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#vocab_size"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#vocab_size"
     },
     "context": {
       "value": 262144,
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#max_position_embeddings"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#max_position_embeddings"
     },
     "tied": {
       "value": false,
-      "source": "file:config.json@sha256:e3de8013540638200118182992e067ba6ee72129b3ef32640b76c69119658682#tie_word_embeddings"
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#tie_word_embeddings"
+    },
+    "vision_encoder": {
+      "value": "quokka_image_tower",
+      "source": "file:config.json@sha256:e9260e0fbed4d9dfbd407be64e45134ad2d0371f57256557cffcf1c1e3e5b176#vision_config"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 11,
+        "Quantized": 13,
         "Fine tuned": 1
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 11,
+        "quantized": 13,
         "finetune": 1
       },
       "source": "api:childrenModelCount"
@@ -133,7 +138,7 @@
   },
   "run": {
     "auto_model": {
-      "value": "AutoModelForCausalLM",
+      "value": "AutoModelForImageTextToText",
       "source": "api:transformersInfo.auto_model"
     }
   },

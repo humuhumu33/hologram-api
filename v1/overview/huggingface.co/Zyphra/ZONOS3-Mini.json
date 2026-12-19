@@ -1,17 +1,18 @@
 {
   "format": "hologram.overview/v1",
   "name": "Zyphra/ZONOS3-Mini",
-  "revision": "2921b8821772b0bd10a04456863d21abf9d2f283",
-  "manifest": "blake3:65d6dc6d4f6c5605232b49a92dddbd0b5897a56386520a456e58fa35c4aa6ded",
+  "revision": "8843977b1f3340c2bd8d7082692809ad5189e33c",
+  "manifest": "blake3:093ae2b11e50261147d7611252dffc70ec3dfbbee71f978d8b4ff895261ad788",
   "addressed": true,
-  "generated": "2026-12-12",
+  "generated": "2026-12-19",
   "provenance": {
     "api": "https://huggingface.co/api/models/Zyphra/ZONOS3-Mini",
-    "readme": "file:README.md@sha256:230f7b059105af7a0282fec2b6c21195cd4d29232c9254bae5141c75c07605ca"
+    "readme": "file:README.md@sha256:a079fe7c365765ed8f9a7bc15cee7ed77e974db1f0a567e607141360a0710a5f",
+    "config": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd"
   },
   "summary": {
     "value": "ZONOS3-Mini is Zyphra’s compact, open-source text-to-speech model, delivering natural reliable speech and high-fidelity voice cloning with just 100 million active parameters. It runs in real time on phones and laptops, including directly in the browser.",
-    "source": "file:README.md@sha256:230f7b059105af7a0282fec2b6c21195cd4d29232c9254bae5141c75c07605ca"
+    "source": "file:README.md@sha256:a079fe7c365765ed8f9a7bc15cee7ed77e974db1f0a567e607141360a0710a5f"
   },
   "glance": {
     "task": {
@@ -31,20 +32,32 @@
       "source": "derived:pipeline_tag"
     },
     "parameters": {
-      "value": 886342504,
-      "source": "api:gguf.total"
+      "value": 897460456,
+      "source": "api:safetensors.total"
+    },
+    "experts": {
+      "value": 64,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#num_experts"
+    },
+    "experts_active": {
+      "value": 2,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#num_experts_per_tok"
     },
     "architecture": {
-      "value": "Zonos3",
-      "source": "api:config.model_type"
+      "value": "Zonos3 Mini",
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#model_type"
     },
     "architecture_id": {
-      "value": "zonos3",
-      "source": "api:config.model_type"
+      "value": "zonos3_mini",
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#model_type"
     },
     "context": {
       "value": 32768,
-      "source": "api:gguf.context_length"
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#max_position_embeddings"
+    },
+    "precision": {
+      "value": "BF16 99%, FP32 1%",
+      "source": "api:safetensors.parameters"
     },
     "format": {
       "value": "GGUF",
@@ -116,32 +129,80 @@
       "source": "api:createdAt"
     },
     "updated": {
-      "value": "2026-11-17",
+      "value": "2026-12-18",
       "source": "api:lastModified"
     },
     "likes": {
-      "value": 493,
+      "value": 502,
       "source": "api:likes"
     },
     "downloads_all_time": {
-      "value": 404186,
+      "value": 498477,
       "source": "api:downloadsAllTime"
+    }
+  },
+  "architecture": {
+    "layers": {
+      "value": 11,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#num_hidden_layers"
+    },
+    "hidden": {
+      "value": 1024,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#hidden_size"
+    },
+    "heads": {
+      "value": 16,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#num_attention_heads"
+    },
+    "kv_heads": {
+      "value": 4,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#num_key_value_heads"
+    },
+    "vocab": {
+      "value": 8251,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#vocab_size"
+    },
+    "context": {
+      "value": 32768,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#max_position_embeddings"
+    },
+    "experts": {
+      "value": 64,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#num_experts"
+    },
+    "experts_active": {
+      "value": 2,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#num_experts_per_tok"
+    },
+    "tied": {
+      "value": false,
+      "source": "file:config.json@sha256:152068be57868be3041889b61ea4aa55d817e4af5e9c3402d4e5d444201545dd#tie_word_embeddings"
     }
   },
   "family": {
     "children": {
       "value": {
-        "Quantized": 11,
-        "Fine tuned": 8
+        "Quantized": 13,
+        "Fine tuned": 9
       },
       "source": "api:childrenModelCount"
     },
     "children_raw": {
       "value": {
-        "quantized": 11,
-        "finetune": 8
+        "quantized": 13,
+        "finetune": 9
       },
       "source": "api:childrenModelCount"
+    }
+  },
+  "run": {
+    "auto_model": {
+      "value": "AutoModelForTextToWaveform",
+      "source": "api:transformersInfo.auto_model"
+    },
+    "processor": {
+      "value": "AutoProcessor",
+      "source": "api:transformersInfo.processor"
     }
   },
   "papers": {
@@ -158,7 +219,7 @@
   },
   "spaces": {
     "value": {
-      "count": 13,
+      "count": 12,
       "top": [
         "hf-audio/open_tts_leaderboard",
         "Zyphra/ZONOS3-Mini",
